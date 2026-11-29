@@ -5,7 +5,7 @@ $str[$mail_file_json.text]
 ^if(def $str){
  $h_h[^json:parse[^untaint[as-is]{$str}]]
  Name: $h_h.name / Phone: $h_h.phone / Email: $h_h.email / Massage: $h_h.message / check: $h_h.check / Date: $h_h.dt
-}{Not data in file}
+}
 <br />
 ^if(def $str){
    ^connect[$connect_string]{
@@ -18,8 +18,6 @@ $str[$mail_file_json.text]
 } 
 	  add message OK and Last Insert ID = ${last_insert_id}
      }
-}{ 
-   <p>Not data for insert</p><br />
 }
 
 ^rem{
