@@ -1,6 +1,6 @@
 <?php
 header("Content-Type: application/json; charset=UTF-8");
-header("Access-Control-Allow-Origin: *"); // Adjust for security as needed
+header("Access-Control-Allow-Origin: https://htz.ru/"); // Adjust for security as needed
 header("Access-Control-Allow-Methods: POST, GET");
 header("Access-Control-Allow-Headers: Content-Type, Access-Control-Allow-Headers, Authorization, X-Requested-With");
 header("Location: /api/post/order/makestone/mail.html");

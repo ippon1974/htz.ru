@@ -32,6 +32,5 @@ $h[
 ] 
 
 @image_handler[key;value;params] 
-
 "custom value of image $key"
 
