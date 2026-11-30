@@ -222,11 +222,11 @@ function BottomPanelApp() {
         console.log(`Имя: ${name} Телефон: ${phone} Почта: ${email} Сообщение: ${message} Права ${check}`);
         
     async function getData() {
-          const jsonTotal = JSON.stringify(formData);
+          //const jsonTotal = JSON.stringify(formData);
           try {
               const response = await fetch('https://htz.ru/api/post/order/makestone/', {
               method: 'post',
-              body: jsonTotal
+              body: JSON.stringify(formData)
               });
 
               if (response.ok) {
@@ -278,7 +278,6 @@ function BottomPanelApp() {
   ////////////////
 
   ////////////////
-
 
    const currentUrl = window.location.href;
    const d = new Date();
