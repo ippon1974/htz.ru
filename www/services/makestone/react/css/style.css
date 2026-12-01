@@ -14,7 +14,7 @@
  #my-container  .modalHeight{
     max-height: 65vh;
     overflow-y: auto;
-    scrollbar-color: #600 #f1f1f1;
+    scrollbar-color: green #f1f1f1;
     scrollbar-width: thin;
   }
 
@@ -199,8 +199,27 @@ textarea {
 
 .modal_copy {
   grid-area: copypage;
+  color: darkgrey;
 }
 
+.success-message{
+  background: white;
+}
+
+#success-h1{
+  font-family: "Arial", "Roboto", sans-serif;
+  color: green;
+  font-size: 3.2em;
+  text-transform: uppercase;
+  font-weight: 900;
+  margin: 0; padding: 0;
+}
+
+#success-p{
+  font-family: "Roboto", "Arial", sans-serif;
+  color: green;
+  font-size: 2.2em;
+}
 
 @media (max-width:321px){
   .parent{
@@ -215,19 +234,30 @@ textarea {
   }
 
   #my-container  .modalHeight{
-    scrollbar-color: #efba46 #f1f1f1;
+    scrollbar-color: green #f1f1f1;
   }
 
   .modal_header h1 {
-    font-size: 1.8em;
+    font-size: 1.5em;
   }
 
   .modal_header h2 {
-    font-size: 1.2em;
+    font-size: 1.0em;
   }
 
   .modal_map h3 {
-    font-size: 1.8em;
+    font-size: 1.5em;
+  }
+
+  .success-message #success-h1{
+    font-size: 1.5em;
+  }
+  
+  .success-message #success-p{
+    font-size: 0.8em;
+    color: green;
+    font-weight: bold;
+    text-transform: uppercase;
   }
 
 }
@@ -243,7 +273,7 @@ textarea {
             "copypage copypage copypage";
   }
   #my-container  .modalHeight{
-    scrollbar-color: #efba46 #f1f1f1;
+    scrollbar-color: green #f1f1f1;
   }
 
  .modal_header h1 {
@@ -257,6 +287,18 @@ textarea {
   .modal_map h3 {
     font-size: 1.8em;
   }
+
+  .success-message #success-h1{
+    font-size: 1.5em;
+  }
+  
+  .success-message #success-p{
+    font-size: 0.8em;
+    color: green;
+    font-weight: bold;
+    text-transform: uppercase;
+  }
+
 }
 
 @media (max-width:376px){
@@ -270,7 +312,7 @@ textarea {
             "copypage copypage copypage";
   }
   #my-container  .modalHeight{
-    scrollbar-color: #efba46 #f1f1f1;
+    scrollbar-color: green #f1f1f1;
   }
   .modal_header h1 {
     font-size: 1.8em;
@@ -282,6 +324,17 @@ textarea {
 
   .modal_map h3 {
     font-size: 1.8em;
+  }
+
+  .success-message #success-h1{
+    font-size: 1.5em;
+  }
+  
+  .success-message #success-p{
+    font-size: 0.8em;
+    color: green;
+    font-weight: bold;
+    text-transform: uppercase;
   }
 }
 
@@ -296,7 +349,7 @@ textarea {
             "copypage copypage copypage";
   }
   #my-container  .modalHeight{
-    scrollbar-color: #efba46 #f1f1f1;
+    scrollbar-color: green #f1f1f1;
   }
   .modal_header h1 {
     font-size: 1.8em;
@@ -322,7 +375,7 @@ textarea {
             "copypage copypage copypage";
   }
   #my-container  .modalHeight{
-    scrollbar-color: #efba46 #f1f1f1;
+    scrollbar-color: green #f1f1f1;
   }
 
   .modal_header h1 {
@@ -335,6 +388,18 @@ textarea {
   .modal_map h3 {
     font-size: 1.8em;
   }
+
+  .success-message #success-h1{
+    font-size: 1.5em;
+  }
+  
+  .success-message #success-p{
+    font-size: 0.8em;
+    color: green;
+    font-weight: bold;
+    text-transform: uppercase;
+  }
+
 }
 
 @media (max-width:394px){
@@ -348,7 +413,7 @@ textarea {
             "copypage copypage copypage";
   }
   #my-container  .modalHeight{
-    scrollbar-color: #efba46 #f1f1f1;
+    scrollbar-color: green #f1f1f1;
   }
   .modal_header h1 {
     font-size: 1.8em;
@@ -361,6 +426,18 @@ textarea {
   .modal_map h3 {
     font-size: 1.8em;
   }
+
+  .success-message #success-h1{
+    font-size: 1.5em;
+  }
+  
+  .success-message #success-p{
+    font-size: 0.8em;
+    color: green;
+    font-weight: bold;
+    text-transform: uppercase;
+  }
+
 }
 
 @media (max-width:415px){
@@ -374,7 +451,7 @@ textarea {
             "copypage copypage copypage";
   }
   #my-container  .modalHeight{
-    scrollbar-color: #efba46 #f1f1f1;
+    scrollbar-color: green #f1f1f1;
   }
 
   .modal_header h1 {
@@ -387,6 +464,18 @@ textarea {
   .modal_map h3 {
     font-size: 1.9em;
   }
+
+  .success-message #success-h1{
+    font-size: 1.5em;
+  }
+  
+  .success-message #success-p{
+    font-size: 0.8em;
+    color: green;
+    font-weight: bold;
+    text-transform: uppercase;
+  }
+
 }
 
 @media (max-width:429px){
@@ -400,7 +489,7 @@ textarea {
             "copypage copypage copypage";
   }
   #my-container  .modalHeight{
-    scrollbar-color: #efba46 #f1f1f1;
+    scrollbar-color: green #f1f1f1;
   }
   
   .modal_header h1 {
@@ -412,6 +501,17 @@ textarea {
   }
   .modal_map h3 {
     font-size: 1.9em;
+  }
+
+  .success-message #success-h1{
+    font-size: 1.5em;
+  }
+  
+  .success-message #success-p{
+    font-size: 0.8em;
+    color: green;
+    font-weight: bold;
+    text-transform: uppercase;
   }
  
 }
@@ -427,7 +527,7 @@ textarea {
             "copypage copypage copypage";
   }
   #my-container  .modalHeight{
-    scrollbar-color: #efba46 #f1f1f1;
+    scrollbar-color: green #f1f1f1;
   }
   .modal_header h1 {
     font-size: 1.9em;
@@ -439,6 +539,17 @@ textarea {
 
   .modal_map h3 {
     font-size: 1.9em;
+  }
+
+  .success-message #success-h1{
+    font-size: 1.5em;
+  }
+  
+  .success-message #success-p{
+    font-size: 0.8em;
+    color: green;
+    font-weight: bold;
+    text-transform: uppercase;
   }
   
 }
@@ -454,7 +565,7 @@ textarea {
             "copypage copypage copypage";
   }
   #my-container  .modalHeight{
-    scrollbar-color: #efba46 #f1f1f1;
+    scrollbar-color: green #f1f1f1;
   }
   .modal_header h1 {
     font-size: 1.9em;
@@ -465,6 +576,17 @@ textarea {
   }
   .modal_map h3 {
     font-size: 1.9em;
+  }
+
+  .success-message #success-h1{
+    font-size: 1.5em;
+  }
+  
+  .success-message #success-p{
+    font-size: 0.8em;
+    color: green;
+    font-weight: bold;
+    text-transform: uppercase;
   }
 
 }
@@ -480,7 +602,7 @@ textarea {
             "copypage copypage copypage";
   }
   #my-container  .modalHeight{
-    scrollbar-color: #efba46 #f1f1f1;
+    scrollbar-color: green #f1f1f1;
   }
 }
 

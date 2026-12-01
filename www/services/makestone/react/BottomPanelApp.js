@@ -213,9 +213,11 @@ function BottomPanelApp() {
 
               if (response.ok) {
                 const element = document.getElementById('success-h1');
-                if (element) {
+                const element_p = document.getElementById('success-p');
+                if (element || element_p) {
                   setTimeout(() => {
-                    element.textContent = "Success!";
+                    element.textContent = "Ваш запрос успешно отправлен!";
+                    element_p.textContent = "Спасибо! Мы постараемся связаться с вами в ближайшее время! ";
                   }, 1500);
                   }
               }
@@ -301,7 +303,7 @@ function BottomPanelApp() {
           left: 0,
           right: 0,
           bottom: isPanelOpen ? '0' : '-100%', 
-          backgroundColor: '#ffffff',
+          backgroundColor: '#fff',
           padding: '20px 20px',
 		      borderTopLeftRadius: '0px',
           borderTopRightRadius: '0px',
@@ -431,6 +433,7 @@ function BottomPanelApp() {
         ) : (
           <div className="success-message">
             <h1 id="success-h1"></h1>
+            <p id="success-p"></p>
             <br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/>
           </div>
         )}

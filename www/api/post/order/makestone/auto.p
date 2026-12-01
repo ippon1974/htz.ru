@@ -25,10 +25,11 @@ $orderUser[^db::getOrderUseer[$id]]
 ^if(def $orderUser.user_name){
 ^mail:send[ 
       $.from[$orderUser.user_name <$orderUser.user_email>]
-      $.to[Сивек Ватер Джет: <box@wcut.ru>]
-      $.subject[Запрос с сайта]
+      $.to[Камнеобработка: <mail@htz.ru>]
+      $.subject[Запрос с сайта. Камнеобработка.]
       $.text[
-      $orderUser.page_title, $orderUser.user_name, $orderUser.user_phone, 
+      $orderUser.page_title, 
+      $orderUser.user_name, $orderUser.user_phone, 
       $orderUser.user_message
       $orderUser.dt
       $orderUser.page_uri
