@@ -260,6 +260,10 @@ textarea {
     text-transform: uppercase;
   }
 
+  .success-message #success-adress{
+    font-size: 0.7em;
+  }
+
 }
 
 @media (max-width:361px){
@@ -299,6 +303,10 @@ textarea {
     text-transform: uppercase;
   }
 
+  .success-message #success-adress{
+    font-size: 0.7em;
+  }
+
 }
 
 @media (max-width:376px){
@@ -329,12 +337,16 @@ textarea {
   .success-message #success-h1{
     font-size: 1.5em;
   }
-  
+
   .success-message #success-p{
     font-size: 0.8em;
     color: green;
     font-weight: bold;
     text-transform: uppercase;
+  }
+
+  .success-message #success-adress{
+    font-size: 0.7em;
   }
 }
 
@@ -362,6 +374,23 @@ textarea {
   .modal_map h3 {
     font-size: 1.8em;
   }
+
+  .success-message #success-h1{
+    font-size: 1.5em;
+  }
+
+  .success-message #success-p{
+    font-size: 0.8em;
+    color: green;
+    font-weight: bold;
+    text-transform: uppercase;
+  }
+
+  .success-message #success-adress{
+    font-size: 0.7em;
+  }
+
+
 }
 
 @media (max-width:386px){
@@ -392,12 +421,16 @@ textarea {
   .success-message #success-h1{
     font-size: 1.5em;
   }
-  
+
   .success-message #success-p{
     font-size: 0.8em;
     color: green;
     font-weight: bold;
     text-transform: uppercase;
+  }
+
+  .success-message #success-adress{
+    font-size: 0.7em;
   }
 
 }
@@ -438,6 +471,10 @@ textarea {
     text-transform: uppercase;
   }
 
+  .success-message #success-adress{
+    font-size: 0.7em;
+  }
+
 }
 
 @media (max-width:415px){
@@ -474,6 +511,10 @@ textarea {
     color: green;
     font-weight: bold;
     text-transform: uppercase;
+  }
+
+  .success-message #success-adress{
+    font-size: 0.7em;
   }
 
 }
@@ -513,6 +554,10 @@ textarea {
     font-weight: bold;
     text-transform: uppercase;
   }
+
+  .success-message #success-adress{
+    font-size: 0.7em;
+  }
  
 }
 
@@ -551,6 +596,10 @@ textarea {
     font-weight: bold;
     text-transform: uppercase;
   }
+
+  .success-message #success-adress{
+    font-size: 0.7em;
+  }
   
 }
 
@@ -587,6 +636,10 @@ textarea {
     color: green;
     font-weight: bold;
     text-transform: uppercase;
+  }
+
+  .success-message #success-adress{
+    font-size: 0.7em;
   }
 
 }

@@ -214,10 +214,12 @@ function BottomPanelApp() {
               if (response.ok) {
                 const element = document.getElementById('success-h1');
                 const element_p = document.getElementById('success-p');
-                if (element || element_p) {
+                const element_adress = document.getElementById('success-adress');
+                if (element || element_p  || element_adress) {
                   setTimeout(() => {
                     element.textContent = "Ваш запрос успешно отправлен!";
                     element_p.textContent = "Спасибо! Мы постараемся связаться с вами в ближайшее время! ";
+                    element_adress.textContent = "Российская Федерация, 121357, г.Москва, Можайский (ЗАО), ул.Верейская,д.29 С 82";
                   }, 1500);
                   }
               }
@@ -424,7 +426,7 @@ function BottomPanelApp() {
 
     <div className="modal_map">
     <h3>Расположение офиса и производства на карте</h3>
-    <div ref={mapRef} style={{ width: '100%', height: '500px' }} />;
+    <div ref={mapRef} style={{ width: '95%', height: '500px' }} />;
         
     </div>
     <div className="modal_copy">&copy; 2004&mdash;{year} «СПМ»</div>
@@ -434,6 +436,7 @@ function BottomPanelApp() {
           <div className="success-message">
             <h1 id="success-h1"></h1>
             <p id="success-p"></p>
+            <p id="success-adress"></p>
             <br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/>
           </div>
         )}
