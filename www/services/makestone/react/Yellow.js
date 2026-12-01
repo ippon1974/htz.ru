@@ -202,7 +202,7 @@ function BottomPanelApp() {
   const onCheckChange = (e) => {
     setCheck(e.target.checked);
     setCheckValid(validateCheck(e.target.checked));
-    setFormData({ ...formData, check: e.target.checked });
+    setFormData({ ...formData, check: e.target.checked ? 1 : 0});
  }
  
   NProgress.configure({ 
@@ -214,42 +214,70 @@ function BottomPanelApp() {
 
   let textTitle = document.querySelector("title").innerText;
 
+  // Starting of handleSubmit
   const handleSubmit = (e) => {
 	  e.preventDefault();
 
     if(nameValid && phoneValid && emailValid && messageValid && !checkValid){
-      //console.log(`Имя: ${name} Телефон: ${phone} Почта: ${email} Сообщение: ${message} Права ${check}`);
-  }
-  else console.log("Данные не корректны")
+        console.log(`Имя: ${name} Телефон: ${phone} Почта: ${email} Сообщение: ${message} Права ${check}`);
+        
+    async function getData() {
+          //const jsonTotal = JSON.stringify(formData);
+          try {
+              const response = await fetch('https://htz.ru/api/post/order/makestone/', {
+              method: 'post',
+              body: JSON.stringify(formData)
+              });
 
-    setIsFormVisible(false);
-    setIsLoading(true);
-    NProgress.start();
-    setTimeout(() => {
-      setIsLoading(false);
-      NProgress.done();
-    }, 1500);
-	  //console.log('Данные из формы ...', formData);
-    const jsonTotal = JSON.stringify(formData);
-    console.log('Данные из формы JSON ...', jsonTotal);
-	  };
-    
-    function infoblockreturn() {
-      return new Promise((resolve, reject) => {
-        setTimeout(() => {
-          resolve('done!');
-        },6500);
-      });
-   }
-   
-   infoblockreturn().then((done) => {
-    const elements = document.getElementsByClassName('myDiv');
-    const element = document.getElementById('myDiv');
-    if (element) {
-      element.textContent = "Success!";
-     }
-     console.log(done);
-   });
+              if (response.ok) {
+                const element = document.getElementById('success-h1');
+                if (element) {
+                  setTimeout(() => {
+                    element.textContent = "Success!";
+                  }, 1500);
+                  }
+              }
+            
+            // Проверяем, прошел ли запрос успешно
+            if (!response.ok) {
+              throw new Error('Ошибка на сервере');
+            }
+
+            const contentType = response.headers.get('content-type');
+            if (!contentType || !contentType.includes('application/json')) {
+                throw new Error("Сервер вернул не JSON!");
+            }
+
+            // Check if there is actually content to read
+            if (response.status === 204 || response.headers.get("content-length") === "0") {
+              console.log("Success, but JSON body returned.");
+              return;
+            }
+                    
+            const data = await response.json();
+            console.log('Данные JSON ответ с сервера', data);
+            
+          } catch (error) {
+            console.log(error.message);
+          }
+      }
+      getData()
+      } else console.log("The data form is incorrect...");
+      
+      setIsFormVisible(false);
+      setIsLoading(true);
+      NProgress.start();
+      setTimeout(() => {
+        setIsLoading(false);
+        NProgress.done();
+      }, 1500);
+
+	};// End of handleSubmit
+  
+  
+  ////////////////
+
+  ////////////////
 
    const currentUrl = window.location.href;
    const d = new Date();
@@ -260,7 +288,7 @@ function BottomPanelApp() {
    const minutes = String(d.getMinutes()).padStart(2, '0');
    const seconds = String(d.getSeconds()).padStart(2, '0');
    const formatted = `${year}-${month}-${day} ${hours}:${minutes}:${seconds}`;
-   //console.log(formatted); 
+   //console.log(formatted);
    
   if (!setIsPanelOpen) return null;
 
@@ -321,7 +349,7 @@ function BottomPanelApp() {
       <div>
     
 <div className="parent">
-    <div className="modal_header"><h1>Предварительный запрос: {textTitle}.</h1>
+    <div className="modal_header"><h1>Предварительный запрос 25: {textTitle}.</h1>
     <h2>Мы постараемся ответить на ваш запрос в течении 5-6 часов в рабочее время.</h2>
     </div>
     <div className="modal_address">
@@ -384,7 +412,7 @@ function BottomPanelApp() {
                  />
 
             <label htmlFor ="check" className="policy">
-                Я даю согласие на обработку моих персональных данных в соответствии с <a href="/documents/policy/" target="_blank">Политикой обработки персональных данных</a>
+            <a href="/documents/policy/agree.html" target="_blank">Я даю согласие на обработку моих персональных данных</a> в соответствии с <a href="/documents/policy/" target="_blank">Политикой обработки персональных данных</a>
             </label>
             </div>
             <div>
@@ -418,7 +446,7 @@ function BottomPanelApp() {
 		   </div>
         ) : (
           <div className="success-message">
-            <h1 id="myDiv"></h1>
+            <h1 id="success-h1"></h1>
             <br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/>
           </div>
         )}

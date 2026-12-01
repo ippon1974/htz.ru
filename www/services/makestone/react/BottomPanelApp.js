@@ -68,7 +68,7 @@ function BottomPanelApp() {
           "elements": "geometry",
           "stylers": [
             {
-              "color": "#efba46"
+              "color": "#fff"
             }
           ]
         },
@@ -120,24 +120,6 @@ function BottomPanelApp() {
   }, []);
 
   if (!YMap) return <div>Loading map...</div>;
-
-  // async function getData() {
-  //   try {
-  //     const response = await fetch('https://htz.ru/api/post/order/makestone/');
-      
-  //     // Проверяем, прошел ли запрос успешно
-  //     if (!response.ok) {
-  //       throw new Error('Ошибка на сервере');
-  //     }
-      
-  //     const data = await response.json();
-  //     console.log('Данные JSON ', data);
-      
-  //   } catch (error) {
-  //     console.log('Что-то пошло не так:', error.message);
-  //   }
-  // }
-  // getData();
 
  // 1. Create a reference to target the first input element
  const inputRef = useRef(null);
@@ -219,7 +201,7 @@ function BottomPanelApp() {
 	  e.preventDefault();
 
     if(nameValid && phoneValid && emailValid && messageValid && !checkValid){
-        console.log(`Имя: ${name} Телефон: ${phone} Почта: ${email} Сообщение: ${message} Права ${check}`);
+        //console.log(`Имя: ${name} Телефон: ${phone} Почта: ${email} Сообщение: ${message} Права ${check}`);
         
     async function getData() {
           //const jsonTotal = JSON.stringify(formData);
@@ -319,7 +301,7 @@ function BottomPanelApp() {
           left: 0,
           right: 0,
           bottom: isPanelOpen ? '0' : '-100%', 
-          backgroundColor: '#efba46',
+          backgroundColor: '#ffffff',
           padding: '20px 20px',
 		      borderTopLeftRadius: '0px',
           borderTopRightRadius: '0px',
@@ -349,11 +331,14 @@ function BottomPanelApp() {
       <div>
     
 <div className="parent">
-    <div className="modal_header"><h1>Предварительный запрос 25: {textTitle}.</h1>
+    <div className="modal_header"><div className="pre-request">Предварительный запрос</div><h1>{textTitle}</h1>
     <h2>Мы постараемся ответить на ваш запрос в течении 5-6 часов в рабочее время.</h2>
     </div>
     <div className="modal_address">
       <p className="block_head">Российская Федерация, 121357, г.Москва, Можайский (ЗАО), ул.Верейская,д.29 С 82</p>
+      <p className="block_head">Пн-Пт с 9:00 до 19:00. Выходные дни: суббота и воскресенье.</p>
+      <p className="block_head">Контактный телефон: +7 (925) 585-33-71 (MAX)</p>
+      <p className="block_head">Электронная почта: mail@htz.ru</p>
     </div>
     <div className="modal_form">
       
@@ -418,7 +403,7 @@ function BottomPanelApp() {
             <div>
             <button className="button" onClick={hiddenFieldsClick}
             style={{
-              backgroundColor:!nameValid || !phoneValid || !emailValid || !messageValid || checkValid?'#CCCC00':'green',
+              backgroundColor:!nameValid || !phoneValid || !emailValid || !messageValid || checkValid?'#CCC':'green',
               cursor:!nameValid || !phoneValid || !emailValid || !messageValid || checkValid?'none':'pointer',
               color:!nameValid || !phoneValid || !emailValid || !messageValid || checkValid?'grey':'white'
             }}
@@ -432,14 +417,13 @@ function BottomPanelApp() {
     </div>
     
     <div className="modal_contacts">
-      <p className="block_head">Пн-Пт с 9:00 до 19:00. Выходные дни: суббота и воскресенье.
-      Контактный телефон: +7 (925) 585-33-71 (MAX)
-      Электронная почта: mail@htz.ru</p>
+      <p className="block_head"></p>
     </div>
+
     <div className="modal_map">
-
+    <h3>Расположение офиса и производства на карте</h3>
     <div ref={mapRef} style={{ width: '100%', height: '500px' }} />;
-
+        
     </div>
     <div className="modal_copy">&copy; 2004&mdash;{year} «СПМ»</div>
 </div>

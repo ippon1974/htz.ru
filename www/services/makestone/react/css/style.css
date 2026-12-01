@@ -40,17 +40,29 @@
   padding: 0px 10px;
 }
 
+.modal_header div {
+  font-family: "Roboto", "Arial", sans-serif;
+  font-size: 1.0em;
+  margin: 0; padding: 2px 4px;
+  display: inline-block;
+  background: #FFFFCC;
+  border-radius: 5px;
+}
+
 .modal_header h1 {
   font-family: "Roboto", "Arial", sans-serif;
-  color: #600;
-  font-size: 2.6em;
+  color: #000;
+  font-size: 3.2em;
+  text-transform: uppercase;
+  font-weight: 900;
+  margin: 0; padding: 0;
 }
 
 .modal_header h2 {
   font-family: "Roboto", "Arial", sans-serif;
   border-bottom: 1px dotted #600;
   padding: 0 0 0.5em 0;
-  color: #600;
+  color: #000;
   font-weight: normal;
 }
 
@@ -63,10 +75,11 @@
 
 .modal_address .block_head {
   padding: 0; margin: 0;
-  font-size: 1.5em;
+  font-size: 1.2em;
   font-family: "Roboto", "Arial", sans-serif;
   font-weight: normal;
-  color: #600;
+  padding: 10px 0 0 0;
+  color: #000;
 }
 
 .modal_form {
@@ -82,8 +95,8 @@
 .modal_form div label {
   text-transform: uppercase;
   font-family: "Roboto", "Arial", sans-serif;
-  font-size: 0.8em;
-  color: #600;
+  font-size: 0.7em;
+  color: #000000;
 }
 
 .modal_form div .policy {
@@ -165,14 +178,23 @@ textarea {
 
 .modal_contacts .block_head {
   padding: 0; margin: 0;
-  font-size: 1.5em;
+  font-size: 1.2em;
   font-family: "Roboto", "Arial", sans-serif;
   font-weight: normal;
-  color: #600;
+  color: #000;
 }
 
 .modal_map {
   grid-area: map;
+}
+
+.modal_map h3 {
+  font-family: "Roboto", "Arial", sans-serif;
+  color: #000;
+  font-size: 3.2em;
+  text-transform: uppercase;
+  font-weight: 900;
+  margin: 0; padding: 10px 0;
 }
 
 .modal_copy {
@@ -204,6 +226,10 @@ textarea {
     font-size: 1.2em;
   }
 
+  .modal_map h3 {
+    font-size: 1.8em;
+  }
+
 }
 
 @media (max-width:361px){
@@ -227,6 +253,10 @@ textarea {
   .modal_header h2 {
     font-size: 1.2em;
   }
+
+  .modal_map h3 {
+    font-size: 1.8em;
+  }
 }
 
 @media (max-width:376px){
@@ -249,6 +279,10 @@ textarea {
   .modal_header h2 {
     font-size: 1.2em;
   }
+
+  .modal_map h3 {
+    font-size: 1.8em;
+  }
 }
 
 @media (max-width:384px){
@@ -270,6 +304,10 @@ textarea {
 
   .modal_header h2 {
     font-size: 1.2em;
+  }
+
+  .modal_map h3 {
+    font-size: 1.8em;
   }
 }
 
@@ -294,6 +332,9 @@ textarea {
   .modal_header h2 {
     font-size: 1.2em;
   }
+  .modal_map h3 {
+    font-size: 1.8em;
+  }
 }
 
 @media (max-width:394px){
@@ -315,6 +356,10 @@ textarea {
 
   .modal_header h2 {
     font-size: 1.2em;
+  }
+
+  .modal_map h3 {
+    font-size: 1.8em;
   }
 }
 
@@ -339,6 +384,9 @@ textarea {
   .modal_header h2 {
     font-size: 1.3em;
   }
+  .modal_map h3 {
+    font-size: 1.9em;
+  }
 }
 
 @media (max-width:429px){
@@ -361,6 +409,9 @@ textarea {
 
   .modal_header h2 {
     font-size: 1.3em;
+  }
+  .modal_map h3 {
+    font-size: 1.9em;
   }
  
 }
@@ -385,6 +436,11 @@ textarea {
   .modal_header h2 {
     font-size: 1.3em;
   }
+
+  .modal_map h3 {
+    font-size: 1.9em;
+  }
+  
 }
 
 @media (max-width:441px){
@@ -407,6 +463,10 @@ textarea {
   .modal_header h2 {
     font-size: 1.3em;
   }
+  .modal_map h3 {
+    font-size: 1.9em;
+  }
+
 }
 
 @media (max-width:481px) {
