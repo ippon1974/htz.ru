@@ -28,8 +28,8 @@ $orderUser[^db::getOrderUseer[$id]]
    $.to[Камнеобработка: <mail@htz.ru>]
    $.subject[Запрос с сайта. Камнеобработка.]
    $.text[
-   $orderUser.page_title, 
-   $orderUser.user_name, $orderUser.user_phone, 
+   $orderUser.page_title
+   $orderUser.user_name, $orderUser.user_phone
    $orderUser.user_message
    -------------------------------------------------------
    $orderUser.dt
