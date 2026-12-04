@@ -14,7 +14,7 @@
  #my-container  .modalHeight{
     max-height: 65vh;
     overflow-y: auto;
-    scrollbar-color: green #f1f1f1;
+    scrollbar-color: #050565 #f1f1f1;
     scrollbar-width: thin;
   }
 
@@ -22,7 +22,11 @@
     max-height: 65vh;
   }
 
-.parent {
+  .my-container{
+    background: #D7E7F7;
+  }
+
+  .parent {
   display: grid;
   grid-template-areas:
     "head head head"
@@ -32,7 +36,6 @@
   /* grid-template-columns: 25% 40% 35%; */
   /* grid-template-columns: 1fr 2fr 1fr; */
   grid-template-columns: 20%  50%  30%;
-
 }
 
 .modal_header {
@@ -42,17 +45,17 @@
 
 .modal_header div {
   font-family: "Roboto", "Arial", sans-serif;
-  font-size: 1.0em;
-  margin: 0; padding: 2px 4px;
+  font-size: 1.5em;
+  color: #050565;
+  margin: 0; padding: 2px 4px 10px 0;
   display: inline-block;
-  background: #FFFFCC;
   border-radius: 5px;
 }
 
 .modal_header h1 {
   font-family: "Roboto", "Arial", sans-serif;
-  color: #000;
-  font-size: 3.2em;
+  color: #050565;
+  font-size: 4.2em;
   text-transform: uppercase;
   font-weight: 900;
   margin: 0; padding: 0;
@@ -60,16 +63,15 @@
 
 .modal_header h2 {
   font-family: "Roboto", "Arial", sans-serif;
-  border-bottom: 1px dotted #600;
+  border-bottom: 2px dotted #050565;
   padding: 0 0 0.5em 0;
-  color: #000;
+  color: #050565;
   font-weight: normal;
 }
 
 .modal_address {
   grid-area: address;
   display: block;
-  /* background-color: green; */
   padding: 5px 10px;
 }
 
@@ -79,7 +81,7 @@
   font-family: "Roboto", "Arial", sans-serif;
   font-weight: normal;
   padding: 10px 0 0 0;
-  color: #000;
+  color: #050565;
 }
 
 .modal_form {
@@ -96,7 +98,7 @@
   text-transform: uppercase;
   font-family: "Roboto", "Arial", sans-serif;
   font-size: 0.7em;
-  color: #000000;
+  color: #050565;
 }
 
 .modal_form div .policy {
@@ -124,21 +126,23 @@
     cursor: pointer;
     width: 1.45rem;
     height: 1.45rem;
-    border: 1px solid red;
+    border: 1px solid gray;
     border-radius: 0;
-    background-color: #fff;
-    transition: color 0.15s ease-in-out, background-color 0.15s ease-in-out, border-color 0.15s ease-in-out, box-shadow 0.15s ease-in-out;
+    background-color: #FFE4E1;
+    transition: color 0.15s ease-in-out, 
+    background-color 0.15s ease-in-out, 
+    border-color 0.15s ease-in-out, 
+    box-shadow 0.15s ease-in-out;
     margin: 0;
     padding: 10px;
 }
 
 #my-container > div.modalHeight > div > div > div.modal_form > form > div.checkbox-container input[type="checkbox"]:checked{
   border-radius: 0;
-  background-color:green;
-  border: 1px solid green;
+  background-color:#050565;
+  border: 1px solid #050565;
   background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3e%3cpath fill='none' stroke='%23fff' stroke-linecap='round' stroke-linejoin='round' stroke-width='3' d='m6 10 3 3 6-6'/%3e%3c/svg%3e");
 }
-
 
 textarea {
   overflow: hidden;
@@ -146,6 +150,7 @@ textarea {
   width: 100%;
   box-sizing: border-box;
   height: 6em;
+  border: 1px solid #050565;
   font-size: 1.65em;
 }
 
@@ -166,7 +171,10 @@ textarea {
   text-decoration: none;
   display: inline-block;
   font-size: 16px;
-  transition: color 0.15s ease-in-out, background-color 0.15s ease-in-out, border-color 0.15s ease-in-out, box-shadow 0.15s ease-in-out;
+  transition: color 0.15s ease-in-out, 
+  background-color 0.15s ease-in-out, 
+  border-color 0.15s ease-in-out, 
+  box-shadow 0.15s ease-in-out;
   cursor: pointer;
 }
 
@@ -190,35 +198,48 @@ textarea {
 
 .modal_map h3 {
   font-family: "Roboto", "Arial", sans-serif;
-  color: #000;
+  color: #050565;
   font-size: 3.2em;
   text-transform: uppercase;
   font-weight: 900;
-  margin: 0; padding: 10px 0;
+  margin: 0.5em 0 0 0; padding: 10px 0;
+}
+
+.map-border {
+  width: 95%;
+  border: 10px solid #2680ec;
 }
 
 .modal_copy {
   grid-area: copypage;
   color: darkgrey;
+  font-size: 0.8em;
+  margin: 1em 0;
 }
 
-.success-message{
-  background: white;
-}
-
-#success-h1{
-  font-family: "Arial", "Roboto", sans-serif;
-  color: green;
-  font-size: 3.2em;
+.success-message #success-h1{
+  font-size: 3.1em;
+  color: #050565;
+  font-weight: bold;
   text-transform: uppercase;
-  font-weight: 900;
-  margin: 0; padding: 0;
 }
 
-#success-p{
-  font-family: "Roboto", "Arial", sans-serif;
-  color: green;
-  font-size: 2.2em;
+.success-message #success-p{
+  font-size: 1.5em;
+  color: #050565;
+  font-weight: bold;
+  text-transform: uppercase;
+}
+
+.success-message #success-adress{
+  font-size:1.1em;
+}
+
+.success-message #success-copy{
+  border-top: 1px dotted #050565;
+  margin: 0; padding: 10px 0 30px 0;
+  font-size: 0.7em;
+  color:darkgray;
 }
 
 @media (max-width:321px){
@@ -234,28 +255,59 @@ textarea {
   }
 
   #my-container  .modalHeight{
-    scrollbar-color: green #f1f1f1;
+    scrollbar-color: #050565 #f1f1f1;
+    scrollbar-width: none;
+  }
+
+  .modal_header div {
+    font-size: 0.9em;
+    margin: 0; padding: 0 0 10px 0;
   }
 
   .modal_header h1 {
-    font-size: 1.5em;
+    font-size: 1.1em;
   }
 
   .modal_header h2 {
-    font-size: 1.0em;
+    font-size: 0.9em;
+    padding: 10px 0 10px 0;
+    border-top: 1px dotted #050565;
+    border-bottom: 1px dotted #050565;
   }
 
-  .modal_map h3 {
-    font-size: 1.5em;
+  .modal_address  {
+    border-top: 1px dotted #050565;
+    font-size: 0.7em;
+    color: #050565;
+    margin: 0; padding: 0;
+  }
+
+  .modal_form div {
+    font-size: 0.7em;
+  }
+
+  .modal_form div label {
+    font-size: 0.85em;
+  }
+
+  .modal_copy {
+    border-top: 1px dotted #050565;
+    margin: 0; padding: 15px 0 0 0;
+    font-size: 0.6em;
+  }
+
+  .modal_map {
+    display: none;
   }
 
   .success-message #success-h1{
     font-size: 1.5em;
+    color: #050565;
   }
   
   .success-message #success-p{
     font-size: 0.8em;
-    color: green;
+    color: #050565;
     font-weight: bold;
     text-transform: uppercase;
   }
@@ -264,7 +316,14 @@ textarea {
     font-size: 0.7em;
   }
 
+  .success-message #success-copy{
+    border-top: 1px dotted #050565;
+    margin: 0; padding: 10px 0 30px 0;
+    font-size: 0.5em;
+    color:darkgray;
+  }
 }
+
 
 @media (max-width:361px){
   .parent{
@@ -275,38 +334,77 @@ textarea {
             "map map map"
             "contacts contacts contacts"
             "copypage copypage copypage";
-  }
-  #my-container  .modalHeight{
-    scrollbar-color: green #f1f1f1;
+    grid-template-columns: auto; 
   }
 
- .modal_header h1 {
-    font-size: 1.8em;
+  #my-container  .modalHeight{
+    scrollbar-color: #050565 #f1f1f1;
+    scrollbar-width: none;
+  }
+
+  .modal_header div {
+    font-size: 0.9em;
+    margin: 0; padding: 0 0 10px 0;
+  }
+
+  .modal_header h1 {
+    font-size: 1.3em;
   }
 
   .modal_header h2 {
-    font-size: 1.2em;
+    font-size: 1.0em;
+    padding: 10px 0 10px 0;
+    border-top: 1px dotted #050565;
+    border-bottom: 1px dotted #050565;
   }
 
-  .modal_map h3 {
-    font-size: 1.8em;
+  .modal_address  {
+    border-top: 1px dotted #050565;
+    font-size: 0.8em;
+    color: #050565;
+    margin: 0; padding: 0;
   }
 
+  .modal_form div {
+    font-size: 0.8em;
+  }
+
+  .modal_form div label {
+    font-size: 0.87em;
+  }
+
+  .modal_copy {
+    border-top: 1px dotted #050565;
+    margin: 0; padding: 15px 0 0 0;
+    font-size: 0.7em;
+  }
+
+  .modal_map {
+    display: none;
+  }
+  
   .success-message #success-h1{
-    font-size: 1.5em;
+    font-size: 1.6em;
+    color: #050565;
   }
   
   .success-message #success-p{
-    font-size: 0.8em;
-    color: green;
+    font-size: 0.9em;
+    color: #050565;
     font-weight: bold;
     text-transform: uppercase;
   }
 
   .success-message #success-adress{
-    font-size: 0.7em;
+    font-size: 0.8em;
   }
 
+  .success-message #success-copy{
+    border-top: 1px dotted #050565;
+    margin: 0; padding: 10px 0 30px 0;
+    font-size: 0.6em;
+    color:darkgray;
+  }
 }
 
 @media (max-width:376px){
@@ -318,35 +416,76 @@ textarea {
             "map map map"
             "contacts contacts contacts"
             "copypage copypage copypage";
+    grid-template-columns: auto; 
   }
+
   #my-container  .modalHeight{
-    scrollbar-color: green #f1f1f1;
+    scrollbar-color: #050565 #f1f1f1;
+    scrollbar-width: none;
   }
+
+  .modal_header div {
+    font-size: 0.9em;
+    margin: 0; padding: 0 0 10px 0;
+  }
+
   .modal_header h1 {
-    font-size: 1.8em;
+    font-size: 1.3em;
   }
 
   .modal_header h2 {
-    font-size: 1.2em;
+    font-size: 1.0em;
+    padding: 10px 0 10px 0;
+    border-top: 1px dotted #050565;
+    border-bottom: 1px dotted #050565;
   }
 
-  .modal_map h3 {
-    font-size: 1.8em;
-  }
-
-  .success-message #success-h1{
-    font-size: 1.5em;
-  }
-
-  .success-message #success-p{
+  .modal_address  {
+    border-top: 1px dotted #050565;
     font-size: 0.8em;
-    color: green;
+    color: #050565;
+    margin: 0; padding: 0;
+  }
+
+  .modal_form div {
+    font-size: 0.8em;
+  }
+
+  .modal_form div label {
+    font-size: 0.87em;
+  }
+
+  .modal_copy {
+    border-top: 1px dotted #050565;
+    margin: 0; padding: 15px 0 0 0;
+    font-size: 0.7em;
+  }
+
+  .modal_map {
+    display: none;
+  }
+  
+  .success-message #success-h1{
+    font-size: 1.6em;
+    color: #050565;
+  }
+  
+  .success-message #success-p{
+    font-size: 0.9em;
+    color: #050565;
     font-weight: bold;
     text-transform: uppercase;
   }
 
   .success-message #success-adress{
-    font-size: 0.7em;
+    font-size: 0.8em;
+  }
+
+  .success-message #success-copy{
+    border-top: 1px dotted #050565;
+    margin: 0; padding: 10px 0 30px 0;
+    font-size: 0.6em;
+    color:darkgray;
   }
 }
 
@@ -359,38 +498,77 @@ textarea {
             "map map map"
             "contacts contacts contacts"
             "copypage copypage copypage";
+    grid-template-columns: auto; 
   }
+
   #my-container  .modalHeight{
-    scrollbar-color: green #f1f1f1;
+    scrollbar-color: #050565 #f1f1f1;
+    scrollbar-width: none;
   }
+
+  .modal_header div {
+    font-size: 0.9em;
+    margin: 0; padding: 0 0 10px 0;
+  }
+
   .modal_header h1 {
-    font-size: 1.8em;
+    font-size: 1.3em;
   }
 
   .modal_header h2 {
-    font-size: 1.2em;
+    font-size: 1.0em;
+    padding: 10px 0 10px 0;
+    border-top: 1px dotted #050565;
+    border-bottom: 1px dotted #050565;
   }
 
-  .modal_map h3 {
-    font-size: 1.8em;
-  }
-
-  .success-message #success-h1{
-    font-size: 1.5em;
-  }
-
-  .success-message #success-p{
+  .modal_address  {
+    border-top: 1px dotted #050565;
     font-size: 0.8em;
-    color: green;
+    color: #050565;
+    margin: 0; padding: 0;
+  }
+
+  .modal_form div {
+    font-size: 0.8em;
+  }
+
+  .modal_form div label {
+    font-size: 0.87em;
+  }
+
+  .modal_copy {
+    border-top: 1px dotted #050565;
+    margin: 0; padding: 15px 0 0 0;
+    font-size: 0.7em;
+  }
+
+  .modal_map {
+    display: none;
+  }
+  
+  .success-message #success-h1{
+    font-size: 1.6em;
+    color: #050565;
+  }
+  
+  .success-message #success-p{
+    font-size: 0.9em;
+    color: #050565;
     font-weight: bold;
     text-transform: uppercase;
   }
 
   .success-message #success-adress{
-    font-size: 0.7em;
+    font-size: 0.8em;
   }
 
-
+  .success-message #success-copy{
+    border-top: 1px dotted #050565;
+    margin: 0; padding: 10px 0 30px 0;
+    font-size: 0.6em;
+    color:darkgray;
+  }
 }
 
 @media (max-width:386px){
@@ -402,37 +580,77 @@ textarea {
             "map map map"
             "contacts contacts contacts"
             "copypage copypage copypage";
+    grid-template-columns: auto; 
   }
+
   #my-container  .modalHeight{
-    scrollbar-color: green #f1f1f1;
+    scrollbar-color: #050565 #f1f1f1;
+    scrollbar-width: none;
+  }
+
+  .modal_header div {
+    font-size: 0.9em;
+    margin: 0; padding: 0 0 10px 0;
   }
 
   .modal_header h1 {
-    font-size: 1.8em;
+    font-size: 1.3em;
   }
 
   .modal_header h2 {
-    font-size: 1.2em;
-  }
-  .modal_map h3 {
-    font-size: 1.8em;
-  }
-
-  .success-message #success-h1{
-    font-size: 1.5em;
+    font-size: 1.0em;
+    padding: 10px 0 10px 0;
+    border-top: 1px dotted #050565;
+    border-bottom: 1px dotted #050565;
   }
 
-  .success-message #success-p{
+  .modal_address  {
+    border-top: 1px dotted #050565;
     font-size: 0.8em;
-    color: green;
+    color: #050565;
+    margin: 0; padding: 0;
+  }
+
+  .modal_form div {
+    font-size: 0.8em;
+  }
+
+  .modal_form div label {
+    font-size: 0.87em;
+  }
+
+  .modal_copy {
+    border-top: 1px dotted #050565;
+    margin: 0; padding: 15px 0 0 0;
+    font-size: 0.7em;
+  }
+
+  .modal_map {
+    display: none;
+  }
+  
+  .success-message #success-h1{
+    font-size: 1.6em;
+    color: #050565;
+  }
+  
+  .success-message #success-p{
+    font-size: 0.9em;
+    color: #050565;
     font-weight: bold;
     text-transform: uppercase;
   }
 
   .success-message #success-adress{
-    font-size: 0.7em;
+    font-size: 0.8em;
   }
 
+  .success-message #success-copy{
+    border-top: 1px dotted #050565;
+    margin: 0; padding: 10px 0 30px 0;
+    font-size: 0.6em;
+    color:darkgray;
+  }
 }
 
 @media (max-width:394px){
@@ -444,37 +662,77 @@ textarea {
             "map map map"
             "contacts contacts contacts"
             "copypage copypage copypage";
+    grid-template-columns: auto; 
   }
+
   #my-container  .modalHeight{
-    scrollbar-color: green #f1f1f1;
+    scrollbar-color: #050565 #f1f1f1;
+    scrollbar-width: none;
   }
+
+  .modal_header div {
+    font-size: 0.9em;
+    margin: 0; padding: 0 0 10px 0;
+  }
+
   .modal_header h1 {
-    font-size: 1.8em;
+    font-size: 1.3em;
   }
 
   .modal_header h2 {
-    font-size: 1.2em;
+    font-size: 1.0em;
+    padding: 10px 0 10px 0;
+    border-top: 1px dotted #050565;
+    border-bottom: 1px dotted #050565;
   }
 
-  .modal_map h3 {
-    font-size: 1.8em;
+  .modal_address  {
+    border-top: 1px dotted #050565;
+    font-size: 0.8em;
+    color: #050565;
+    margin: 0; padding: 0;
   }
 
+  .modal_form div {
+    font-size: 0.8em;
+  }
+
+  .modal_form div label {
+    font-size: 0.87em;
+  }
+
+  .modal_copy {
+    border-top: 1px dotted #050565;
+    margin: 0; padding: 15px 0 0 0;
+    font-size: 0.7em;
+  }
+
+  .modal_map {
+    display: none;
+  }
+  
   .success-message #success-h1{
-    font-size: 1.5em;
+    font-size: 1.6em;
+    color: #050565;
   }
   
   .success-message #success-p{
-    font-size: 0.8em;
-    color: green;
+    font-size: 0.9em;
+    color: #050565;
     font-weight: bold;
     text-transform: uppercase;
   }
 
   .success-message #success-adress{
-    font-size: 0.7em;
+    font-size: 0.8em;
   }
 
+  .success-message #success-copy{
+    border-top: 1px dotted #050565;
+    margin: 0; padding: 10px 0 30px 0;
+    font-size: 0.6em;
+    color:darkgray;
+  }
 }
 
 @media (max-width:415px){
@@ -486,37 +744,77 @@ textarea {
             "map map map"
             "contacts contacts contacts"
             "copypage copypage copypage";
+    grid-template-columns: auto; 
   }
+
   #my-container  .modalHeight{
-    scrollbar-color: green #f1f1f1;
+    scrollbar-color: #050565 #f1f1f1;
+    scrollbar-width: none;
+  }
+
+  .modal_header div {
+    font-size: 0.9em;
+    margin: 0; padding: 0 0 10px 0;
   }
 
   .modal_header h1 {
-    font-size: 1.9em;
+    font-size: 1.3em;
   }
 
   .modal_header h2 {
-    font-size: 1.3em;
-  }
-  .modal_map h3 {
-    font-size: 1.9em;
+    font-size: 1.0em;
+    padding: 10px 0 10px 0;
+    border-top: 1px dotted #050565;
+    border-bottom: 1px dotted #050565;
   }
 
+  .modal_address  {
+    border-top: 1px dotted #050565;
+    font-size: 0.8em;
+    color: #050565;
+    margin: 0; padding: 0;
+  }
+
+  .modal_form div {
+    font-size: 0.8em;
+  }
+
+  .modal_form div label {
+    font-size: 0.87em;
+  }
+
+  .modal_copy {
+    border-top: 1px dotted #050565;
+    margin: 0; padding: 15px 0 0 0;
+    font-size: 0.7em;
+  }
+
+  .modal_map {
+    display: none;
+  }
+  
   .success-message #success-h1{
-    font-size: 1.5em;
+    font-size: 1.6em;
+    color: #050565;
   }
   
   .success-message #success-p{
-    font-size: 0.8em;
-    color: green;
+    font-size: 0.9em;
+    color: #050565;
     font-weight: bold;
     text-transform: uppercase;
   }
 
   .success-message #success-adress{
-    font-size: 0.7em;
+    font-size: 0.8em;
   }
 
+  .success-message #success-copy{
+    border-top: 1px dotted #050565;
+    margin: 0; padding: 10px 0 30px 0;
+    font-size: 0.6em;
+    color:darkgray;
+  }
 }
 
 @media (max-width:429px){
@@ -528,37 +826,77 @@ textarea {
             "map map map"
             "contacts contacts contacts"
             "copypage copypage copypage";
+    grid-template-columns: auto; 
   }
+
   #my-container  .modalHeight{
-    scrollbar-color: green #f1f1f1;
+    scrollbar-color: #050565 #f1f1f1;
+    scrollbar-width: none;
   }
-  
+
+  .modal_header div {
+    font-size: 0.9em;
+    margin: 0; padding: 0 0 10px 0;
+  }
+
   .modal_header h1 {
-    font-size: 1.9em;
+    font-size: 1.3em;
   }
 
   .modal_header h2 {
-    font-size: 1.3em;
-  }
-  .modal_map h3 {
-    font-size: 1.9em;
+    font-size: 1.0em;
+    padding: 10px 0 10px 0;
+    border-top: 1px dotted #050565;
+    border-bottom: 1px dotted #050565;
   }
 
+  .modal_address  {
+    border-top: 1px dotted #050565;
+    font-size: 0.8em;
+    color: #050565;
+    margin: 0; padding: 0;
+  }
+
+  .modal_form div {
+    font-size: 0.8em;
+  }
+
+  .modal_form div label {
+    font-size: 0.87em;
+  }
+
+  .modal_copy {
+    border-top: 1px dotted #050565;
+    margin: 0; padding: 15px 0 0 0;
+    font-size: 0.7em;
+  }
+
+  .modal_map {
+    display: none;
+  }
+  
   .success-message #success-h1{
-    font-size: 1.5em;
+    font-size: 1.6em;
+    color: #050565;
   }
   
   .success-message #success-p{
-    font-size: 0.8em;
-    color: green;
+    font-size: 0.9em;
+    color: #050565;
     font-weight: bold;
     text-transform: uppercase;
   }
 
   .success-message #success-adress{
-    font-size: 0.7em;
+    font-size: 0.8em;
   }
- 
+
+  .success-message #success-copy{
+    border-top: 1px dotted #050565;
+    margin: 0; padding: 10px 0 30px 0;
+    font-size: 0.6em;
+    color:darkgray;
+  }
 }
 
 @media (max-width:431px){
@@ -570,37 +908,77 @@ textarea {
             "map map map"
             "contacts contacts contacts"
             "copypage copypage copypage";
-  }
-  #my-container  .modalHeight{
-    scrollbar-color: green #f1f1f1;
-  }
-  .modal_header h1 {
-    font-size: 1.9em;
+    grid-template-columns: auto; 
   }
 
-  .modal_header h2 {
+  #my-container  .modalHeight{
+    scrollbar-color: #050565 #f1f1f1;
+    scrollbar-width: none;
+  }
+
+  .modal_header div {
+    font-size: 0.9em;
+    margin: 0; padding: 0 0 10px 0;
+  }
+
+  .modal_header h1 {
     font-size: 1.3em;
   }
 
-  .modal_map h3 {
-    font-size: 1.9em;
+  .modal_header h2 {
+    font-size: 1.0em;
+    padding: 10px 0 10px 0;
+    border-top: 1px dotted #050565;
+    border-bottom: 1px dotted #050565;
   }
 
+  .modal_address  {
+    border-top: 1px dotted #050565;
+    font-size: 0.8em;
+    color: #050565;
+    margin: 0; padding: 0;
+  }
+
+  .modal_form div {
+    font-size: 0.8em;
+  }
+
+  .modal_form div label {
+    font-size: 0.87em;
+  }
+
+  .modal_copy {
+    border-top: 1px dotted #050565;
+    margin: 0; padding: 15px 0 0 0;
+    font-size: 0.7em;
+  }
+
+  .modal_map {
+    display: none;
+  }
+  
   .success-message #success-h1{
-    font-size: 1.5em;
+    font-size: 1.6em;
+    color: #050565;
   }
   
   .success-message #success-p{
-    font-size: 0.8em;
-    color: green;
+    font-size: 0.9em;
+    color: #050565;
     font-weight: bold;
     text-transform: uppercase;
   }
 
   .success-message #success-adress{
-    font-size: 0.7em;
+    font-size: 0.8em;
   }
-  
+
+  .success-message #success-copy{
+    border-top: 1px dotted #050565;
+    margin: 0; padding: 10px 0 30px 0;
+    font-size: 0.6em;
+    color:darkgray;
+  }
 }
 
 @media (max-width:441px){
@@ -612,37 +990,79 @@ textarea {
             "map map map"
             "contacts contacts contacts"
             "copypage copypage copypage";
+    grid-template-columns: auto; 
   }
+
   #my-container  .modalHeight{
-    scrollbar-color: green #f1f1f1;
+    scrollbar-color: #050565 #f1f1f1;
+    scrollbar-width: none;
   }
+
+  .modal_header div {
+    font-size: 0.9em;
+    margin: 0; padding: 0 0 10px 0;
+  }
+
   .modal_header h1 {
-    font-size: 1.9em;
+    font-size: 1.3em;
   }
 
   .modal_header h2 {
-    font-size: 1.3em;
-  }
-  .modal_map h3 {
-    font-size: 1.9em;
+    font-size: 1.0em;
+    padding: 10px 0 10px 0;
+    border-top: 1px dotted #050565;
+    border-bottom: 1px dotted #050565;
   }
 
+  .modal_address  {
+    border-top: 1px dotted #050565;
+    font-size: 0.8em;
+    color: #050565;
+    margin: 0; padding: 0;
+  }
+
+  .modal_form div {
+    font-size: 0.8em;
+  }
+
+  .modal_form div label {
+    font-size: 0.87em;
+  }
+
+  .modal_copy {
+    border-top: 1px dotted #050565;
+    margin: 0; padding: 15px 0 0 0;
+    font-size: 0.7em;
+  }
+
+  .modal_map {
+    display: none;
+  }
+  
   .success-message #success-h1{
-    font-size: 1.5em;
+    font-size: 1.6em;
+    color: #050565;
   }
   
   .success-message #success-p{
-    font-size: 0.8em;
-    color: green;
+    font-size: 0.9em;
+    color: #050565;
     font-weight: bold;
     text-transform: uppercase;
   }
 
   .success-message #success-adress{
-    font-size: 0.7em;
+    font-size: 0.8em;
   }
 
+  .success-message #success-copy{
+    border-top: 1px dotted #050565;
+    margin: 0; padding: 10px 0 30px 0;
+    font-size: 0.6em;
+    color:darkgray;
+  }
 }
+
 
 @media (max-width:481px) {
   .parent{
@@ -654,8 +1074,74 @@ textarea {
             "contacts contacts contacts"
             "copypage copypage copypage";
   }
+
   #my-container  .modalHeight{
-    scrollbar-color: green #f1f1f1;
+    scrollbar-color: #050565 #f1f1f1;
+    scrollbar-width: none;
+  }
+
+  .modal_header div {
+    font-size: 1.0em;
+    margin: 0; padding: 0 0 10px 0;
+  }
+
+  .modal_header h1 {
+    font-size: 1.7em;
+  }
+
+  .modal_header h2 {
+    font-size: 1.0em;
+    padding: 10px 0 10px 0;
+    border-top: 1px dotted #050565;
+    border-bottom: 1px dotted #050565;
+  }
+
+  .modal_address  {
+    border-top: 1px dotted #050565;
+    font-size: 0.8em;
+    color: #050565;
+    margin: 0; padding: 0;
+  }
+
+  .modal_form div {
+    font-size: 0.8em;
+  }
+
+  .modal_form div label {
+    font-size: 0.87em;
+  }
+
+  .modal_copy {
+    border-top: 1px dotted #050565;
+    margin: 0; padding: 15px 0 0 0;
+    font-size: 0.7em;
+  }
+
+  .modal_map {
+    display: none;
+  }
+  
+  .success-message #success-h1{
+    font-size: 1.7em;
+    color: #050565;
+  }
+  
+  .success-message #success-p{
+    font-size: 1.0em;
+    color: #050565;
+    font-weight: bold;
+    text-transform: uppercase;
+  }
+
+  .success-message #success-adress{
+    font-size: 0.9em;
+  }
+
+  .success-message #success-copy{
+    border-top: 1px dotted #050565;
+    margin: 0; padding: 10px 0 30px 0;
+    font-size: 0.7em;
+    color:darkgray;
   }
 }
 
@@ -669,6 +1155,86 @@ textarea {
             "contacts contacts contacts"
             "copypage copypage copypage";
   }
+  
+  #my-container  .modalHeight{
+    scrollbar-color: #050565 #f1f1f1;
+    scrollbar-width: none;
+  }
+
+  .modal_header div {
+    font-size: 1.3em;
+    margin: 0; padding: 0 0 10px 0;
+  }
+
+  .modal_header h1 {
+    font-size: 2.7em;
+  }
+
+  .modal_header h2 {
+    font-size: 1.5em;
+    padding: 10px 0 10px 0;
+    border-top: 1px dotted #050565;
+    border-bottom: 1px dotted #050565;
+  }
+
+  .modal_address  {
+    border-top: 1px dotted #050565;
+    border-bottom: 1px dotted #050565;
+    font-size: 1.1em;
+    color: #050565;
+    margin: 0; 
+    padding: 10px 0 20px 0;
+  }
+
+  .modal_map h3 {
+    font-size: 2.7em;
+    padding: 0 0 20px 0;
+  }
+
+  .modal_form div {
+    font-size: 0.8em;
+  }
+
+  .modal_form div label {
+    font-size: 1.0em;
+  }
+
+  .modal_form div .policy {
+    font-size: 1.2em;
+  }
+
+  .modal_form div .policy a {
+    font-size: 1.2em;
+  }
+
+  .modal_copy {
+    border-top: 1px dotted #050565;
+    margin: 0; padding: 15px 0 0 0;
+    font-size: 1.0em;
+  }
+
+  .success-message #success-h1{
+    font-size: 2.7em;
+    color: #050565;
+  }
+  
+  .success-message #success-p{
+    font-size: 1.3em;
+    color: #050565;
+    font-weight: bold;
+    text-transform: uppercase;
+  }
+
+  .success-message #success-adress{
+    font-size:1.1em;
+  }
+
+  .success-message #success-copy{
+    border-top: 1px dotted #050565;
+    margin: 0; padding: 10px 0 30px 0;
+    font-size: 0.7em;
+    color:darkgray;
+  }
 }
 
 @media (max-width:1024px) {
@@ -681,7 +1247,89 @@ textarea {
             "contacts contacts contacts"
             "copypage copypage copypage";
   }
+  
+  #my-container  .modalHeight{
+    scrollbar-color: #050565 #f1f1f1;
+    scrollbar-width: none;
+  }
+
+  .modal_header div {
+    font-size: 1.3em;
+    margin: 0; padding: 0 0 10px 0;
+  }
+
+  .modal_header h1 {
+    font-size: 2.7em;
+  }
+
+  .modal_header h2 {
+    font-size: 1.5em;
+    padding: 10px 0 10px 0;
+    border-top: 1px dotted #050565;
+    border-bottom: 1px dotted #050565;
+  }
+
+  .modal_address  {
+    border-top: 1px dotted #050565;
+    border-bottom: 1px dotted #050565;
+    font-size: 1.1em;
+    color: #050565;
+    margin: 0; 
+    padding: 10px 0 20px 0;
+  }
+
+  .modal_map h3 {
+    font-size: 2.7em;
+    padding: 0 0 20px 0;
+  }
+
+  .modal_form div {
+    font-size: 0.8em;
+  }
+
+  .modal_form div label {
+    font-size: 1.0em;
+  }
+
+  .modal_form div .policy {
+    font-size: 1.2em;
+  }
+
+  .modal_form div .policy a {
+    font-size: 1.2em;
+  }
+
+  .modal_copy {
+    border-top: 1px dotted #050565;
+    margin: 0; padding: 15px 0 0 0;
+    font-size: 1.0em;
+  }
+
+  .success-message #success-h1{
+    font-size: 2.7em;
+    color: #050565;
+  }
+  
+  .success-message #success-p{
+    font-size: 1.3em;
+    color: #050565;
+    font-weight: bold;
+    text-transform: uppercase;
+  }
+
+  .success-message #success-adress{
+    font-size:1.1em;
+  }
+
+  .success-message #success-copy{
+    border-top: 1px dotted #050565;
+    margin: 0; padding: 10px 0 30px 0;
+    font-size: 0.7em;
+    color:darkgray;
+  }
+
 }
+
 
 .custom-marker{
   background: green;

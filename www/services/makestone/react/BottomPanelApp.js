@@ -68,7 +68,7 @@ function BottomPanelApp() {
           "elements": "geometry",
           "stylers": [
             {
-              "color": "#fff"
+              "color": "#D7E7F7"
             }
           ]
         },
@@ -131,6 +131,15 @@ function BottomPanelApp() {
    }
  }, [inputRef.current]); // Empty dependency array ensures this runs exactly once on mount
 
+   const currentUrl = window.location.href;
+   const d = new Date();
+   const year = d.getFullYear();
+   const month = String(d.getMonth() + 1).padStart(2, '0');
+   const day = String(d.getDate()).padStart(2, '0');
+   const hours = String(d.getHours()).padStart(2, '0');
+   const minutes = String(d.getMinutes()).padStart(2, '0');
+   const seconds = String(d.getSeconds()).padStart(2, '0');
+   const formatted = `${year}-${month}-${day} ${hours}:${minutes}:${seconds}`;
 
   const hiddenFieldsClick = (e) => {
     const form = e.currentTarget.form;
@@ -203,8 +212,7 @@ function BottomPanelApp() {
     if(nameValid && phoneValid && emailValid && messageValid && !checkValid){
         //console.log(`Имя: ${name} Телефон: ${phone} Почта: ${email} Сообщение: ${message} Права ${check}`);
         
-    async function getData() {
-          //const jsonTotal = JSON.stringify(formData);
+    async function getData(year) {
           try {
               const response = await fetch('https://htz.ru/api/post/order/makestone/', {
               method: 'post',
@@ -215,15 +223,17 @@ function BottomPanelApp() {
                 const element = document.getElementById('success-h1');
                 const element_p = document.getElementById('success-p');
                 const element_adress = document.getElementById('success-adress');
+                const element_copy = document.getElementById('success-copy');
                 if (element || element_p  || element_adress) {
                   setTimeout(() => {
-                    element.textContent = "Ваш запрос успешно отправлен!";
-                    element_p.textContent = "Спасибо! Мы постараемся связаться с вами в ближайшее время! ";
+                    element.textContent = "Спасибо! Ваш запрос успешно отправлен!";
+                    element_p.textContent = "Мы постараемся связаться с вами в ближайшее время! ";
                     element_adress.textContent = "Российская Федерация, 121357, г.Москва, Можайский (ЗАО), ул.Верейская,д.29 С 82";
+                    element_copy.innerHTML =`&copy; 2004 &mdash;${year} «СПМ»`;
                   }, 1500);
                   }
               }
-            
+              
             // Проверяем, прошел ли запрос успешно
             if (!response.ok) {
               throw new Error('Ошибка на сервере');
@@ -247,7 +257,7 @@ function BottomPanelApp() {
             console.log(error.message);
           }
       }
-      getData()
+      getData(year)
       } else console.log("The data form is incorrect...");
       
       setIsFormVisible(false);
@@ -265,17 +275,6 @@ function BottomPanelApp() {
 
   ////////////////
 
-   const currentUrl = window.location.href;
-   const d = new Date();
-   const year = d.getFullYear();
-   const month = String(d.getMonth() + 1).padStart(2, '0');
-   const day = String(d.getDate()).padStart(2, '0');
-   const hours = String(d.getHours()).padStart(2, '0');
-   const minutes = String(d.getMinutes()).padStart(2, '0');
-   const seconds = String(d.getSeconds()).padStart(2, '0');
-   const formatted = `${year}-${month}-${day} ${hours}:${minutes}:${seconds}`;
-   //console.log(formatted);
-   
   if (!setIsPanelOpen) return null;
 
   return (
@@ -299,13 +298,12 @@ function BottomPanelApp() {
         />
       )}
 
-      <div id ="my-container"
+      <div className="my-container" id ="my-container"
         style={{
           position: 'fixed',
           left: 0,
           right: 0,
-          bottom: isPanelOpen ? '0' : '-100%', 
-          backgroundColor: '#fff',
+          bottom: isPanelOpen ? '0' : '-100%',     
           padding: '20px 20px',
 		      borderTopLeftRadius: '0px',
           borderTopRightRadius: '0px',
@@ -341,8 +339,7 @@ function BottomPanelApp() {
     <div className="modal_address">
       <p className="block_head">Российская Федерация, 121357, г.Москва, Можайский (ЗАО), ул.Верейская,д.29 С 82</p>
       <p className="block_head">Пн-Пт с 9:00 до 19:00. Выходные дни: суббота и воскресенье.</p>
-      <p className="block_head">Контактный телефон: +7 (925) 585-33-71 (MAX)</p>
-      <p className="block_head">Электронная почта: mail@htz.ru</p>
+      <p className="block_head">Электропочта: mail@htz.ru</p>
     </div>
     <div className="modal_form">
       
@@ -359,7 +356,7 @@ function BottomPanelApp() {
                 //ref={inputRef}
                 value={name}
                 onChange={onNameChange}
-                style={{backgroundColor:nameValid?'white':'white', border: nameValid?"thin solid green":"thin solid red"}} />
+                style={{backgroundColor:nameValid?'#E8F5E9':'#FFE4E1', border: nameValid?"":""}} />
                </div>
 
                <div>
@@ -369,7 +366,7 @@ function BottomPanelApp() {
                 name="phone"
                 value={phone} 
                 onChange={onPhoneChange}
-                style={{backgroundColor:phoneValid?'white':'white', border: phoneValid?"thin solid green":"thin solid red"}} />
+                style={{backgroundColor:phoneValid?'#E8F5E9':'#FFE4E1', border: phoneValid?"":""}} />
                </div>
 
                <div>
@@ -379,7 +376,7 @@ function BottomPanelApp() {
                name="email"
                 value={email} 
                 onChange={onEmailChange}
-                style={{backgroundColor:emailValid?'white':'white', border: emailValid?"thin solid green":"thin solid red"}} />
+                style={{backgroundColor:emailValid?'#E8F5E9':'#FFE4E1', border: emailValid?"":""}} />
                </div>
 
                <div>
@@ -389,7 +386,7 @@ function BottomPanelApp() {
                 name="message"
                 value={message} 
                 onChange={onMessageChange}
-                style={{backgroundColor:messageValid?'white':'white', border: messageValid?"thin solid green":"thin solid red"}} />
+                style={{backgroundColor:messageValid?'#E8F5E9':'#FFE4E1', border: messageValid?"":""}} />
                </div>
             
             <div className="checkbox-container">
@@ -407,7 +404,7 @@ function BottomPanelApp() {
             <div>
             <button className="button" onClick={hiddenFieldsClick}
             style={{
-              backgroundColor:!nameValid || !phoneValid || !emailValid || !messageValid || checkValid?'#CCC':'green',
+              backgroundColor:!nameValid || !phoneValid || !emailValid || !messageValid || checkValid?'#CCC':'#050565',
               cursor:!nameValid || !phoneValid || !emailValid || !messageValid || checkValid?'none':'pointer',
               color:!nameValid || !phoneValid || !emailValid || !messageValid || checkValid?'grey':'white'
             }}
@@ -425,8 +422,11 @@ function BottomPanelApp() {
     </div>
 
     <div className="modal_map">
-    <h3>Расположение офиса и производства на карте</h3>
-    <div ref={mapRef} style={{ width: '95%', height: '500px' }} />;
+    <h3>Офис и производство на карте</h3>
+
+    <div className="map-border">
+    <div ref={mapRef} style={{ width: '100%', height: '500px' }} />;``
+    </div>
         
     </div>
     <div className="modal_copy">&copy; 2004&mdash;{year} «СПМ»</div>
@@ -437,7 +437,7 @@ function BottomPanelApp() {
             <h1 id="success-h1"></h1>
             <p id="success-p"></p>
             <p id="success-adress"></p>
-            <br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/><br/>
+            <p id="success-copy"></p>
           </div>
         )}
 		

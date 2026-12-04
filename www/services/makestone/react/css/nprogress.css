@@ -4,7 +4,7 @@
 }
 
 #nprogress .bar {
-  background: green;
+  background: #050565;
   position: fixed;
   z-index: 1031;
   top: 0;
