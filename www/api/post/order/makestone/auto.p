@@ -24,16 +24,16 @@ $response:location[https://$env:SERVER_NAME/api/post/order/makestone/end.json]
 $orderUser[^db::getOrderUseer[$id]]
 ^if(def $orderUser.user_name){
 ^mail:send[ 
-      $.from[$orderUser.user_name <$orderUser.user_email>]
-      $.to[Камнеобработка: <mail@htz.ru>]
-      $.subject[Запрос с сайта. Камнеобработка.]
-      $.text[
-      $orderUser.page_title, 
-      $orderUser.user_name, $orderUser.user_phone, 
-      $orderUser.user_message
-      $orderUser.dt
-      $orderUser.page_uri
-      ]
+   $.from[$orderUser.user_name <$orderUser.user_email>]
+   $.to[Камнеобработка: <mail@htz.ru>]
+   $.subject[Запрос с сайта. Камнеобработка.]
+   $.text[
+   $orderUser.page_title, 
+   $orderUser.user_name, $orderUser.user_phone, 
+   $orderUser.user_message
+   $orderUser.dt
+   $orderUser.page_uri
+   ]
 ]
 }
 #@sendmail[]
