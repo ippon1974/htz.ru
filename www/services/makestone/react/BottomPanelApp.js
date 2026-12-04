@@ -333,7 +333,9 @@ function BottomPanelApp() {
       <div>
     
 <div className="parent">
-    <div className="modal_header"><div className="pre-request">Предварительный запрос</div><h1>{textTitle}</h1>
+    <div className="modal_header">
+    <div className="pre-request"><span>Предварительный запрос</span></div>
+    <h1>{textTitle}</h1>
     <h2>Мы постараемся ответить на ваш запрос в течении 5-6 часов в рабочее время.</h2>
     </div>
     <div className="modal_address">
