@@ -199,10 +199,12 @@ textarea {
 .modal_map h3 {
   font-family: "Roboto", "Arial", sans-serif;
   color: #050565;
+  border-top: 2px dotted #050565;
   font-size: 3.2em;
   text-transform: uppercase;
   font-weight: 900;
-  margin: 0.5em 0 0 0; padding: 10px 0;
+  margin: 0.5em 0 0.5em 0; 
+  padding: 0.5em 0 0 0;
 }
 
 .map-border {
