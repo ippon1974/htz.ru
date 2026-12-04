@@ -1464,3 +1464,95 @@ textarea {
     color:darkgray;
   }
 }
+
+@media (max-width:1032px){
+  .parent{
+    grid-template-areas:
+            "head head head"
+            "form form form"
+            "address address address"
+            "map map map"
+            "contacts contacts contacts"
+            "copypage copypage copypage";
+    grid-template-columns: auto;
+  }
+
+  #my-container  .modalHeight{
+    scrollbar-color: #050565 #f1f1f1;
+    scrollbar-width: none;
+  }
+
+  .pre-request span {
+    font-size: 14px;
+    margin: 0; padding: 0 0 10px 0;
+  }
+
+  .modal_header h1 {
+    font-family: "Roboto", "Arial", sans-serif;
+    font-size: 25px;
+
+  }
+
+  .modal_header h2 {
+    border-top: 1px dotted #050565;
+    font-size: 19px;
+    padding: 10px 0 10px 0;
+    border-bottom: 1px dotted #050565;
+  }
+
+  .modal_address {
+    border-top: 1px dotted #050565;
+    padding: 5px 0 5px 0;
+    margin: 5px 0 0 0;
+  }
+
+  .modal_address .block_head{
+    font-size: 14px;
+  }
+
+  .modal_form div label {
+    font-size: 10px;
+  }
+
+  #my-container > div.modalHeight > div > div > div.modal_form > form > div.checkbox-container label {
+    font-size: unset;
+    font-size: 12px;
+  }
+
+  #my-container > div.modalHeight > div > div > div.modal_form > form > div.checkbox-container label a {
+    color: #333366;
+  }
+
+  .modal_copy {
+    border-top: 1px dotted #050565;
+    margin: 0; padding: 15px 0 0 0;
+    font-size: 0.6em;
+  }
+
+  .modal_map {
+    display: none;
+  }
+
+  .success-message #success-h1{
+    font-size: 1.5em;
+    color: #050565;
+  }
+  
+  .success-message #success-p{
+    font-size: 0.8em;
+    color: #050565;
+    font-weight: bold;
+    text-transform: uppercase;
+  }
+
+  .success-message #success-adress{
+    font-size: 0.7em;
+  }
+
+  .success-message #success-copy{
+    border-top: 1px dotted #050565;
+    margin: 0; padding: 10px 0 30px 0;
+    font-size: 0.5em;
+    color:darkgray;
+  }
+}
