@@ -132,6 +132,7 @@ function FormOrder() {
  }, [inputRef.current]); // Empty dependency array ensures this runs exactly once on mount
 
    const currentUrl = window.location.href;
+   
    const d = new Date();
    const year = d.getFullYear();
    const month = String(d.getMonth() + 1).padStart(2, '0');
@@ -211,7 +212,6 @@ function FormOrder() {
 
     if(nameValid && phoneValid && emailValid && messageValid && !checkValid){
         //console.log(`Имя: ${name} Телефон: ${phone} Почта: ${email} Сообщение: ${message} Права ${check}`);
-
     async function getData(year) {
           try {
               const response = await fetch('https://htz.ru/api/post/order/makestone/', {
