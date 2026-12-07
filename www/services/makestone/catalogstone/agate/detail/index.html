@@ -23,14 +23,14 @@
 <li><a href="/en/">English</a></li>
 </ul>
 			
-</div>		
+</div>	
 	
 </div>	
 	
 <div id="searchwrapper">
 
 <div id="search">
-<form method="get" action="/cgi-bin/search/search.pl"  >
+<form method="get" action="/cgi-bin/search/search.pl" >
 <div>
 <input type="hidden" name="stpos" value="0" />
 </div>
@@ -70,6 +70,21 @@
 ^navigation2[]
 ^navigation3[]
 
+
+    <!-- Load FormOrder -->
+    
+    
+    <!-- Load React. -->
+    <!-- Note: when deploying, replace "development.js" with "production.min.js". -->
+    
+    <script src="https://unpkg.com/react@18/umd/react.development.js" crossorigin></script>
+    <script src="https://unpkg.com/react-dom@18/umd/react-dom.development.js" crossorigin></script>
+	<script src="https://unpkg.com/babel-standalone@6/babel.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/babel-plugin-transform-import-css@1.0.0-alpha.11/index.min.js"></script>
+    <script src='/services/makestone/public/js/nprogress.js'></script>
+    <script src="https://unpkg.com/react-yandex-maps/dist/production/react-yandex-maps.umd.js"></script>
+
+
 <script language="JavaScript" type="text/javascript">
 <!--
 cnsd=document;cnsd.cookie='b=b';cnsc=cnsd.cookie?1:0;
@@ -91,9 +106,5 @@ document.write('<img src="http://www.htz.ru/php/cnstats/cntg.php?c='+cnsc+'&amp;
 </div>	
 	
 </div>
-
-	
-	
-
 
 </body></html>
