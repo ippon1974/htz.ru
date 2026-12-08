@@ -2612,3 +2612,49 @@ html body.services.b_makestone div#content div#primary div#makestone_show_list d
     color:darkgray;
 }
 }
+
+.container-order {
+  width: 388px;
+  background: #D7E7F7;
+  border-top: 1px solid #ccc;
+  display: grid;
+  gap: 15px;
+  grid-template-areas:
+    "txt-btn btn"
+    "txt-mail mail";
+  padding: 15px 5px 15px 10px;
+  margin: 0 0 10px 0;
+  border-bottom: 1px solid #ccc;
+}
+
+.txt-btn  { 
+  grid-area: txt-btn;  
+}
+
+.txt-btn span  { 
+  font-size: 1.5em;
+}
+
+.btn { 
+  grid-area: btn; 
+  justify-self: end;
+  padding: 0 10px 0 0;
+}
+
+.txt-mail { 
+  grid-area: txt-mail; 
+}
+
+.txt-mail span{ 
+  font-size: 1.5em;
+}
+
+.mail { 
+  grid-area: mail; 
+}
+
+.mail span { 
+  font-size: 1.5em;
+  color: #050565;
+  font-weight: normal;
+}

@@ -281,15 +281,30 @@ function FormOrder() {
 
   return (
     
-    <div className="modal-content" style={{ padding: '20px', fontFamily: 'sans-serif'}}>
+    <div className="modal-content" style={{ padding: '0 10px 0 0', fontFamily: 'sans-serif'}}>
 
+    <div className="container-order">
+    <div className="txt-btn"><span>Форма обратной связи для предварительного заказа: <b>{textTitle}</b></span></div>
+    <div className="btn">
       <button 
         onClick={() => setIsPanelOpen(true)}
-        style={{ padding: '10px 20px', fontSize: '16px', cursor: 'pointer' }}
+        style={{ 
+          border: 'none',
+          transition:'color 0.15s ease-in-out', backgroundColor:'0.15s ease-in-out', borderColor: '0.15s ease-in-out', boxShadow:'0.15s ease-in-out',
+          color:'#fff',
+          padding: '10px 20px',
+          fontSize: '12px',
+          backgroundColor:'#050565',
+          cursor: 'pointer'
+        }}
       >
         Запрос
       </button>
-
+    </div>
+    <div className="txt-mail"><span>Электронная почта для заказа:</span></div>
+    <div className="mail"><span>mail@htz.ru</span></div>
+    </div>
+      
       {isPanelOpen && (
         <div 
           onClick={() => setIsPanelOpen(false)}
@@ -302,7 +317,6 @@ function FormOrder() {
 
       <div className="my-container" id ="my-container"
         style={{
-          
           position: 'fixed',
           left: 0,
           right: 0,
