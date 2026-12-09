@@ -2847,6 +2847,8 @@ html body.services.b_makestone div#content div#primary div#makestone_show_list d
   width: 388px;
   background: #D7E7F7;
   border-top: 1px solid #ccc;
+  border-left: 1px solid #ccc;
+  border-right: 1px solid #ccc;
   display: grid;
   align-items: center;
   gap: 15px;
