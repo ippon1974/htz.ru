@@ -7,6 +7,7 @@
 
 <title>^title[]</title>
 
+<meta name="viewport" content="width=device-width"/>
 <meta http-equiv="Content-Type" content="text/html; charset=windows-1251" />
 <meta name="description" content="^title[] | ^description[]" />
 <meta name="keywords" content="^title[] | ^keywords[]" />
@@ -17,6 +18,12 @@
 <link rel="stylesheet" type="text/css" href="/css/screen.css" media="all" />
 <link rel="stylesheet" type="text/css" href="/services/css/style.css" media="all" />
 <link rel="stylesheet" type="text/css" href="/css/print.css" media="print"/>
+
+<link href='/services/makestone/public/css/formorder.css' rel='stylesheet' />
+<link href='/services/makestone/public/css/nprogress.css' rel='stylesheet' />
+
+<script src="https://api-maps.yandex.ru/v3/?apikey=a7577a6f-fcf7-4fda-b7d1-de5d2e28fa9e&lang=ru_RU" type="text/javascript"></script>
+
 <link rel="shortcut icon" href="/ico.ico" /> 
 <link rel="alternate" type="application/rss+xml" title="" href="http://www.htz.ru/news/rss/rss/" />
 <!--[if gte IE 6]><link href="/css/ie6.css" rel="stylesheet" media="screen, projection" type="text/css" /><![endif]-->
@@ -90,9 +97,10 @@ $slab_$item[^db::getOnixSlab[$.id(^form:id.int(0))]]
 
 <a href="/services/makestone/step/$item/img/big/${detail_step_$item.onix_step_img}.webp" target="_blank" title="Ступень из $name $detail_step_$item.onix_step_name для кунхи"><img src="/services/makestone/step/$item/img/list/${detail_step_$item.onix_step_img}.webp" alt="Ступень из $name $detail_step_$item.onix_step_name для кунхи" /></a>
 
-<p>Работаем с юридическими и физическими лицами. Сотрудничаем со многими архитектурными и дизайнерскими компаниями Москвы</p>
+<div id="root"></div>
+<script type="text/babel" src="/services/makestone/public/js/FormOrder.js"></script>
 
-<p class="send_email">Электронная почта для заказа: ^my_email[]</p>
+<p>Работаем с юридическими и физическими лицами. Сотрудничаем со многими архитектурными и дизайнерскими компаниями Москвы</p>
 
 <h3>Другие изделия из $name $detail_step_$item.onix_step_name</h3>
 
