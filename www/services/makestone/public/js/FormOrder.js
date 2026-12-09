@@ -299,6 +299,7 @@ function FormOrder() {
       <button 
         onClick={() => setIsPanelOpen(true)}
         style={{ 
+          title:'Запрос',
           border: 'none',
           transition:'color 0.15s ease-in-out', backgroundColor:'0.15s ease-in-out', borderColor: '0.15s ease-in-out', boxShadow:'0.15s ease-in-out',
           color:'#fff',
@@ -335,7 +336,6 @@ function FormOrder() {
           </svg>
         )}
       </button>
-
 
     </div>
     </div>
@@ -458,7 +458,7 @@ function FormOrder() {
             </label>
             </div>
             <div>
-            <button title="Запрос" className="button" onClick={hiddenFieldsClick}
+            <button className="button" onClick={hiddenFieldsClick}
             style={{
               backgroundColor:!nameValid || !phoneValid || !emailValid || !messageValid || checkValid?'#CCC':'#050565',
               cursor:!nameValid || !phoneValid || !emailValid || !messageValid || checkValid?'none':'pointer',
