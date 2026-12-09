@@ -18,6 +18,15 @@ function FormOrder() {
   const [isLoading, setIsLoading] = useState(false);
   const { YMapComponentsProvider , YMap, YMapDefaultSchemeLayer, YMapDefaultFeaturesLayer, YMapMarker } = ymaps3;
 
+  const [copied, setCopied] = useState(false);
+  const emailcopy = 'mail@htz.ru';
+
+  const handleCopy = () => {
+    navigator.clipboard.writeText(emailcopy);
+    setCopied(true);
+    setTimeout(() => setCopied(false), 1500);
+  };
+
   // useEffect(() => {
   //   // Fetch your custom dark theme JSON file from the public folder or an API
   //   fetch('data/map.json')
@@ -284,6 +293,7 @@ function FormOrder() {
     <div className="modal-content" style={{ padding: '0 10px 0 0', fontFamily: 'sans-serif'}}>
 
     <div className="container-order">
+
     <div className="txt-btn"><span>Форма обратной связи для предварительного заказа: <b>{textTitle}</b></span></div>
     <div className="btn">
       <button 
@@ -293,7 +303,7 @@ function FormOrder() {
           transition:'color 0.15s ease-in-out', backgroundColor:'0.15s ease-in-out', borderColor: '0.15s ease-in-out', boxShadow:'0.15s ease-in-out',
           color:'#fff',
           padding: '10px 20px',
-          fontSize: '12px',
+          fontSize: '14px',
           backgroundColor:'#050565',
           cursor: 'pointer'
         }}
@@ -301,8 +311,33 @@ function FormOrder() {
         Запрос
       </button>
     </div>
-    <div className="txt-mail"><span>Электронная почта для заказа:</span></div>
-    <div className="mail"><span>mail@htz.ru</span></div>
+
+
+    <div className="txt-mail"><span>Электронная почта для заказа</span>:</div>
+    <div className="mail-box"><span>{emailcopy}</span>
+
+      <button
+        onClick={handleCopy} 
+        className="copy-btn" 
+        aria-label="Скопировать почту"
+        title="Скопировать почту"
+      >
+        {copied ? (
+          /* Иконка галочки */
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#16a34a" strokeWidth="2">
+            <polyline points="20 6 9 17 4 12" />
+          </svg>
+        ) : (
+          /* Иконка копирования */
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
+            <rect x="9" y="9" width="13" height="13" rx="2" ry="2" />
+            <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1" />
+          </svg>
+        )}
+      </button>
+
+
+    </div>
     </div>
       
       {isPanelOpen && (
@@ -392,7 +427,7 @@ function FormOrder() {
 
                <div>
                <label htmlFor ="email">Элетропочта:</label>
-               <input type="text"
+               <input type="email"
                id="email"
                name="email"
                 value={email} 
