@@ -19,7 +19,7 @@ function FormOrder() {
   const { YMapComponentsProvider , YMap, YMapDefaultSchemeLayer, YMapDefaultFeaturesLayer, YMapMarker } = ymaps3;
 
   const [copied, setCopied] = useState(false);
-  const emailcopy = 'mail@htz.ru';
+  const emailcopy = 'devstone@htz.ru';
 
   const handleCopy = () => {
     navigator.clipboard.writeText(emailcopy);
