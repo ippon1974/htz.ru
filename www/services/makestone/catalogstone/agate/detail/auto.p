@@ -99,7 +99,6 @@ $table_$item[^db::getAgateTable[$.id(^form:id.int(0))]]
 <a href="/services/makestone/catalogstone/$item/img/big/${detail_slab_$item.agat_img}.webp" target="_blank" title="Слеб из $name $detail_slab_$item.agat_name"><img src="/services/makestone/catalogstone/$item/img/list/${detail_slab_$item.agat_img}.webp" alt="Слеб из $name $detail_slab_$item.agat_name" /></a>
 
 <div id="root"></div>
-
 <script type="text/babel" src="/services/makestone/public/js/FormOrder.js"></script>
 
 <p>Работаем с юридическими и физическими лицами. Сотрудничаем со многими архитектурными и дизайнерскими компаниями Москвы</p>
