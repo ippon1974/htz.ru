@@ -6,7 +6,6 @@
 <head>
 
 <title>^title[]</title>
-
 <meta name="viewport" content="width=device-width"/>
 <meta http-equiv="Content-Type" content="text/html; charset=windows-1251" />
 <meta name="description" content="^title[] | ^description[]" />

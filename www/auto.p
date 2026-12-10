@@ -154,7 +154,6 @@ db.p
 <head>
 
 <title>^title[]</title>
-
 <!--<meta name="viewport" content="width=device-width">-->
 <meta name='yandex-verification' content='4fef9008e58102b3' />
 <meta name="yandex-verification" content="e0003757b2981e98" />

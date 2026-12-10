@@ -58,7 +58,7 @@ font-family: "Roboto", "Arial", sans-serif;
 html body.services.b_makestone div#content div#primary div#makestone_show_list div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_header h1
 {
   font-family: "Arial", "Roboto", sans-serif;
-  font-size: 6.2em;
+  font-size: 5.2em;
   color: #050565;
   text-transform: uppercase;
   font-weight: 900;
@@ -225,7 +225,7 @@ html body.services.b_makestone div#content div#primary div#makestone_show_list d
   font-family: "Arial", "Roboto", sans-serif;
   color: #050565;
   border-top: 2px dotted #050565;
-  font-size: 6.2em;
+  font-size: 4.2em;
   text-transform: uppercase;
   font-weight: 900;
   margin: 0.5em 0 0.5em 0; 
@@ -248,7 +248,7 @@ html body.services.b_makestone div#content div#primary div#makestone_show_list d
 html body.services.b_makestone div#content div#primary div#makestone_show_list div#root div.modal-content div#my-container.my-container div.modalHeight div.success-message h1#success-h1
 {
   font-family: "Arial", "Roboto", sans-serif;
-  font-size: 6.2em;
+  font-size: 5.2em;
   color: #050565;
   font-weight: 900;
   text-transform: uppercase;
@@ -2628,7 +2628,7 @@ html body.services.b_makestone div#content div#primary div#makestone_show_list d
 }
 }
 
-@media (min-width: 743.98px) and (max-width: 1033px) {
+@media (min-width: 643.98px) and (max-width: 1033px) {
 /* @media not all and (max-width:768px){ */
   .parent{
     grid-template-areas:
