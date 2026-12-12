@@ -23,7 +23,9 @@
   }
 
   .my-container{
-    background: #e2d5af;
+    /* background: #e2d5af; */
+    background: -webkit-linear-gradient(309deg, #d1d1d1,#e2d5af);/* Chrome 10-25, Safari 5.1-6 */                          
+    background: linear-gradient(309deg, #d1d1d1,#e2d5af);/* W3C, IE 10+/ Edge, Firefox 16+, Chrome 26+, Opera 12+, Safari 7+ */                                             
   }
 
   .parent {
@@ -2844,7 +2846,9 @@ html body.services.b_services.four div div#content div#primary div div#root div.
 
 .container-order {
   width: 388px;
-  background: #e2d5af;
+  /* background: #e2d5af; */
+  background: -webkit-linear-gradient(309deg, #d1d1d1,#e2d5af);/* Chrome 10-25, Safari 5.1-6 */                          
+  background: linear-gradient(309deg, #d1d1d1,#e2d5af);/* W3C, IE 10+/ Edge, Firefox 16+, Chrome 26+, Opera 12+, Safari 7+ */   
   border-top: 1px solid #ccc;
   border-left: 1px solid #ccc;
   border-right: 1px solid #ccc;

@@ -23,7 +23,9 @@
   }
 
   .my-container{
-    background: #D7E7F7;
+    /* background: #D7E7F7; */
+    background: -webkit-linear-gradient(145deg, #d1d1d1,#d7e7f7);/* Chrome 10-25, Safari 5.1-6 */                          
+    background: linear-gradient(145deg, #d1d1d1,#d7e7f7);/* W3C, IE 10+/ Edge, Firefox 16+, Chrome 26+, Opera 12+, Safari 7+ */                                             
   }
 
   .parent {
@@ -2845,7 +2847,9 @@ html body.services.b_makestone div#content div#primary div#makestone_show_list d
 
 .container-order {
   width: 388px;
-  background: #D7E7F7;
+  /* background: #D7E7F7; */
+  background: -webkit-linear-gradient(145deg, #d1d1d1,#d7e7f7);/* Chrome 10-25, Safari 5.1-6 */                          
+  background: linear-gradient(145deg, #d1d1d1,#d7e7f7);/* W3C, IE 10+/ Edge, Firefox 16+, Chrome 26+, Opera 12+, Safari 7+ */   
   border-top: 1px solid #ccc;
   border-left: 1px solid #ccc;
   border-right: 1px solid #ccc;
