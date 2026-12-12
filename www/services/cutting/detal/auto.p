@@ -7,6 +7,7 @@
 
 <title>^title[]</title>
 
+<meta name="viewport" content="width=device-width"/>
 <meta http-equiv="Content-Type" content="text/html; charset=windows-1251" />
 <meta name="description" content="^title[] | ^description[]" />
 <meta name="keywords" content="^title[] | ^keywords[]" />
@@ -17,6 +18,12 @@
 <link rel="stylesheet" type="text/css" href="/css/screen.css" media="all" />
 <link rel="stylesheet" type="text/css" href="/services/css/style.css" media="all" />
 <link rel="stylesheet" type="text/css" href="/css/print.css" media="print"/>
+
+<link href='/services/cutting/public/css/formorder.css' rel='stylesheet' />
+<link href='/services/cutting/public/css/nprogress.css' rel='stylesheet' />
+
+<script src="https://api-maps.yandex.ru/v3/?apikey=a7577a6f-fcf7-4fda-b7d1-de5d2e28fa9e&lang=ru_RU" type="text/javascript"></script>
+
 <link rel="shortcut icon" href="/ico.ico" /> 
 <!--[if gte IE 6]><link href="/css/ie6.css" rel="stylesheet" media="screen, projection" type="text/css" /><![endif]-->
 <!--[if gte IE 7]><link href="/css/ie7.css" rel="stylesheet" media="screen, projection" type="text/css" /><![endif]-->
@@ -127,7 +134,11 @@ $showMaterialsPrice[^db::getMaterialPrice[$.id(^form:id.int(0))]]
 			</table>
 
 	        <p>Стоимость раскроя гидроабразивом за один погонный метр без НДС: <strong>^number_format[^text.format[%.2f];,;.](2)</strong> руб. Толщина листа: ${showMaterialsPrice.material_size} мм.</p>
-			<p>Электронная почта для заказа: ^my_email[]</p>
+		
+            <div id="root"></div>
+			<script type="text/babel" src="/services/cutting/public/js/FormOrder.js"></script>
+            
+			<br />
             <div>
 			<h3>Минимальный заказ</h3>
 			<p>Не менее 15000 тыс. рублей.</p>

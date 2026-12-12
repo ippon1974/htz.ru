@@ -1,0 +1,2918 @@
+@font-face {
+  font-family: "Roboto";
+  font-style: normal;
+  font-weight: 400;
+
+  /* Браузер сначала попробует найти шрифт локально */
+  src: local("Roboto"),
+       /* Если не получилось, загрузит woff2 */
+       url("/services/makestone/fonts/roboto.woff2") format("woff2"),
+       /* Если браузер не поддерживает woff2, загрузит woff */
+       url("/services/makestone/fonts/roboto.woff") format("woff");
+}
+
+#my-container  .modalHeight{
+    max-height: 65vh;
+    overflow-y: auto;
+    scrollbar-color: #050565 #f1f1f1;
+    scrollbar-width: thin;
+  }
+
+  #my-container > div.modalHeight > .success-message {
+    max-height: 65vh;
+  }
+
+  .my-container{
+    background: #D7E7F7;
+  }
+
+  .parent {
+  display: grid;
+  grid-template-areas:
+    "head head head"
+    "address form contacts"
+    "map map map"
+    "copypage copypage copypage";
+  /* grid-template-columns: 25% 40% 35%; */
+  /* grid-template-columns: 1fr 2fr 1fr; */
+  grid-template-columns: 20%  50%  30%;
+}
+
+.modal_header {
+  grid-area: head;
+  padding: 0px 10px;
+}
+
+html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_header div.pre-request span
+{
+font-family: "Roboto", "Arial", sans-serif;
+  font-size: 2.0em;
+  color: #050565;
+  margin: 0; 
+  padding: 2px 4px 0px 0;
+  display: inline-block;
+  border-radius: 5px;
+}
+
+html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_header h1
+{
+  font-family: "Arial", "Roboto", sans-serif;
+  font-size: 4.2em;
+  color: #050565;
+  text-transform: uppercase;
+  font-weight: 900;
+  margin: 0; 
+  padding: 0;
+}
+
+html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_header h2
+{
+  font-family: "Roboto", "Arial", sans-serif;
+  border-bottom: 2px dotted #050565;
+  padding: 0 0 0.5em 0;
+  color: #050565;
+  font-weight: normal;
+}
+
+html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_address
+{
+  grid-area: address;
+  display: block;
+  padding: 5px 10px;
+}
+
+html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_address p.block_head
+{
+  padding: 0; margin: 0;
+  font-size: 1.7em;
+  font-family: "Roboto", "Arial", sans-serif;
+  padding: 10px 0 0 0;
+  color: #050565;
+}
+
+html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_form
+{
+  grid-area: form;
+  display: block;
+  padding: 5px 15px;
+}
+
+html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_form form div
+{
+   margin: 0 0 10px 0;
+}
+
+html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_form form div label
+{
+  text-transform: uppercase;
+  font-family: "Roboto", "Arial", sans-serif;
+  font-size: 1.0em;
+  color: #050565;
+}
+
+html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_form form div.checkbox-container label.policy
+{
+  font-size: 1.4em;
+  text-transform: none;
+  color: black;
+}
+
+html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_form form div input
+{
+  font-family: "Roboto", "Arial", sans-serif;
+  color: black;
+  border: revert;
+  box-sizing: border-box;
+  width: 100%;
+  height: 40px;
+  font-size: 2.5em;
+}
+
+html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_form form div.checkbox-container
+{
+  box-sizing: border-box;
+  display: inline-flex;
+  align-items: center;
+  gap: 15px;
+}
+
+html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_form form div.checkbox-container input#check
+{
+    appearance: none;
+    -webkit-appearance: none;
+    cursor: pointer;
+    width: 1.45rem;
+    height: 1.45rem;
+    border: 1px solid gray;
+    border-radius: 0;
+    background-color: #FFE4E1;
+    transition: color 0.15s ease-in-out, 
+    background-color 0.15s ease-in-out, 
+    border-color 0.15s ease-in-out, 
+    box-shadow 0.15s ease-in-out;
+    margin: 0;
+    padding: 10px;
+}
+
+html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_form form div.checkbox-container input#check:checked
+{
+  border-radius: 0;
+  background-color:#050565;
+  border: 1px solid #050565;
+  background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3e%3cpath fill='none' stroke='%23fff' stroke-linecap='round' stroke-linejoin='round' stroke-width='3' d='m6 10 3 3 6-6'/%3e%3c/svg%3e");
+}
+
+html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_form form div textarea#message
+{
+  font-family: "Roboto", "Arial", sans-serif;
+  color: black;
+  resize: none;
+  width: 100%;
+  box-sizing: border-box;
+  height: 7em;
+  padding: 5px;
+  border: 1px solid #050565;
+  font-size: 2.65em;
+}
+
+html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_form form div.checkbox-container label
+{
+  font-size: 0.9em;
+}
+
+html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_form form div.checkbox-container label a
+{
+  color: #333366;
+  font-weight: bold;
+}
+
+html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_form form div button.button
+{
+  border: none;
+  padding: 10px 20px;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+  font-size: 16px;
+  transition: color 0.15s ease-in-out, 
+  background-color 0.15s ease-in-out, 
+  border-color 0.15s ease-in-out, 
+  box-shadow 0.15s ease-in-out;
+  cursor: pointer;
+}
+
+.modal_contacts {
+  grid-area: contacts;
+  display: block;
+  padding: 5px 10px;
+}
+
+.modal_contacts .block_head {
+  padding: 0; margin: 0;
+  font-size: 1.2em;
+  font-family: "Roboto", "Arial", sans-serif;
+  font-weight: normal;
+  color: #000;
+}
+
+.modal_map {
+  grid-area: map;
+}
+
+html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_map h3
+{
+  font-family: "Arial", "Roboto", sans-serif;
+  color: #050565;
+  border-top: 2px dotted #050565;
+  font-size: 4.2em;
+  text-transform: uppercase;
+  font-weight: 900;
+  margin: 0.5em 0 0.5em 0; 
+  padding: 0.5em 0 0 0;
+}
+
+.map-border {
+  width: 97%;
+  border: 10px solid #2680ec;
+}
+
+html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_copy
+{
+  grid-area: copypage;
+  color: darkgrey;
+  font-size: 1.2em;
+  margin: 1em 0;
+}
+
+html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div.success-message h1#success-h1
+{
+  font-family: "Arial", "Roboto", sans-serif;
+  font-size: 4.2em;
+  color: #050565;
+  font-weight: 900;
+  text-transform: uppercase;
+}
+
+html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div.success-message p#success-p
+{
+  font-size: 2.2em;
+  color: #050565;
+  font-weight: bold;
+  text-transform: uppercase;
+}
+
+html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div.success-message p#success-adress
+{
+  font-size:2.1em;
+}
+
+html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div.success-message p#success-copy
+{
+  border-top: 1px dotted #050565;
+  margin: 0; padding: 10px 0 30px 0;
+  font-size: 1.2em;
+  color:darkgray;
+}
+
+.custom-marker{
+  background: green;
+  width: max-content;
+  color: white;
+  padding: 5px;
+  border: 1px solid white;
+  border-radius: 10px;
+  font-size: 0.8em;
+}
+
+@media (max-width:321px){
+  .parent{
+    grid-template-areas:
+            "head head head"
+            "form form form"
+            "address address address"
+            "map map map"
+            "contacts contacts contacts"
+            "copypage copypage copypage";
+    grid-template-columns: auto;
+  }
+
+  #my-container  .modalHeight{
+    max-height: 115vh;
+    overflow-y: auto;
+    scrollbar-color: #050565 #f1f1f1;
+    scrollbar-width: none;
+    padding: 0 20px;                     
+  }
+
+  html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_header div.pre-request span
+  {
+    padding: 20px 0 20px 0;
+    font-size: 30px;
+  }
+
+  html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_header h1
+  {
+    padding: 0 0 20px 0;
+    font-size: 37px;
+    font-family: "Roboto", "Arial", sans-serif;
+  }
+
+  html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_header h2
+  {
+    border-top: 1px dotted #050565;
+    font-size: 30px;
+    padding: 20px 0 20px 0;
+    border-bottom: 1px dotted black #050565;
+  }
+
+  html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_form
+  {
+  grid-area: form;
+  display: block;
+  padding: 5px 10px;
+}
+
+html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_form form div
+{
+   margin: 0 0 30px 0;
+}
+
+html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_form form div label
+{
+  text-transform: uppercase;
+  font-family: "Roboto", "Arial", sans-serif;
+  font-size: 19px;
+  color: #050565;
+}
+
+html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_form form div input
+{
+  box-sizing: border-box;
+  width: 100%;
+  height: 80px;
+  font-family: "Roboto", "Arial", sans-serif;
+  font-size: 55px;
+  font-weight: bolder;
+}
+
+html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_form form div.checkbox-container
+{
+  box-sizing: border-box;
+  display: inline-flex;
+  align-items: center;
+  gap: 15px;
+}
+
+html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_form form div.checkbox-container input#check
+{
+    appearance: none;
+    -webkit-appearance: none;
+    cursor: pointer;
+    width: 1.45rem;
+    height: 1.45rem;
+    border: 1px solid gray;
+    border-radius: 0;
+    background-color: #FFE4E1;
+    transition: color 0.15s ease-in-out, 
+    background-color 0.15s ease-in-out, 
+    border-color 0.15s ease-in-out, 
+    box-shadow 0.15s ease-in-out;
+    margin: 0;
+    padding: 20px;
+}
+
+html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_form form div.checkbox-container input#check:checked
+{
+  border-radius: 0;
+  background-color:#050565;
+  border: 1px solid #050565;
+  background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3e%3cpath fill='none' stroke='%23fff' stroke-linecap='round' stroke-linejoin='round' stroke-width='3' d='m6 10 3 3 6-6'/%3e%3c/svg%3e");
+}
+
+html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_form form div textarea#message
+{
+  resize: none;
+  width: 100%;
+  box-sizing: border-box;
+  height: 7em;
+  padding: 5px;
+  border: 1px solid #050565;
+  font-size: 50px;
+}
+
+html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_form form div.checkbox-container label
+{
+  font-size: 45px;
+}
+
+html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_form form div.checkbox-container label a
+{
+  color: #333366;
+  font-weight: bold;
+}
+
+html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_form form div.checkbox-container label.policy
+{
+  font-size: 25px;
+  padding: 0 0 0 20px;
+}
+
+html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_form form div button.button
+{
+  border: none;
+  padding: 30px;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+  font-size: 36px;
+  transition: color 0.15s ease-in-out, 
+  background-color 0.15s ease-in-out, 
+  border-color 0.15s ease-in-out, 
+  box-shadow 0.15s ease-in-out;
+  cursor: pointer;
+}
+  
+html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_address
+{
+  border-top: 1px dotted #050565;
+  padding: 20px 0 10px 0;
+  border-bottom: 1px dotted #050565;
+}
+
+html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_address p.block_head
+{
+  font-size: 27px;
+  padding: 0 0 15px 0;
+  margin: 0;
+}
+
+html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_copy
+{
+  border-top: none;
+  font-size: 22px;
+  padding-top: 0;
+  margin: -5px 0 0 0;
+}
+
+.modal_map {
+  display: none;
+}
+
+html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div.success-message
+{
+  max-height: 170vh;
+  padding: 20px 0 0 0;
+}
+
+html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div.success-message h1#success-h1
+{
+  font-family: "Roboto", "Arial", sans-serif;
+  color: #050565;
+  font-size: 50px;
+}
+
+html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div.success-message p#success-p
+{
+  padding: 30px 0;
+  border-top: 1px dotted #050565;
+  font-size: 30px;
+  color: #050565;
+  text-transform: uppercase;
+  border-bottom: 1px dotted #050565;
+}
+
+html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div.success-message p#success-adress
+{
+  padding: 0;
+  margin: -20px 0 30px 0;
+  font-size: 33px;
+}
+
+html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div.success-message p#success-copy
+{
+    border-top: 1px dotted #050565;
+    margin: 0; padding: 20px 0 5px 0;
+    font-size: 25px;
+    color:darkgray;
+}
+}
+
+@media (max-width:361px){
+  .parent{
+    grid-template-areas:
+            "head head head"
+            "form form form"
+            "address address address"
+            "map map map"
+            "contacts contacts contacts"
+            "copypage copypage copypage";
+    grid-template-columns: auto;
+  }
+
+  #my-container  .modalHeight{
+    max-height: 115vh;
+    overflow-y: auto;
+    scrollbar-color: #050565 #f1f1f1;
+    scrollbar-width: none;
+    padding: 0 20px;                      
+  }
+
+  html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_header div.pre-request span
+  {
+    padding: 20px 0 20px 0;
+    font-size: 30px;
+  }
+
+  html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_header h1
+  {
+    padding: 0 0 20px 0;
+    font-size: 37px;
+    font-family: "Roboto", "Arial", sans-serif;
+  }
+
+  html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_header h2
+  {
+    border-top: 1px dotted #050565;
+    font-size: 30px;
+    padding: 20px 0 20px 0;
+    border-bottom: 1px dotted black #050565;
+  }
+
+html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_form
+{
+  grid-area: form;
+  display: block;
+  padding: 5px 10px;
+}
+
+html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_form form div
+{
+   margin: 0 0 30px 0;
+}
+
+html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_form form div label
+{
+  text-transform: uppercase;
+  font-family: "Roboto", "Arial", sans-serif;
+  font-size: 19px;
+  color: #050565;
+}
+
+html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_form form div input
+{
+  box-sizing: border-box;
+  width: 100%;
+  height: 80px;
+  font-family: "Roboto", "Arial", sans-serif;
+  font-size: 55px;
+  font-weight: bolder;
+}
+
+html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_form form div.checkbox-container
+{
+  box-sizing: border-box;
+  display: inline-flex;
+  align-items: center;
+  gap: 15px;
+}
+
+html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_form form div.checkbox-container input#check
+{
+    appearance: none;
+    -webkit-appearance: none;
+    cursor: pointer;
+    width: 1.45rem;
+    height: 1.45rem;
+    border: 1px solid gray;
+    border-radius: 0;
+    background-color: #FFE4E1;
+    transition: color 0.15s ease-in-out, 
+    background-color 0.15s ease-in-out, 
+    border-color 0.15s ease-in-out, 
+    box-shadow 0.15s ease-in-out;
+    margin: 0;
+    padding: 20px;
+}
+
+html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_form form div.checkbox-container input#check:checked
+{
+  border-radius: 0;
+  background-color:#050565;
+  border: 1px solid #050565;
+  background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3e%3cpath fill='none' stroke='%23fff' stroke-linecap='round' stroke-linejoin='round' stroke-width='3' d='m6 10 3 3 6-6'/%3e%3c/svg%3e");
+}
+
+html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_form form div textarea#message
+{
+  resize: none;
+  width: 100%;
+  box-sizing: border-box;
+  height: 7em;
+  padding: 5px;
+  border: 1px solid #050565;
+  font-size: 50px;
+}
+
+html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_form form div.checkbox-container label
+{
+  font-size: 45px;
+}
+
+html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_form form div.checkbox-container label a
+{
+  color: #333366;
+  font-weight: bold;
+}
+
+html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_form form div.checkbox-container label.policy
+{
+  font-size: 25px;
+  padding: 0 0 0 20px;
+}
+
+html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_form form div button.button
+{
+  border: none;
+  padding: 30px;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+  font-size: 36px;
+  transition: color 0.15s ease-in-out, 
+  background-color 0.15s ease-in-out, 
+  border-color 0.15s ease-in-out, 
+  box-shadow 0.15s ease-in-out;
+  cursor: pointer;
+}
+  
+html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_address
+{
+  border-top: 1px dotted #050565;
+  padding: 20px 0 10px 0;
+  border-bottom: 1px dotted #050565;
+}
+
+html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_address p.block_head
+{
+  font-size: 27px;
+  padding: 0 0 15px 0;
+  margin: 0;
+}
+
+html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_copy
+{
+  border-top: none;
+  font-size: 22px;
+  padding-top: 0;
+  margin: -5px 0 0 0;
+}
+
+.modal_map {
+  display: none;
+}
+
+html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div.success-message
+{
+  max-height: 170vh;
+  padding: 20px 0 0 0;
+}
+
+html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div.success-message h1#success-h1
+{
+  font-family: "Roboto", "Arial", sans-serif;
+  color: #050565;
+  font-size: 50px;
+}
+
+html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div.success-message p#success-p
+{
+  padding: 30px 0;
+  border-top: 1px dotted #050565;
+  font-size: 30px;
+  color: #050565;
+  text-transform: uppercase;
+  border-bottom: 1px dotted #050565;
+}
+
+html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div.success-message p#success-adress
+{
+  padding: 0;
+  margin: -20px 0 30px 0;
+  font-size: 33px;
+}
+
+html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div.success-message p#success-copy
+{
+    border-top: 1px dotted #050565;
+    margin: 0; padding: 20px 0 5px 0;
+    font-size: 25px;
+    color:darkgray;
+}
+}
+
+@media (max-width:376px){
+  .parent{
+    grid-template-areas:
+            "head head head"
+            "form form form"
+            "address address address"
+            "map map map"
+            "contacts contacts contacts"
+            "copypage copypage copypage";
+    grid-template-columns: auto;
+  }
+
+  #my-container  .modalHeight{
+    max-height: 115vh;
+    overflow-y: auto;
+    scrollbar-color: #050565 #f1f1f1;
+    scrollbar-width: none;
+    padding: 0 20px;                   
+  }
+
+  html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_header div.pre-request span
+  {
+    padding: 20px 0 20px 0;
+    font-size: 30px;
+  }
+
+  html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_header h1
+  {
+    padding: 0 0 20px 0;
+    font-size: 37px;
+    font-family: "Roboto", "Arial", sans-serif;
+  }
+
+  html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_header h2
+  {
+    border-top: 1px dotted #050565;
+    font-size: 30px;
+    padding: 20px 0 20px 0;
+    border-bottom: 1px dotted black #050565;
+  }
+
+html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_form
+{
+  grid-area: form;
+  display: block;
+  padding: 5px 10px;
+}
+
+html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_form form div
+{
+   margin: 0 0 30px 0;
+}
+
+html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_form form div label
+{
+  text-transform: uppercase;
+  font-family: "Roboto", "Arial", sans-serif;
+  font-size: 19px;
+  color: #050565;
+}
+
+html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_form form div input
+{
+  box-sizing: border-box;
+  width: 100%;
+  height: 80px;
+  font-family: "Roboto", "Arial", sans-serif;
+  font-size: 55px;
+  font-weight: bolder;
+}
+
+html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_form form div.checkbox-container
+{
+  box-sizing: border-box;
+  display: inline-flex;
+  align-items: center;
+  gap: 15px;
+}
+
+html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_form form div.checkbox-container input#check
+{
+    appearance: none;
+    -webkit-appearance: none;
+    cursor: pointer;
+    width: 1.45rem;
+    height: 1.45rem;
+    border: 1px solid gray;
+    border-radius: 0;
+    background-color: #FFE4E1;
+    transition: color 0.15s ease-in-out, 
+    background-color 0.15s ease-in-out, 
+    border-color 0.15s ease-in-out, 
+    box-shadow 0.15s ease-in-out;
+    margin: 0;
+    padding: 20px;
+}
+
+html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_form form div.checkbox-container input#check:checked
+{
+  border-radius: 0;
+  background-color:#050565;
+  border: 1px solid #050565;
+  background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3e%3cpath fill='none' stroke='%23fff' stroke-linecap='round' stroke-linejoin='round' stroke-width='3' d='m6 10 3 3 6-6'/%3e%3c/svg%3e");
+}
+
+html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_form form div textarea#message
+{
+  resize: none;
+  width: 100%;
+  box-sizing: border-box;
+  height: 7em;
+  padding: 5px;
+  border: 1px solid #050565;
+  font-size: 50px;
+}
+
+html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_form form div.checkbox-container label
+{
+  font-size: 45px;
+}
+
+html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_form form div.checkbox-container label a
+{
+  color: #333366;
+  font-weight: bold;
+}
+
+html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_form form div.checkbox-container label.policy
+{
+  font-size: 25px;
+  padding: 0 0 0 20px;
+}
+
+html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_form form div button.button
+{
+  border: none;
+  padding: 30px;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+  font-size: 36px;
+  transition: color 0.15s ease-in-out, 
+  background-color 0.15s ease-in-out, 
+  border-color 0.15s ease-in-out, 
+  box-shadow 0.15s ease-in-out;
+  cursor: pointer;
+}
+  
+html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_address
+{
+  border-top: 1px dotted #050565;
+  padding: 20px 0 10px 0;
+  border-bottom: 1px dotted #050565;
+}
+
+html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_address p.block_head
+{
+  font-size: 27px;
+  padding: 0 0 15px 0;
+  margin: 0;
+}
+
+html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_copy
+{
+  border-top: none;
+  font-size: 22px;
+  padding-top: 0;
+  margin: -5px 0 0 0;
+}
+
+.modal_map {
+  display: none;
+}
+
+html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div.success-message
+{
+  max-height: 170vh;
+  padding: 20px 0 0 0;
+}
+
+html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div.success-message h1#success-h1
+{
+  font-family: "Roboto", "Arial", sans-serif;
+  color: #050565;
+  font-size: 50px;
+}
+
+html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div.success-message p#success-p
+{
+  padding: 30px 0;
+  border-top: 1px dotted #050565;
+  font-size: 30px;
+  color: #050565;
+  text-transform: uppercase;
+  border-bottom: 1px dotted #050565;
+}
+
+html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div.success-message p#success-adress
+{
+  padding: 0;
+  margin: -20px 0 30px 0;
+  font-size: 33px;
+}
+
+html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div.success-message p#success-copy
+{
+    border-top: 1px dotted #050565;
+    margin: 0; padding: 20px 0 5px 0;
+    font-size: 25px;
+    color:darkgray;
+}
+}
+
+@media (max-width:384px){
+  .parent{
+    grid-template-areas:
+            "head head head"
+            "form form form"
+            "address address address"
+            "map map map"
+            "contacts contacts contacts"
+            "copypage copypage copypage";
+    grid-template-columns: auto;
+  }
+
+  #my-container  .modalHeight{
+    max-height: 115vh;
+    overflow-y: auto;
+    scrollbar-color: #050565 #f1f1f1;
+    scrollbar-width: none;
+    padding: 0 20px;                      
+  }
+
+  html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_header div.pre-request span
+  {
+    padding: 20px 0 20px 0;
+    font-size: 30px;
+  }
+
+  html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_header h1
+  {
+    padding: 0 0 20px 0;
+    font-size: 37px;
+    font-family: "Roboto", "Arial", sans-serif;
+  }
+
+  html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_header h2
+  {
+    border-top: 1px dotted #050565;
+    font-size: 30px;
+    padding: 20px 0 20px 0;
+    border-bottom: 1px dotted black #050565;
+  }
+
+html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_form
+{
+  grid-area: form;
+  display: block;
+  padding: 5px 10px;
+}
+
+html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_form form div
+{
+   margin: 0 0 30px 0;
+}
+
+html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_form form div label
+{
+  text-transform: uppercase;
+  font-family: "Roboto", "Arial", sans-serif;
+  font-size: 19px;
+  color: #050565;
+}
+
+html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_form form div input
+{
+  box-sizing: border-box;
+  width: 100%;
+  height: 80px;
+  font-family: "Roboto", "Arial", sans-serif;
+  font-size: 55px;
+  font-weight: bolder;
+}
+
+html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_form form div.checkbox-container
+{
+  box-sizing: border-box;
+  display: inline-flex;
+  align-items: center;
+  gap: 15px;
+}
+
+html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_form form div.checkbox-container input#check
+{
+    appearance: none;
+    -webkit-appearance: none;
+    cursor: pointer;
+    width: 1.45rem;
+    height: 1.45rem;
+    border: 1px solid gray;
+    border-radius: 0;
+    background-color: #FFE4E1;
+    transition: color 0.15s ease-in-out, 
+    background-color 0.15s ease-in-out, 
+    border-color 0.15s ease-in-out, 
+    box-shadow 0.15s ease-in-out;
+    margin: 0;
+    padding: 20px;
+}
+
+html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_form form div.checkbox-container input#check:checked
+{
+  border-radius: 0;
+  background-color:#050565;
+  border: 1px solid #050565;
+  background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3e%3cpath fill='none' stroke='%23fff' stroke-linecap='round' stroke-linejoin='round' stroke-width='3' d='m6 10 3 3 6-6'/%3e%3c/svg%3e");
+}
+
+html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_form form div textarea#message
+{
+  resize: none;
+  width: 100%;
+  box-sizing: border-box;
+  height: 7em;
+  padding: 5px;
+  border: 1px solid #050565;
+  font-size: 50px;
+}
+
+html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_form form div.checkbox-container label
+{
+  font-size: 45px;
+}
+
+html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_form form div.checkbox-container label a
+{
+  color: #333366;
+  font-weight: bold;
+}
+
+html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_form form div.checkbox-container label.policy
+{
+  font-size: 25px;
+  padding: 0 0 0 20px;
+}
+
+html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_form form div button.button
+{
+  border: none;
+  padding: 30px;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+  font-size: 36px;
+  transition: color 0.15s ease-in-out, 
+  background-color 0.15s ease-in-out, 
+  border-color 0.15s ease-in-out, 
+  box-shadow 0.15s ease-in-out;
+  cursor: pointer;
+}
+  
+html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_address
+{
+  border-top: 1px dotted #050565;
+  padding: 20px 0 10px 0;
+  border-bottom: 1px dotted #050565;
+}
+
+html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_address p.block_head
+{
+  font-size: 27px;
+  padding: 0 0 15px 0;
+  margin: 0;
+}
+
+html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_copy
+{
+  border-top: none;
+  font-size: 22px;
+  padding-top: 0;
+  margin: -5px 0 0 0;
+}
+
+.modal_map {
+  display: none;
+}
+
+html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div.success-message
+{
+  max-height: 170vh;
+  padding: 20px 0 0 0;
+}
+
+html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div.success-message h1#success-h1
+{
+  font-family: "Roboto", "Arial", sans-serif;
+  color: #050565;
+  font-size: 50px;
+}
+
+html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div.success-message p#success-p
+{
+  padding: 30px 0;
+  border-top: 1px dotted #050565;
+  font-size: 30px;
+  color: #050565;
+  text-transform: uppercase;
+  border-bottom: 1px dotted #050565;
+}
+
+html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div.success-message p#success-adress
+{
+  padding: 0;
+  margin: -20px 0 30px 0;
+  font-size: 33px;
+}
+
+html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div.success-message p#success-copy
+{
+    border-top: 1px dotted #050565;
+    margin: 0; padding: 20px 0 5px 0;
+    font-size: 25px;
+    color:darkgray;
+}
+}
+
+@media (max-width:386px){
+  .parent{
+    grid-template-areas:
+            "head head head"
+            "form form form"
+            "address address address"
+            "map map map"
+            "contacts contacts contacts"
+            "copypage copypage copypage";
+    grid-template-columns: auto;
+  }
+
+  #my-container  .modalHeight{
+    max-height: 115vh;
+    overflow-y: auto;
+    scrollbar-color: #050565 #f1f1f1;
+    scrollbar-width: none;
+    padding: 0 20px;                      
+  }
+
+  html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_header div.pre-request span
+  {
+    padding: 20px 0 20px 0;
+    font-size: 30px;
+  }
+
+  html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_header h1
+  {
+    padding: 0 0 20px 0;
+    font-size: 37px;
+    font-family: "Roboto", "Arial", sans-serif;
+  }
+
+  html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_header h2
+  {
+    border-top: 1px dotted #050565;
+    font-size: 30px;
+    padding: 20px 0 20px 0;
+    border-bottom: 1px dotted black #050565;
+  }
+
+html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_form
+{
+  grid-area: form;
+  display: block;
+  padding: 5px 10px;
+}
+
+html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_form form div
+{
+   margin: 0 0 30px 0;
+}
+
+html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_form form div label
+{
+  text-transform: uppercase;
+  font-family: "Roboto", "Arial", sans-serif;
+  font-size: 19px;
+  color: #050565;
+}
+
+html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_form form div input
+{
+  box-sizing: border-box;
+  width: 100%;
+  height: 80px;
+  font-family: "Roboto", "Arial", sans-serif;
+  font-size: 55px;
+  font-weight: bolder;
+}
+
+html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_form form div.checkbox-container
+{
+  box-sizing: border-box;
+  display: inline-flex;
+  align-items: center;
+  gap: 15px;
+}
+
+html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_form form div.checkbox-container input#check
+{
+    appearance: none;
+    -webkit-appearance: none;
+    cursor: pointer;
+    width: 1.45rem;
+    height: 1.45rem;
+    border: 1px solid gray;
+    border-radius: 0;
+    background-color: #FFE4E1;
+    transition: color 0.15s ease-in-out, 
+    background-color 0.15s ease-in-out, 
+    border-color 0.15s ease-in-out, 
+    box-shadow 0.15s ease-in-out;
+    margin: 0;
+    padding: 20px;
+}
+
+html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_form form div.checkbox-container input#check:checked
+{
+  border-radius: 0;
+  background-color:#050565;
+  border: 1px solid #050565;
+  background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3e%3cpath fill='none' stroke='%23fff' stroke-linecap='round' stroke-linejoin='round' stroke-width='3' d='m6 10 3 3 6-6'/%3e%3c/svg%3e");
+}
+
+html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_form form div textarea#message
+{
+  resize: none;
+  width: 100%;
+  box-sizing: border-box;
+  height: 7em;
+  padding: 5px;
+  border: 1px solid #050565;
+  font-size: 50px;
+}
+
+html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_form form div.checkbox-container label
+{
+  font-size: 45px;
+}
+
+html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_form form div.checkbox-container label a
+{
+  color: #333366;
+  font-weight: bold;
+}
+
+html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_form form div.checkbox-container label.policy
+{
+  font-size: 25px;
+  padding: 0 0 0 20px;
+}
+
+html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_form form div button.button
+{
+  border: none;
+  padding: 30px;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+  font-size: 36px;
+  transition: color 0.15s ease-in-out, 
+  background-color 0.15s ease-in-out, 
+  border-color 0.15s ease-in-out, 
+  box-shadow 0.15s ease-in-out;
+  cursor: pointer;
+}
+  
+html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_address
+{
+  border-top: 1px dotted #050565;
+  padding: 20px 0 10px 0;
+  border-bottom: 1px dotted #050565;
+}
+
+html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_address p.block_head
+{
+  font-size: 27px;
+  padding: 0 0 15px 0;
+  margin: 0;
+}
+
+html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_copy
+{
+  border-top: none;
+  font-size: 22px;
+  padding-top: 0;
+  margin: -5px 0 0 0;
+}
+
+.modal_map {
+  display: none;
+}
+
+html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div.success-message
+{
+  max-height: 170vh;
+  padding: 20px 0 0 0;
+}
+
+html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div.success-message h1#success-h1
+{
+  font-family: "Roboto", "Arial", sans-serif;
+  color: #050565;
+  font-size: 50px;
+}
+
+html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div.success-message p#success-p
+{
+  padding: 30px 0;
+  border-top: 1px dotted #050565;
+  font-size: 30px;
+  color: #050565;
+  text-transform: uppercase;
+  border-bottom: 1px dotted #050565;
+}
+
+html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div.success-message p#success-adress
+{
+  padding: 0;
+  margin: -20px 0 30px 0;
+  font-size: 33px;
+}
+
+html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div.success-message p#success-copy
+{
+    border-top: 1px dotted #050565;
+    margin: 0; padding: 20px 0 5px 0;
+    font-size: 25px;
+    color:darkgray;
+}
+}
+
+@media (max-width:394px){
+  .parent{
+    grid-template-areas:
+            "head head head"
+            "form form form"
+            "address address address"
+            "map map map"
+            "contacts contacts contacts"
+            "copypage copypage copypage";
+    grid-template-columns: auto;
+  }
+
+  #my-container  .modalHeight{
+    max-height: 115vh;
+    overflow-y: auto;
+    scrollbar-color: #050565 #f1f1f1;
+    scrollbar-width: none;
+    padding: 0 20px;                      
+  }
+
+  html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_header div.pre-request span
+  {
+    padding: 20px 0 20px 0;
+    font-size: 30px;
+  }
+
+  html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_header h1
+  {
+    padding: 0 0 20px 0;
+    font-size: 37px;
+    font-family: "Roboto", "Arial", sans-serif;
+  }
+
+  html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_header h2
+  {
+    border-top: 1px dotted #050565;
+    font-size: 30px;
+    padding: 20px 0 20px 0;
+    border-bottom: 1px dotted black #050565;
+  }
+
+html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_form
+{
+  grid-area: form;
+  display: block;
+  padding: 5px 10px;
+}
+
+html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_form form div
+{
+   margin: 0 0 30px 0;
+}
+
+html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_form form div label
+{
+  text-transform: uppercase;
+  font-family: "Roboto", "Arial", sans-serif;
+  font-size: 19px;
+  color: #050565;
+}
+
+html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_form form div input
+{
+  box-sizing: border-box;
+  width: 100%;
+  height: 70px;
+  font-family: "Roboto", "Arial", sans-serif;
+  font-size: 45px;
+  font-weight: bolder;
+}
+
+html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_form form div.checkbox-container
+{
+  box-sizing: border-box;
+  display: inline-flex;
+  align-items: center;
+  gap: 15px;
+}
+
+html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_form form div.checkbox-container input#check
+{
+    appearance: none;
+    -webkit-appearance: none;
+    cursor: pointer;
+    width: 1.45rem;
+    height: 1.45rem;
+    border: 1px solid gray;
+    border-radius: 0;
+    background-color: #FFE4E1;
+    transition: color 0.15s ease-in-out, 
+    background-color 0.15s ease-in-out, 
+    border-color 0.15s ease-in-out, 
+    box-shadow 0.15s ease-in-out;
+    margin: 0;
+    padding: 20px;
+}
+
+html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_form form div.checkbox-container input#check:checked
+{
+  border-radius: 0;
+  background-color:#050565;
+  border: 1px solid #050565;
+  background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3e%3cpath fill='none' stroke='%23fff' stroke-linecap='round' stroke-linejoin='round' stroke-width='3' d='m6 10 3 3 6-6'/%3e%3c/svg%3e");
+}
+
+html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_form form div textarea#message
+{
+  resize: none;
+  width: 100%;
+  box-sizing: border-box;
+  height: 7em;
+  padding: 5px;
+  border: 1px solid #050565;
+  font-size: 50px;
+}
+
+html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_form form div.checkbox-container label
+{
+  font-size: 45px;
+}
+
+html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_form form div.checkbox-container label a
+{
+  color: #333366;
+  font-weight: bold;
+}
+
+html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_form form div.checkbox-container label.policy
+{
+  font-size: 25px;
+  padding: 0 0 0 20px;
+}
+
+html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_form form div button.button
+{
+  border: none;
+  padding: 30px;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+  font-size: 36px;
+  transition: color 0.15s ease-in-out, 
+  background-color 0.15s ease-in-out, 
+  border-color 0.15s ease-in-out, 
+  box-shadow 0.15s ease-in-out;
+  cursor: pointer;
+}
+  
+html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_address
+{
+  border-top: 1px dotted #050565;
+  padding: 20px 0 10px 0;
+  border-bottom: 1px dotted #050565;
+}
+
+html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_address p.block_head
+{
+  font-size: 27px;
+  padding: 0 0 15px 0;
+  margin: 0;
+}
+
+html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_copy
+{
+  border-top: none;
+  font-size: 22px;
+  padding-top: 0;
+  margin: -5px 0 0 0;
+}
+
+.modal_map {
+  display: none;
+}
+
+html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div.success-message
+{
+  max-height: 170vh;
+  padding: 20px 0 0 0;
+}
+
+html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div.success-message h1#success-h1
+{
+  font-family: "Roboto", "Arial", sans-serif;
+  color: #050565;
+  font-size: 50px;
+}
+
+html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div.success-message p#success-p
+{
+  padding: 30px 0;
+  border-top: 1px dotted #050565;
+  font-size: 30px;
+  color: #050565;
+  text-transform: uppercase;
+  border-bottom: 1px dotted #050565;
+}
+
+html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div.success-message p#success-adress
+{
+  padding: 0;
+  margin: -20px 0 30px 0;
+  font-size: 33px;
+}
+
+html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div.success-message p#success-copy
+{
+    border-top: 1px dotted #050565;
+    margin: 0; padding: 20px 0 5px 0;
+    font-size: 25px;
+    color:darkgray;
+}
+}
+
+@media (max-width:415px){
+  .parent{
+    grid-template-areas:
+            "head head head"
+            "form form form"
+            "address address address"
+            "map map map"
+            "contacts contacts contacts"
+            "copypage copypage copypage";
+    grid-template-columns: auto;
+  }
+
+  #my-container  .modalHeight{
+    max-height: 115vh;
+    overflow-y: auto;
+    scrollbar-color: #050565 #f1f1f1;
+    scrollbar-width: none;
+    padding: 0 20px;                      
+  }
+
+  html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_header div.pre-request span
+  {
+    padding: 20px 0 20px 0;
+    font-size: 30px;
+  }
+
+  html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_header h1
+  {
+    padding: 0 0 20px 0;
+    font-size: 37px;
+    font-family: "Roboto", "Arial", sans-serif;
+  }
+
+  html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_header h2
+  {
+    border-top: 1px dotted #050565;
+    font-size: 30px;
+    padding: 20px 0 20px 0;
+    border-bottom: 1px dotted black #050565;
+  }
+
+html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_form
+{
+  grid-area: form;
+  display: block;
+  padding: 5px 10px;
+}
+
+html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_form form div
+{
+   margin: 0 0 30px 0;
+}
+
+html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_form form div label
+{
+  text-transform: uppercase;
+  font-family: "Roboto", "Arial", sans-serif;
+  font-size: 19px;
+  color: #050565;
+}
+
+html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_form form div input
+{
+  box-sizing: border-box;
+  width: 100%;
+  height: 70px;
+  font-family: "Roboto", "Arial", sans-serif;
+  font-size: 45px;
+  font-weight: bolder;
+}
+
+html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_form form div.checkbox-container
+{
+  box-sizing: border-box;
+  display: inline-flex;
+  align-items: center;
+  gap: 15px;
+}
+
+html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_form form div.checkbox-container input#check
+{
+    appearance: none;
+    -webkit-appearance: none;
+    cursor: pointer;
+    width: 1.45rem;
+    height: 1.45rem;
+    border: 1px solid gray;
+    border-radius: 0;
+    background-color: #FFE4E1;
+    transition: color 0.15s ease-in-out, 
+    background-color 0.15s ease-in-out, 
+    border-color 0.15s ease-in-out, 
+    box-shadow 0.15s ease-in-out;
+    margin: 0;
+    padding: 20px;
+}
+
+html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_form form div.checkbox-container input#check:checked
+{
+  border-radius: 0;
+  background-color:#050565;
+  border: 1px solid #050565;
+  background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3e%3cpath fill='none' stroke='%23fff' stroke-linecap='round' stroke-linejoin='round' stroke-width='3' d='m6 10 3 3 6-6'/%3e%3c/svg%3e");
+}
+
+html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_form form div textarea#message
+{
+  resize: none;
+  width: 100%;
+  box-sizing: border-box;
+  height: 7em;
+  padding: 5px;
+  border: 1px solid #050565;
+  font-size: 50px;
+}
+
+html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_form form div.checkbox-container label
+{
+  font-size: 45px;
+}
+
+html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_form form div.checkbox-container label a
+{
+  color: #333366;
+  font-weight: bold;
+}
+
+html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_form form div.checkbox-container label.policy
+{
+  font-size: 25px;
+  padding: 0 0 0 20px;
+}
+
+html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_form form div button.button
+{
+  border: none;
+  padding: 30px;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+  font-size: 36px;
+  transition: color 0.15s ease-in-out, 
+  background-color 0.15s ease-in-out, 
+  border-color 0.15s ease-in-out, 
+  box-shadow 0.15s ease-in-out;
+  cursor: pointer;
+}
+  
+html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_address
+{
+  border-top: 1px dotted #050565;
+  padding: 20px 0 10px 0;
+  border-bottom: 1px dotted #050565;
+}
+
+html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_address p.block_head
+{
+  font-size: 27px;
+  padding: 0 0 15px 0;
+  margin: 0;
+}
+
+html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_copy
+{
+  border-top: none;
+  font-size: 22px;
+  padding-top: 0;
+  margin: -5px 0 0 0;
+}
+
+.modal_map {
+  display: none;
+}
+
+html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div.success-message
+{
+  max-height: 170vh;
+  padding: 20px 0 0 0;
+}
+
+html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div.success-message h1#success-h1
+{
+  font-family: "Roboto", "Arial", sans-serif;
+  color: #050565;
+  font-size: 50px;
+}
+
+html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div.success-message p#success-p
+{
+  padding: 30px 0;
+  border-top: 1px dotted #050565;
+  font-size: 30px;
+  color: #050565;
+  text-transform: uppercase;
+  border-bottom: 1px dotted #050565;
+}
+
+html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div.success-message p#success-adress
+{
+  padding: 0;
+  margin: -20px 0 30px 0;
+  font-size: 33px;
+}
+
+html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div.success-message p#success-copy
+{
+    border-top: 1px dotted #050565;
+    margin: 0; padding: 20px 0 5px 0;
+    font-size: 25px;
+    color:darkgray;
+}
+}
+
+@media (max-width:429px){
+  .parent{
+    grid-template-areas:
+            "head head head"
+            "form form form"
+            "address address address"
+            "map map map"
+            "contacts contacts contacts"
+            "copypage copypage copypage";
+    grid-template-columns: auto;
+  }
+
+  #my-container  .modalHeight{
+    max-height: 115vh;
+    overflow-y: auto;
+    scrollbar-color: #050565 #f1f1f1;
+    scrollbar-width: none;
+    padding: 0 20px;                      
+  }
+
+  html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_header div.pre-request span
+  {
+    padding: 20px 0 20px 0;
+    font-size: 30px;
+  }
+
+  html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_header h1
+  {
+    padding: 0 0 20px 0;
+    font-size: 37px;
+    font-family: "Roboto", "Arial", sans-serif;
+  }
+
+  html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_header h2
+  {
+    border-top: 1px dotted #050565;
+    font-size: 30px;
+    padding: 20px 0 20px 0;
+    border-bottom: 1px dotted black #050565;
+  }
+
+html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_form
+{
+  grid-area: form;
+  display: block;
+  padding: 5px 10px;
+}
+
+html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_form form div
+{
+   margin: 0 0 30px 0;
+}
+
+html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_form form div label
+{
+  text-transform: uppercase;
+  font-family: "Roboto", "Arial", sans-serif;
+  font-size: 19px;
+  color: #050565;
+}
+
+html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_form form div input
+{
+  box-sizing: border-box;
+  width: 100%;
+  height: 70px;
+  font-family: "Roboto", "Arial", sans-serif;
+  font-size: 45px;
+  font-weight: bolder;
+}
+
+html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_form form div.checkbox-container
+{
+  box-sizing: border-box;
+  display: inline-flex;
+  align-items: center;
+  gap: 15px;
+}
+
+html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_form form div.checkbox-container input#check
+{
+    appearance: none;
+    -webkit-appearance: none;
+    cursor: pointer;
+    width: 1.45rem;
+    height: 1.45rem;
+    border: 1px solid gray;
+    border-radius: 0;
+    background-color: #FFE4E1;
+    transition: color 0.15s ease-in-out, 
+    background-color 0.15s ease-in-out, 
+    border-color 0.15s ease-in-out, 
+    box-shadow 0.15s ease-in-out;
+    margin: 0;
+    padding: 20px;
+}
+
+html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_form form div.checkbox-container input#check:checked
+{
+  border-radius: 0;
+  background-color:#050565;
+  border: 1px solid #050565;
+  background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3e%3cpath fill='none' stroke='%23fff' stroke-linecap='round' stroke-linejoin='round' stroke-width='3' d='m6 10 3 3 6-6'/%3e%3c/svg%3e");
+}
+
+html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_form form div textarea#message
+{
+  resize: none;
+  width: 100%;
+  box-sizing: border-box;
+  height: 7em;
+  padding: 5px;
+  border: 1px solid #050565;
+  font-size: 50px;
+}
+
+html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_form form div.checkbox-container label
+{
+  font-size: 45px;
+}
+
+html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_form form div.checkbox-container label a
+{
+  color: #333366;
+  font-weight: bold;
+}
+
+html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_form form div.checkbox-container label.policy
+{
+  font-size: 25px;
+  padding: 0 0 0 20px;
+}
+
+html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_form form div button.button
+{
+  border: none;
+  padding: 30px;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+  font-size: 36px;
+  transition: color 0.15s ease-in-out, 
+  background-color 0.15s ease-in-out, 
+  border-color 0.15s ease-in-out, 
+  box-shadow 0.15s ease-in-out;
+  cursor: pointer;
+}
+  
+html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_address
+{
+  border-top: 1px dotted #050565;
+  padding: 20px 0 10px 0;
+  border-bottom: 1px dotted #050565;
+}
+
+html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_address p.block_head
+{
+  font-size: 27px;
+  padding: 0 0 15px 0;
+  margin: 0;
+}
+
+html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_copy
+{
+  border-top: none;
+  font-size: 22px;
+  padding-top: 0;
+  margin: -5px 0 0 0;
+}
+
+.modal_map {
+  display: none;
+}
+
+html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div.success-message
+{
+  max-height: 170vh;
+  padding: 20px 0 0 0;
+}
+
+html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div.success-message h1#success-h1
+{
+  font-family: "Roboto", "Arial", sans-serif;
+  color: #050565;
+  font-size: 50px;
+}
+
+html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div.success-message p#success-p
+{
+  padding: 30px 0;
+  border-top: 1px dotted #050565;
+  font-size: 30px;
+  color: #050565;
+  text-transform: uppercase;
+  border-bottom: 1px dotted #050565;
+}
+
+html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div.success-message p#success-adress
+{
+  padding: 0;
+  margin: -20px 0 30px 0;
+  font-size: 33px;
+}
+
+html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div.success-message p#success-copy
+{
+    border-top: 1px dotted #050565;
+    margin: 0; padding: 20px 0 5px 0;
+    font-size: 25px;
+    color:darkgray;
+}
+}
+
+@media (max-width:431px){
+  .parent{
+    grid-template-areas:
+            "head head head"
+            "form form form"
+            "address address address"
+            "map map map"
+            "contacts contacts contacts"
+            "copypage copypage copypage";
+    grid-template-columns: auto;
+  }
+
+  #my-container  .modalHeight{
+    max-height: 115vh;
+    overflow-y: auto;
+    scrollbar-color: #050565 #f1f1f1;
+    scrollbar-width: none;
+    padding: 0 20px;                      
+  }
+
+  html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_header div.pre-request span
+  {
+    padding: 20px 0 20px 0;
+    font-size: 30px;
+  }
+
+  html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_header h1
+  {
+    padding: 0 0 20px 0;
+    font-size: 37px;
+    font-family: "Roboto", "Arial", sans-serif;
+  }
+
+  html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_header h2
+  {
+    border-top: 1px dotted #050565;
+    font-size: 30px;
+    padding: 20px 0 20px 0;
+    border-bottom: 1px dotted black #050565;
+  }
+
+html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_form
+{
+  grid-area: form;
+  display: block;
+  padding: 5px 10px;
+}
+
+html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_form form div
+{
+   margin: 0 0 30px 0;
+}
+
+html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_form form div label
+{
+  text-transform: uppercase;
+  font-family: "Roboto", "Arial", sans-serif;
+  font-size: 19px;
+  color: #050565;
+}
+
+html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_form form div input
+{
+  box-sizing: border-box;
+  width: 100%;
+  height: 70px;
+  font-family: "Roboto", "Arial", sans-serif;
+  font-size: 45px;
+  font-weight: bolder;
+}
+
+html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_form form div.checkbox-container
+{
+  box-sizing: border-box;
+  display: inline-flex;
+  align-items: center;
+  gap: 15px;
+}
+
+html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_form form div.checkbox-container input#check
+{
+    appearance: none;
+    -webkit-appearance: none;
+    cursor: pointer;
+    width: 1.45rem;
+    height: 1.45rem;
+    border: 1px solid gray;
+    border-radius: 0;
+    background-color: #FFE4E1;
+    transition: color 0.15s ease-in-out, 
+    background-color 0.15s ease-in-out, 
+    border-color 0.15s ease-in-out, 
+    box-shadow 0.15s ease-in-out;
+    margin: 0;
+    padding: 20px;
+}
+
+html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_form form div.checkbox-container input#check:checked
+{
+  border-radius: 0;
+  background-color:#050565;
+  border: 1px solid #050565;
+  background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3e%3cpath fill='none' stroke='%23fff' stroke-linecap='round' stroke-linejoin='round' stroke-width='3' d='m6 10 3 3 6-6'/%3e%3c/svg%3e");
+}
+
+html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_form form div textarea#message
+{
+  resize: none;
+  width: 100%;
+  box-sizing: border-box;
+  height: 7em;
+  padding: 5px;
+  border: 1px solid #050565;
+  font-size: 50px;
+}
+
+html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_form form div.checkbox-container label
+{
+  font-size: 45px;
+}
+
+html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_form form div.checkbox-container label a
+{
+  color: #333366;
+  font-weight: bold;
+}
+
+html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_form form div.checkbox-container label.policy
+{
+  font-size: 25px;
+  padding: 0 0 0 20px;
+}
+
+html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_form form div button.button
+{
+  border: none;
+  padding: 30px;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+  font-size: 36px;
+  transition: color 0.15s ease-in-out, 
+  background-color 0.15s ease-in-out, 
+  border-color 0.15s ease-in-out, 
+  box-shadow 0.15s ease-in-out;
+  cursor: pointer;
+}
+  
+html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_address
+{
+  border-top: 1px dotted #050565;
+  padding: 20px 0 10px 0;
+  border-bottom: 1px dotted #050565;
+}
+
+html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_address p.block_head
+{
+  font-size: 27px;
+  padding: 0 0 15px 0;
+  margin: 0;
+}
+
+html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_copy
+{
+  border-top: none;
+  font-size: 22px;
+  padding-top: 0;
+  margin: -5px 0 0 0;
+}
+
+.modal_map {
+  display: none;
+}
+
+html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div.success-message
+{
+  max-height: 170vh;
+  padding: 20px 0 0 0;
+}
+
+html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div.success-message h1#success-h1
+{
+  font-family: "Roboto", "Arial", sans-serif;
+  color: #050565;
+  font-size: 50px;
+}
+
+html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div.success-message p#success-p
+{
+  padding: 30px 0;
+  border-top: 1px dotted #050565;
+  font-size: 30px;
+  color: #050565;
+  text-transform: uppercase;
+  border-bottom: 1px dotted #050565;
+}
+
+html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div.success-message p#success-adress
+{
+  padding: 0;
+  margin: -20px 0 30px 0;
+  font-size: 33px;
+}
+
+html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div.success-message p#success-copy
+{
+    border-top: 1px dotted #050565;
+    margin: 0; padding: 20px 0 5px 0;
+    font-size: 25px;
+    color:darkgray;
+}
+}
+
+@media (max-width:441px){
+  .parent{
+    grid-template-areas:
+            "head head head"
+            "form form form"
+            "address address address"
+            "map map map"
+            "contacts contacts contacts"
+            "copypage copypage copypage";
+    grid-template-columns: auto;
+  }
+
+  #my-container  .modalHeight{
+    max-height: 115vh;
+    overflow-y: auto;
+    scrollbar-color: #050565 #f1f1f1;
+    scrollbar-width: none;
+    padding: 0 20px;                      
+  }
+
+  html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_header div.pre-request span
+  {
+    padding: 20px 0 20px 0;
+    font-size: 30px;
+  }
+
+  html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_header h1
+  {
+    padding: 0 0 20px 0;
+    font-size: 37px;
+    font-family: "Roboto", "Arial", sans-serif;
+  }
+
+  html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_header h2
+  {
+    border-top: 1px dotted #050565;
+    font-size: 30px;
+    padding: 20px 0 20px 0;
+    border-bottom: 1px dotted black #050565;
+  }
+
+html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_form
+{
+  grid-area: form;
+  display: block;
+  padding: 5px 10px;
+}
+
+html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_form form div
+{
+   margin: 0 0 30px 0;
+}
+
+html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_form form div label
+{
+  text-transform: uppercase;
+  font-family: "Roboto", "Arial", sans-serif;
+  font-size: 19px;
+  color: #050565;
+}
+
+html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_form form div input
+{
+  box-sizing: border-box;
+  width: 100%;
+  height: 70px;
+  font-family: "Roboto", "Arial", sans-serif;
+  font-size: 45px;
+  font-weight: bolder;
+}
+
+html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_form form div.checkbox-container
+{
+  box-sizing: border-box;
+  display: inline-flex;
+  align-items: center;
+  gap: 15px;
+}
+
+html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_form form div.checkbox-container input#check
+{
+    appearance: none;
+    -webkit-appearance: none;
+    cursor: pointer;
+    width: 1.45rem;
+    height: 1.45rem;
+    border: 1px solid gray;
+    border-radius: 0;
+    background-color: #FFE4E1;
+    transition: color 0.15s ease-in-out, 
+    background-color 0.15s ease-in-out, 
+    border-color 0.15s ease-in-out, 
+    box-shadow 0.15s ease-in-out;
+    margin: 0;
+    padding: 20px;
+}
+
+html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_form form div.checkbox-container input#check:checked
+{
+  border-radius: 0;
+  background-color:#050565;
+  border: 1px solid #050565;
+  background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3e%3cpath fill='none' stroke='%23fff' stroke-linecap='round' stroke-linejoin='round' stroke-width='3' d='m6 10 3 3 6-6'/%3e%3c/svg%3e");
+}
+
+html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_form form div textarea#message
+{
+  resize: none;
+  width: 100%;
+  box-sizing: border-box;
+  height: 7em;
+  padding: 5px;
+  border: 1px solid #050565;
+  font-size: 50px;
+}
+
+html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_form form div.checkbox-container label
+{
+  font-size: 45px;
+}
+
+html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_form form div.checkbox-container label a
+{
+  color: #333366;
+  font-weight: bold;
+}
+
+html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_form form div.checkbox-container label.policy
+{
+  font-size: 25px;
+  padding: 0 0 0 20px;
+}
+
+html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_form form div button.button
+{
+  border: none;
+  padding: 30px;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+  font-size: 36px;
+  transition: color 0.15s ease-in-out, 
+  background-color 0.15s ease-in-out, 
+  border-color 0.15s ease-in-out, 
+  box-shadow 0.15s ease-in-out;
+  cursor: pointer;
+}
+  
+html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_address
+{
+  border-top: 1px dotted #050565;
+  padding: 20px 0 10px 0;
+  border-bottom: 1px dotted #050565;
+}
+
+html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_address p.block_head
+{
+  font-size: 27px;
+  padding: 0 0 15px 0;
+  margin: 0;
+}
+
+html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_copy
+{
+  border-top: none;
+  font-size: 22px;
+  padding-top: 0;
+  margin: -5px 0 0 0;
+}
+
+.modal_map {
+  display: none;
+}
+
+html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div.success-message
+{
+  max-height: 170vh;
+  padding: 20px 0 0 0;
+}
+
+html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div.success-message h1#success-h1
+{
+  font-family: "Roboto", "Arial", sans-serif;
+  color: #050565;
+  font-size: 50px;
+}
+
+html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div.success-message p#success-p
+{
+  padding: 30px 0;
+  border-top: 1px dotted #050565;
+  font-size: 30px;
+  color: #050565;
+  text-transform: uppercase;
+  border-bottom: 1px dotted #050565;
+}
+
+html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div.success-message p#success-adress
+{
+  padding: 0;
+  margin: -20px 0 30px 0;
+  font-size: 33px;
+}
+
+html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div.success-message p#success-copy
+{
+    border-top: 1px dotted #050565;
+    margin: 0; padding: 20px 0 5px 0;
+    font-size: 25px;
+    color:darkgray;
+}
+}
+
+@media (max-width:481px){
+  .parent{
+    grid-template-areas:
+            "head head head"
+            "form form form"
+            "address address address"
+            "map map map"
+            "contacts contacts contacts"
+            "copypage copypage copypage";
+    grid-template-columns: auto;
+  }
+
+  #my-container  .modalHeight{
+    max-height: 115vh;
+    overflow-y: auto;
+    scrollbar-color: #050565 #f1f1f1;
+    scrollbar-width: none;
+    padding: 0 20px;                      
+  }
+
+  html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_header div.pre-request span
+  {
+    padding: 20px 0 20px 0;
+    font-size: 30px;
+  }
+
+  html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_header h1
+  {
+    padding: 0 0 20px 0;
+    font-size: 37px;
+    font-family: "Roboto", "Arial", sans-serif;
+  }
+
+  html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_header h2
+  {
+    border-top: 1px dotted #050565;
+    font-size: 30px;
+    padding: 20px 0 20px 0;
+    border-bottom: 1px dotted black #050565;
+  }
+
+html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_form
+{
+  grid-area: form;
+  display: block;
+  padding: 5px 10px;
+}
+
+html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_form form div
+{
+   margin: 0 0 30px 0;
+}
+
+html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_form form div label
+{
+  text-transform: uppercase;
+  font-family: "Roboto", "Arial", sans-serif;
+  font-size: 19px;
+  color: #050565;
+}
+
+html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_form form div input
+{
+  box-sizing: border-box;
+  width: 100%;
+  height: 70px;
+  font-family: "Roboto", "Arial", sans-serif;
+  font-size: 45px;
+  font-weight: bolder;
+}
+
+html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_form form div.checkbox-container
+{
+  box-sizing: border-box;
+  display: inline-flex;
+  align-items: center;
+  gap: 15px;
+}
+
+html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_form form div.checkbox-container input#check
+{
+    appearance: none;
+    -webkit-appearance: none;
+    cursor: pointer;
+    width: 1.45rem;
+    height: 1.45rem;
+    border: 1px solid gray;
+    border-radius: 0;
+    background-color: #FFE4E1;
+    transition: color 0.15s ease-in-out, 
+    background-color 0.15s ease-in-out, 
+    border-color 0.15s ease-in-out, 
+    box-shadow 0.15s ease-in-out;
+    margin: 0;
+    padding: 20px;
+}
+
+html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_form form div.checkbox-container input#check:checked
+{
+  border-radius: 0;
+  background-color:#050565;
+  border: 1px solid #050565;
+  background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3e%3cpath fill='none' stroke='%23fff' stroke-linecap='round' stroke-linejoin='round' stroke-width='3' d='m6 10 3 3 6-6'/%3e%3c/svg%3e");
+}
+
+html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_form form div textarea#message
+{
+  resize: none;
+  width: 100%;
+  box-sizing: border-box;
+  height: 7em;
+  padding: 5px;
+  border: 1px solid #050565;
+  font-size: 50px;
+}
+
+html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_form form div.checkbox-container label
+{
+  font-size: 45px;
+}
+
+html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_form form div.checkbox-container label a
+{
+  color: #333366;
+  font-weight: bold;
+}
+
+html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_form form div.checkbox-container label.policy
+{
+  font-size: 25px;
+  padding: 0 0 0 20px;
+}
+
+html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_form form div button.button
+{
+  border: none;
+  padding: 30px;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+  font-size: 36px;
+  transition: color 0.15s ease-in-out, 
+  background-color 0.15s ease-in-out, 
+  border-color 0.15s ease-in-out, 
+  box-shadow 0.15s ease-in-out;
+  cursor: pointer;
+}
+  
+html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_address
+{
+  border-top: 1px dotted #050565;
+  padding: 20px 0 10px 0;
+  border-bottom: 1px dotted #050565;
+}
+
+html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_address p.block_head
+{
+  font-size: 27px;
+  padding: 0 0 15px 0;
+  margin: 0;
+}
+
+html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_copy
+{
+  border-top: none;
+  font-size: 22px;
+  padding-top: 0;
+  margin: -5px 0 0 0;
+}
+
+.modal_map {
+  display: none;
+}
+
+html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div.success-message
+{
+  max-height: 170vh;
+  padding: 20px 0 0 0;
+}
+
+html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div.success-message h1#success-h1
+{
+  font-family: "Roboto", "Arial", sans-serif;
+  color: #050565;
+  font-size: 50px;
+}
+
+html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div.success-message p#success-p
+{
+  padding: 30px 0;
+  border-top: 1px dotted #050565;
+  font-size: 30px;
+  color: #050565;
+  text-transform: uppercase;
+  border-bottom: 1px dotted #050565;
+}
+
+html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div.success-message p#success-adress
+{
+  padding: 0;
+  margin: -20px 0 30px 0;
+  font-size: 33px;
+}
+
+html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div.success-message p#success-copy
+{
+    border-top: 1px dotted #050565;
+    margin: 0; padding: 20px 0 5px 0;
+    font-size: 25px;
+    color:darkgray;
+}
+}
+
+@media (min-width: 643.98px) and (max-width: 1033px) {
+/* @media not all and (max-width:768px){ */
+  .parent{
+    grid-template-areas:
+            "head head head"
+            "form form form"
+            "address address address"
+            "map map map"
+            "contacts contacts contacts"
+            "copypage copypage copypage";
+    grid-template-columns: auto;
+  }
+
+  #my-container  .modalHeight{
+    max-height: 65vh;
+    overflow-y: auto;
+    scrollbar-color: #050565 #f1f1f1;
+    scrollbar-width: none;
+    padding: 0 20px;                      
+  }
+
+  html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_header div.pre-request span
+  {
+    padding: 20px 0 20px 0;
+    font-size: 15px;
+  }
+
+  html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_header h1
+  {
+    padding: 0 0 20px 0;
+    font-size: 30px;
+    font-family: "Roboto", "Arial", sans-serif;
+  }
+
+  html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_header h2
+  {
+    border-top: 1px dotted #050565;
+    font-size: 15px;
+    padding: 20px 0 20px 0;
+    border-bottom: 1px dotted black #050565;
+  }
+
+  html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_form
+  {
+  grid-area: form;
+  display: block;
+  padding: 5px 10px;
+}
+
+html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_form form div
+{
+   margin: 0 0 30px 0;
+}
+
+html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_form form div label
+{
+  text-transform: uppercase;
+  font-family: "Roboto", "Arial", sans-serif;
+  font-size: 10px;
+  color: #050565;
+}
+
+html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_form form div input
+{
+  box-sizing: border-box;
+  width: 100%;
+  height: 40px;
+  font-family: "Roboto", "Arial", sans-serif;
+  font-size: 30px;
+  font-weight: bolder;
+}
+
+html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_form form div.checkbox-container
+{
+  box-sizing: border-box;
+  display: inline-flex;
+  align-items: center;
+  gap: 15px;
+}
+
+html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_form form div.checkbox-container input#check
+{
+    appearance: none;
+    -webkit-appearance: none;
+    cursor: pointer;
+    width: 1.45rem;
+    height: 1.45rem;
+    border: 1px solid gray;
+    border-radius: 0;
+    background-color: #FFE4E1;
+    transition: color 0.15s ease-in-out, 
+    background-color 0.15s ease-in-out, 
+    border-color 0.15s ease-in-out, 
+    box-shadow 0.15s ease-in-out;
+    margin: 0;
+    padding: 10px;
+}
+
+html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_form form div.checkbox-container input#check:checked
+{
+  border-radius: 0;
+  background-color:#050565;
+  border: 1px solid #050565;
+  background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3e%3cpath fill='none' stroke='%23fff' stroke-linecap='round' stroke-linejoin='round' stroke-width='3' d='m6 10 3 3 6-6'/%3e%3c/svg%3e");
+}
+
+html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_form form div textarea#message
+{
+  resize: none;
+  width: 100%;
+  box-sizing: border-box;
+  height: 5em;
+  padding: 5px;
+  border: 1px solid #050565;
+  font-size: 30px;
+}
+
+html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_form form div.checkbox-container label
+{
+  font-size: 20px;
+}
+
+html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_form form div.checkbox-container label a
+{
+  color: #333366;
+  font-weight: bold;
+}
+
+html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_form form div.checkbox-container label.policy
+{
+  font-size: 15px;
+  padding: 0 0 0 0;
+}
+
+html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_form form div button.button
+{
+  border: none;
+  padding: 15px 20px;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+  font-size: 20px;
+  transition: color 0.15s ease-in-out, 
+  background-color 0.15s ease-in-out, 
+  border-color 0.15s ease-in-out, 
+  box-shadow 0.15s ease-in-out;
+  cursor: pointer;
+}
+  
+html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_address
+{
+  border-top: 1px dotted #050565;
+  padding: 20px 0 10px 0;
+  border-bottom: 1px dotted #050565;
+}
+
+html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_address p.block_head
+{
+  font-size: 15px;
+  padding: 0 0 15px 0;
+  margin: 0;
+}
+
+html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_copy
+{
+  border-top: none;
+  font-size: 10px;
+  padding-top: 0;
+  margin: -5px 0 0 0;
+}
+
+.modal_map {
+  display: none;
+}
+
+html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div.success-message
+{
+  padding: 20px 0 0 0;
+}
+
+html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div.success-message h1#success-h1
+{
+  font-family: "Roboto", "Arial", sans-serif;
+  color: #050565;
+  font-size: 30px;
+}
+
+html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div.success-message p#success-p
+{
+  padding: 30px 0;
+  border-top: 1px dotted #050565;
+  font-size: 20px;
+  color: #050565;
+  text-transform: uppercase;
+  border-bottom: 1px dotted #050565;
+}
+
+html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div.success-message p#success-adress
+{
+  padding: 0;
+  margin: -20px 0 30px 0;
+  font-size: 20px;
+}
+
+html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div.success-message p#success-copy
+{
+    border-top: 1px dotted #050565;
+    margin: 0; padding: 20px 0 5px 0;
+    font-size: 15px;
+    color:darkgray;
+}
+}
+
+/* end block order */
+
+.container-order {
+  width: 388px;
+  background: #D7E7F7;
+  border-top: 1px solid #ccc;
+  border-left: 1px solid #ccc;
+  border-right: 1px solid #ccc;
+  display: grid;
+  align-items: center;
+  gap: 15px;
+  grid-template-areas:
+    "txt-btn btn"
+    "txt-mail mail";
+  padding: 15px 5px 15px 10px;
+  margin: 0 0 10px 0;
+  border-bottom: 1px solid #ccc;
+}
+
+.txt-btn  { 
+  grid-area: txt-btn;  
+}
+
+.txt-btn span  { 
+  font-size: 1.5em;
+}
+
+.btn { 
+  grid-area: btn; 
+  justify-self: end;
+  padding: 0 10px 0 0;
+}
+
+.txt-mail { 
+  grid-area: txt-mail; 
+}
+
+.txt-mail span { 
+  font-size: 1.5em;
+}
+
+.mail-box { 
+  grid-area: mail; 
+  display: inline-flex;
+  align-items: center;
+  padding: 0;
+  margin: 0;
+}
+
+.mail-box span { 
+  color: #050565;
+  font-size: 1.5em;
+}
+
+.copy-btn {
+  margin: 0 5px 0 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: transparent;
+  border: none;
+  padding: 4px;
+  cursor: pointer;
+  color: #6b7280;
+  border-radius: 4px;
+  transition: background-color 0.2s, color 0.2s;
+}
+
+.copy-btn:hover {
+  background-color: #e5e7eb;
+  color: #111827;
+}
+
+.copy-btn.copied {
+  background: black;
+}
