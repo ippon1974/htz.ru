@@ -14,7 +14,7 @@
 #my-container  .modalHeight{
     max-height: 65vh;
     overflow-y: auto;
-    scrollbar-color: #050565 #f1f1f1;
+    scrollbar-color: #000 #f1f1f1;
     scrollbar-width: thin;
   }
 
@@ -23,7 +23,7 @@
   }
 
   .my-container{
-    background: #D7E7F7;
+    background: #e2d5af;
   }
 
   .parent {
@@ -47,7 +47,7 @@ html body.services.b_services.four div div#content div#primary div div#root div.
 {
 font-family: "Roboto", "Arial", sans-serif;
   font-size: 2.0em;
-  color: #050565;
+  color: #000;
   margin: 0; 
   padding: 2px 4px 0px 0;
   display: inline-block;
@@ -58,7 +58,7 @@ html body.services.b_services.four div div#content div#primary div div#root div.
 {
   font-family: "Arial", "Roboto", sans-serif;
   font-size: 4.2em;
-  color: #050565;
+  color: #000;
   text-transform: uppercase;
   font-weight: 900;
   margin: 0; 
@@ -68,9 +68,9 @@ html body.services.b_services.four div div#content div#primary div div#root div.
 html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_header h2
 {
   font-family: "Roboto", "Arial", sans-serif;
-  border-bottom: 2px dotted #050565;
+  border-bottom: 2px dotted #000;
   padding: 0 0 0.5em 0;
-  color: #050565;
+  color: #000;
   font-weight: normal;
 }
 
@@ -87,7 +87,7 @@ html body.services.b_services.four div div#content div#primary div div#root div.
   font-size: 1.7em;
   font-family: "Roboto", "Arial", sans-serif;
   padding: 10px 0 0 0;
-  color: #050565;
+  color: #000;
 }
 
 html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_form
@@ -107,14 +107,14 @@ html body.services.b_services.four div div#content div#primary div div#root div.
   text-transform: uppercase;
   font-family: "Roboto", "Arial", sans-serif;
   font-size: 1.0em;
-  color: #050565;
+  color: #000;
 }
 
 html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_form form div.checkbox-container label.policy
 {
   font-size: 1.4em;
   text-transform: none;
-  color: black;
+  color: #000;
 }
 
 html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_form form div input
@@ -157,8 +157,8 @@ html body.services.b_services.four div div#content div#primary div div#root div.
 html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_form form div.checkbox-container input#check:checked
 {
   border-radius: 0;
-  background-color:#050565;
-  border: 1px solid #050565;
+  background-color:#000;
+  border: 1px solid #000;
   background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3e%3cpath fill='none' stroke='%23fff' stroke-linecap='round' stroke-linejoin='round' stroke-width='3' d='m6 10 3 3 6-6'/%3e%3c/svg%3e");
 }
 
@@ -171,7 +171,7 @@ html body.services.b_services.four div div#content div#primary div div#root div.
   box-sizing: border-box;
   height: 7em;
   padding: 5px;
-  border: 1px solid #050565;
+  border: 1px solid #000;
   font-size: 2.65em;
 }
 
@@ -182,7 +182,7 @@ html body.services.b_services.four div div#content div#primary div div#root div.
 
 html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_form form div.checkbox-container label a
 {
-  color: #333366;
+  color: #000;
   font-weight: bold;
 }
 
@@ -222,8 +222,8 @@ html body.services.b_services.four div div#content div#primary div div#root div.
 html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_map h3
 {
   font-family: "Arial", "Roboto", sans-serif;
-  color: #050565;
-  border-top: 2px dotted #050565;
+  color: #000;
+  border-top: 2px dotted #000;
   font-size: 4.2em;
   text-transform: uppercase;
   font-weight: 900;
@@ -248,7 +248,7 @@ html body.services.b_services.four div div#content div#primary div div#root div.
 {
   font-family: "Arial", "Roboto", sans-serif;
   font-size: 4.2em;
-  color: #050565;
+  color: #000;
   font-weight: 900;
   text-transform: uppercase;
 }
@@ -256,7 +256,7 @@ html body.services.b_services.four div div#content div#primary div div#root div.
 html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div.success-message p#success-p
 {
   font-size: 2.2em;
-  color: #050565;
+  color: #000;
   font-weight: bold;
   text-transform: uppercase;
 }
@@ -268,7 +268,7 @@ html body.services.b_services.four div div#content div#primary div div#root div.
 
 html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div.success-message p#success-copy
 {
-  border-top: 1px dotted #050565;
+  border-top: 1px dotted #000;
   margin: 0; padding: 10px 0 30px 0;
   font-size: 1.2em;
   color:darkgray;
@@ -319,10 +319,10 @@ html body.services.b_services.four div div#content div#primary div div#root div.
 
   html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_header h2
   {
-    border-top: 1px dotted #050565;
+    border-top: 1px dotted #000;
     font-size: 30px;
     padding: 20px 0 20px 0;
-    border-bottom: 1px dotted black #050565;
+    border-bottom: 1px dotted #000;
   }
 
   html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_form
@@ -384,8 +384,8 @@ html body.services.b_services.four div div#content div#primary div div#root div.
 html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_form form div.checkbox-container input#check:checked
 {
   border-radius: 0;
-  background-color:#050565;
-  border: 1px solid #050565;
+  background-color:#000;
+  border: 1px solid #000;
   background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3e%3cpath fill='none' stroke='%23fff' stroke-linecap='round' stroke-linejoin='round' stroke-width='3' d='m6 10 3 3 6-6'/%3e%3c/svg%3e");
 }
 
@@ -396,7 +396,7 @@ html body.services.b_services.four div div#content div#primary div div#root div.
   box-sizing: border-box;
   height: 7em;
   padding: 5px;
-  border: 1px solid #050565;
+  border: 1px solid #000;
   font-size: 50px;
 }
 
@@ -407,7 +407,7 @@ html body.services.b_services.four div div#content div#primary div div#root div.
 
 html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_form form div.checkbox-container label a
 {
-  color: #333366;
+  color: #000;
   font-weight: bold;
 }
 
@@ -434,9 +434,9 @@ html body.services.b_services.four div div#content div#primary div div#root div.
   
 html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_address
 {
-  border-top: 1px dotted #050565;
+  border-top: 1px dotted #000;
   padding: 20px 0 10px 0;
-  border-bottom: 1px dotted #050565;
+  border-bottom: 1px dotted #000;
 }
 
 html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_address p.block_head
@@ -467,7 +467,7 @@ html body.services.b_services.four div div#content div#primary div div#root div.
 html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div.success-message h1#success-h1
 {
   font-family: "Roboto", "Arial", sans-serif;
-  color: #050565;
+  color: #000;
   font-size: 50px;
 }
 
@@ -476,7 +476,7 @@ html body.services.b_services.four div div#content div#primary div div#root div.
   padding: 30px 0;
   border-top: 1px dotted #050565;
   font-size: 30px;
-  color: #050565;
+  color: #000;
   text-transform: uppercase;
   border-bottom: 1px dotted #050565;
 }
@@ -490,7 +490,7 @@ html body.services.b_services.four div div#content div#primary div div#root div.
 
 html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div.success-message p#success-copy
 {
-    border-top: 1px dotted #050565;
+    border-top: 1px dotted #000;
     margin: 0; padding: 20px 0 5px 0;
     font-size: 25px;
     color:darkgray;
@@ -512,7 +512,7 @@ html body.services.b_services.four div div#content div#primary div div#root div.
   #my-container  .modalHeight{
     max-height: 115vh;
     overflow-y: auto;
-    scrollbar-color: #050565 #f1f1f1;
+    scrollbar-color: #000 #f1f1f1;
     scrollbar-width: none;
     padding: 0 20px;                      
   }
@@ -532,10 +532,10 @@ html body.services.b_services.four div div#content div#primary div div#root div.
 
   html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_header h2
   {
-    border-top: 1px dotted #050565;
+    border-top: 1px dotted #000;
     font-size: 30px;
     padding: 20px 0 20px 0;
-    border-bottom: 1px dotted black #050565;
+    border-bottom: 1px dotted #000;
   }
 
 html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_form
@@ -555,7 +555,7 @@ html body.services.b_services.four div div#content div#primary div div#root div.
   text-transform: uppercase;
   font-family: "Roboto", "Arial", sans-serif;
   font-size: 19px;
-  color: #050565;
+  color: #000;
 }
 
 html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_form form div input
@@ -597,8 +597,8 @@ html body.services.b_services.four div div#content div#primary div div#root div.
 html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_form form div.checkbox-container input#check:checked
 {
   border-radius: 0;
-  background-color:#050565;
-  border: 1px solid #050565;
+  background-color:#000;
+  border: 1px solid #000;
   background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3e%3cpath fill='none' stroke='%23fff' stroke-linecap='round' stroke-linejoin='round' stroke-width='3' d='m6 10 3 3 6-6'/%3e%3c/svg%3e");
 }
 
@@ -620,7 +620,7 @@ html body.services.b_services.four div div#content div#primary div div#root div.
 
 html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_form form div.checkbox-container label a
 {
-  color: #333366;
+  color: #000;
   font-weight: bold;
 }
 
@@ -647,9 +647,9 @@ html body.services.b_services.four div div#content div#primary div div#root div.
   
 html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_address
 {
-  border-top: 1px dotted #050565;
+  border-top: 1px dotted #000;
   padding: 20px 0 10px 0;
-  border-bottom: 1px dotted #050565;
+  border-bottom: 1px dotted #000;
 }
 
 html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_address p.block_head
@@ -680,18 +680,18 @@ html body.services.b_services.four div div#content div#primary div div#root div.
 html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div.success-message h1#success-h1
 {
   font-family: "Roboto", "Arial", sans-serif;
-  color: #050565;
+  color: #000;
   font-size: 50px;
 }
 
 html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div.success-message p#success-p
 {
   padding: 30px 0;
-  border-top: 1px dotted #050565;
+  border-top: 1px dotted #000;
   font-size: 30px;
-  color: #050565;
+  color: #000;
   text-transform: uppercase;
-  border-bottom: 1px dotted #050565;
+  border-bottom: 1px dotted #000;
 }
 
 html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div.success-message p#success-adress
@@ -703,7 +703,7 @@ html body.services.b_services.four div div#content div#primary div div#root div.
 
 html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div.success-message p#success-copy
 {
-    border-top: 1px dotted #050565;
+    border-top: 1px dotted #000;
     margin: 0; padding: 20px 0 5px 0;
     font-size: 25px;
     color:darkgray;
@@ -725,7 +725,7 @@ html body.services.b_services.four div div#content div#primary div div#root div.
   #my-container  .modalHeight{
     max-height: 115vh;
     overflow-y: auto;
-    scrollbar-color: #050565 #f1f1f1;
+    scrollbar-color: #000 #f1f1f1;
     scrollbar-width: none;
     padding: 0 20px;                   
   }
@@ -745,10 +745,10 @@ html body.services.b_services.four div div#content div#primary div div#root div.
 
   html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_header h2
   {
-    border-top: 1px dotted #050565;
+    border-top: 1px dotted #000;
     font-size: 30px;
     padding: 20px 0 20px 0;
-    border-bottom: 1px dotted black #050565;
+    border-bottom: 1px dotted #000;
   }
 
 html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_form
@@ -768,7 +768,7 @@ html body.services.b_services.four div div#content div#primary div div#root div.
   text-transform: uppercase;
   font-family: "Roboto", "Arial", sans-serif;
   font-size: 19px;
-  color: #050565;
+  color: #000;
 }
 
 html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_form form div input
@@ -810,8 +810,8 @@ html body.services.b_services.four div div#content div#primary div div#root div.
 html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_form form div.checkbox-container input#check:checked
 {
   border-radius: 0;
-  background-color:#050565;
-  border: 1px solid #050565;
+  background-color:#000;
+  border: 1px solid #000;
   background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3e%3cpath fill='none' stroke='%23fff' stroke-linecap='round' stroke-linejoin='round' stroke-width='3' d='m6 10 3 3 6-6'/%3e%3c/svg%3e");
 }
 
@@ -822,7 +822,7 @@ html body.services.b_services.four div div#content div#primary div div#root div.
   box-sizing: border-box;
   height: 7em;
   padding: 5px;
-  border: 1px solid #050565;
+  border: 1px solid #000;
   font-size: 50px;
 }
 
@@ -833,7 +833,7 @@ html body.services.b_services.four div div#content div#primary div div#root div.
 
 html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_form form div.checkbox-container label a
 {
-  color: #333366;
+  color: #000;
   font-weight: bold;
 }
 
@@ -860,9 +860,9 @@ html body.services.b_services.four div div#content div#primary div div#root div.
   
 html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_address
 {
-  border-top: 1px dotted #050565;
+  border-top: 1px dotted #000;
   padding: 20px 0 10px 0;
-  border-bottom: 1px dotted #050565;
+  border-bottom: 1px dotted #000;
 }
 
 html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_address p.block_head
@@ -893,18 +893,18 @@ html body.services.b_services.four div div#content div#primary div div#root div.
 html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div.success-message h1#success-h1
 {
   font-family: "Roboto", "Arial", sans-serif;
-  color: #050565;
+  color: #000;
   font-size: 50px;
 }
 
 html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div.success-message p#success-p
 {
   padding: 30px 0;
-  border-top: 1px dotted #050565;
+  border-top: 1px dotted #000;
   font-size: 30px;
-  color: #050565;
+  color: #000;
   text-transform: uppercase;
-  border-bottom: 1px dotted #050565;
+  border-bottom: 1px dotted #000;
 }
 
 html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div.success-message p#success-adress
@@ -938,7 +938,7 @@ html body.services.b_services.four div div#content div#primary div div#root div.
   #my-container  .modalHeight{
     max-height: 115vh;
     overflow-y: auto;
-    scrollbar-color: #050565 #f1f1f1;
+    scrollbar-color: #000 #f1f1f1;
     scrollbar-width: none;
     padding: 0 20px;                      
   }
@@ -961,7 +961,7 @@ html body.services.b_services.four div div#content div#primary div div#root div.
     border-top: 1px dotted #050565;
     font-size: 30px;
     padding: 20px 0 20px 0;
-    border-bottom: 1px dotted black #050565;
+    border-bottom: 1px dotted #000;
   }
 
 html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_form
@@ -981,7 +981,7 @@ html body.services.b_services.four div div#content div#primary div div#root div.
   text-transform: uppercase;
   font-family: "Roboto", "Arial", sans-serif;
   font-size: 19px;
-  color: #050565;
+  color: #000;
 }
 
 html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_form form div input
@@ -1023,8 +1023,8 @@ html body.services.b_services.four div div#content div#primary div div#root div.
 html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_form form div.checkbox-container input#check:checked
 {
   border-radius: 0;
-  background-color:#050565;
-  border: 1px solid #050565;
+  background-color:#000;
+  border: 1px solid #000;
   background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3e%3cpath fill='none' stroke='%23fff' stroke-linecap='round' stroke-linejoin='round' stroke-width='3' d='m6 10 3 3 6-6'/%3e%3c/svg%3e");
 }
 
@@ -1046,7 +1046,7 @@ html body.services.b_services.four div div#content div#primary div div#root div.
 
 html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_form form div.checkbox-container label a
 {
-  color: #333366;
+  color: #000;
   font-weight: bold;
 }
 
@@ -1106,18 +1106,18 @@ html body.services.b_services.four div div#content div#primary div div#root div.
 html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div.success-message h1#success-h1
 {
   font-family: "Roboto", "Arial", sans-serif;
-  color: #050565;
+  color: #000;
   font-size: 50px;
 }
 
 html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div.success-message p#success-p
 {
   padding: 30px 0;
-  border-top: 1px dotted #050565;
+  border-top: 1px dotted #000;
   font-size: 30px;
-  color: #050565;
+  color: #000;
   text-transform: uppercase;
-  border-bottom: 1px dotted #050565;
+  border-bottom: 1px dotted #000;
 }
 
 html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div.success-message p#success-adress
@@ -1129,7 +1129,7 @@ html body.services.b_services.four div div#content div#primary div div#root div.
 
 html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div.success-message p#success-copy
 {
-    border-top: 1px dotted #050565;
+    border-top: 1px dotted #000;
     margin: 0; padding: 20px 0 5px 0;
     font-size: 25px;
     color:darkgray;
@@ -1151,7 +1151,7 @@ html body.services.b_services.four div div#content div#primary div div#root div.
   #my-container  .modalHeight{
     max-height: 115vh;
     overflow-y: auto;
-    scrollbar-color: #050565 #f1f1f1;
+    scrollbar-color: #000 #f1f1f1;
     scrollbar-width: none;
     padding: 0 20px;                      
   }
@@ -1171,10 +1171,10 @@ html body.services.b_services.four div div#content div#primary div div#root div.
 
   html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_header h2
   {
-    border-top: 1px dotted #050565;
+    border-top: 1px dotted #000;
     font-size: 30px;
     padding: 20px 0 20px 0;
-    border-bottom: 1px dotted black #050565;
+    border-bottom: 1px dotted #000;
   }
 
 html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_form
@@ -1194,7 +1194,7 @@ html body.services.b_services.four div div#content div#primary div div#root div.
   text-transform: uppercase;
   font-family: "Roboto", "Arial", sans-serif;
   font-size: 19px;
-  color: #050565;
+  color: #000;
 }
 
 html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_form form div input
@@ -1236,8 +1236,8 @@ html body.services.b_services.four div div#content div#primary div div#root div.
 html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_form form div.checkbox-container input#check:checked
 {
   border-radius: 0;
-  background-color:#050565;
-  border: 1px solid #050565;
+  background-color:#000;
+  border: 1px solid #000;
   background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3e%3cpath fill='none' stroke='%23fff' stroke-linecap='round' stroke-linejoin='round' stroke-width='3' d='m6 10 3 3 6-6'/%3e%3c/svg%3e");
 }
 
@@ -1259,7 +1259,7 @@ html body.services.b_services.four div div#content div#primary div div#root div.
 
 html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_form form div.checkbox-container label a
 {
-  color: #333366;
+  color: #000;
   font-weight: bold;
 }
 
@@ -1286,9 +1286,9 @@ html body.services.b_services.four div div#content div#primary div div#root div.
   
 html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_address
 {
-  border-top: 1px dotted #050565;
+  border-top: 1px dotted #000;
   padding: 20px 0 10px 0;
-  border-bottom: 1px dotted #050565;
+  border-bottom: 1px dotted #000;
 }
 
 html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_address p.block_head
@@ -1319,18 +1319,18 @@ html body.services.b_services.four div div#content div#primary div div#root div.
 html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div.success-message h1#success-h1
 {
   font-family: "Roboto", "Arial", sans-serif;
-  color: #050565;
+  color: #000;
   font-size: 50px;
 }
 
 html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div.success-message p#success-p
 {
   padding: 30px 0;
-  border-top: 1px dotted #050565;
+  border-top: 1px dotted #000;
   font-size: 30px;
-  color: #050565;
+  color: #000;
   text-transform: uppercase;
-  border-bottom: 1px dotted #050565;
+  border-bottom: 1px dotted #000;
 }
 
 html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div.success-message p#success-adress
@@ -1342,7 +1342,7 @@ html body.services.b_services.four div div#content div#primary div div#root div.
 
 html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div.success-message p#success-copy
 {
-    border-top: 1px dotted #050565;
+    border-top: 1px dotted #000;
     margin: 0; padding: 20px 0 5px 0;
     font-size: 25px;
     color:darkgray;
@@ -1364,7 +1364,7 @@ html body.services.b_services.four div div#content div#primary div div#root div.
   #my-container  .modalHeight{
     max-height: 115vh;
     overflow-y: auto;
-    scrollbar-color: #050565 #f1f1f1;
+    scrollbar-color: #000 #f1f1f1;
     scrollbar-width: none;
     padding: 0 20px;                      
   }
@@ -1384,10 +1384,10 @@ html body.services.b_services.four div div#content div#primary div div#root div.
 
   html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_header h2
   {
-    border-top: 1px dotted #050565;
+    border-top: 1px dotted #000;
     font-size: 30px;
     padding: 20px 0 20px 0;
-    border-bottom: 1px dotted black #050565;
+    border-bottom: 1px dotted #000;
   }
 
 html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_form
@@ -1407,7 +1407,7 @@ html body.services.b_services.four div div#content div#primary div div#root div.
   text-transform: uppercase;
   font-family: "Roboto", "Arial", sans-serif;
   font-size: 19px;
-  color: #050565;
+  color: #000;
 }
 
 html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_form form div input
@@ -1449,8 +1449,8 @@ html body.services.b_services.four div div#content div#primary div div#root div.
 html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_form form div.checkbox-container input#check:checked
 {
   border-radius: 0;
-  background-color:#050565;
-  border: 1px solid #050565;
+  background-color:#000;
+  border: 1px solid #000;
   background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3e%3cpath fill='none' stroke='%23fff' stroke-linecap='round' stroke-linejoin='round' stroke-width='3' d='m6 10 3 3 6-6'/%3e%3c/svg%3e");
 }
 
@@ -1461,7 +1461,7 @@ html body.services.b_services.four div div#content div#primary div div#root div.
   box-sizing: border-box;
   height: 7em;
   padding: 5px;
-  border: 1px solid #050565;
+  border: 1px solid #000;
   font-size: 50px;
 }
 
@@ -1472,7 +1472,7 @@ html body.services.b_services.four div div#content div#primary div div#root div.
 
 html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_form form div.checkbox-container label a
 {
-  color: #333366;
+  color: #000;
   font-weight: bold;
 }
 
@@ -1499,9 +1499,9 @@ html body.services.b_services.four div div#content div#primary div div#root div.
   
 html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_address
 {
-  border-top: 1px dotted #050565;
+  border-top: 1px dotted #000;
   padding: 20px 0 10px 0;
-  border-bottom: 1px dotted #050565;
+  border-bottom: 1px dotted #000;
 }
 
 html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_address p.block_head
@@ -1532,18 +1532,18 @@ html body.services.b_services.four div div#content div#primary div div#root div.
 html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div.success-message h1#success-h1
 {
   font-family: "Roboto", "Arial", sans-serif;
-  color: #050565;
+  color: #000;
   font-size: 50px;
 }
 
 html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div.success-message p#success-p
 {
   padding: 30px 0;
-  border-top: 1px dotted #050565;
+  border-top: 1px dotted #000;
   font-size: 30px;
-  color: #050565;
+  color: #000;
   text-transform: uppercase;
-  border-bottom: 1px dotted #050565;
+  border-bottom: 1px dotted #000;
 }
 
 html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div.success-message p#success-adress
@@ -1555,7 +1555,7 @@ html body.services.b_services.four div div#content div#primary div div#root div.
 
 html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div.success-message p#success-copy
 {
-    border-top: 1px dotted #050565;
+    border-top: 1px dotted #000;
     margin: 0; padding: 20px 0 5px 0;
     font-size: 25px;
     color:darkgray;
@@ -1577,7 +1577,7 @@ html body.services.b_services.four div div#content div#primary div div#root div.
   #my-container  .modalHeight{
     max-height: 115vh;
     overflow-y: auto;
-    scrollbar-color: #050565 #f1f1f1;
+    scrollbar-color: #000 #f1f1f1;
     scrollbar-width: none;
     padding: 0 20px;                      
   }
@@ -1597,10 +1597,10 @@ html body.services.b_services.four div div#content div#primary div div#root div.
 
   html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_header h2
   {
-    border-top: 1px dotted #050565;
+    border-top: 1px dotted #000;
     font-size: 30px;
     padding: 20px 0 20px 0;
-    border-bottom: 1px dotted black #050565;
+    border-bottom: 1px dotted #000;
   }
 
 html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_form
@@ -1620,7 +1620,7 @@ html body.services.b_services.four div div#content div#primary div div#root div.
   text-transform: uppercase;
   font-family: "Roboto", "Arial", sans-serif;
   font-size: 19px;
-  color: #050565;
+  color: #000;
 }
 
 html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_form form div input
@@ -1662,8 +1662,8 @@ html body.services.b_services.four div div#content div#primary div div#root div.
 html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_form form div.checkbox-container input#check:checked
 {
   border-radius: 0;
-  background-color:#050565;
-  border: 1px solid #050565;
+  background-color:#000;
+  border: 1px solid #000;
   background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3e%3cpath fill='none' stroke='%23fff' stroke-linecap='round' stroke-linejoin='round' stroke-width='3' d='m6 10 3 3 6-6'/%3e%3c/svg%3e");
 }
 
@@ -1674,7 +1674,7 @@ html body.services.b_services.four div div#content div#primary div div#root div.
   box-sizing: border-box;
   height: 7em;
   padding: 5px;
-  border: 1px solid #050565;
+  border: 1px solid #000;
   font-size: 50px;
 }
 
@@ -1685,7 +1685,7 @@ html body.services.b_services.four div div#content div#primary div div#root div.
 
 html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_form form div.checkbox-container label a
 {
-  color: #333366;
+  color: #000;
   font-weight: bold;
 }
 
@@ -1712,9 +1712,9 @@ html body.services.b_services.four div div#content div#primary div div#root div.
   
 html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_address
 {
-  border-top: 1px dotted #050565;
+  border-top: 1px dotted #000;
   padding: 20px 0 10px 0;
-  border-bottom: 1px dotted #050565;
+  border-bottom: 1px dotted #000;
 }
 
 html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_address p.block_head
@@ -1745,18 +1745,18 @@ html body.services.b_services.four div div#content div#primary div div#root div.
 html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div.success-message h1#success-h1
 {
   font-family: "Roboto", "Arial", sans-serif;
-  color: #050565;
+  color: #000;
   font-size: 50px;
 }
 
 html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div.success-message p#success-p
 {
   padding: 30px 0;
-  border-top: 1px dotted #050565;
+  border-top: 1px dotted #000;
   font-size: 30px;
-  color: #050565;
+  color: #000;
   text-transform: uppercase;
-  border-bottom: 1px dotted #050565;
+  border-bottom: 1px dotted #000;
 }
 
 html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div.success-message p#success-adress
@@ -1768,7 +1768,7 @@ html body.services.b_services.four div div#content div#primary div div#root div.
 
 html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div.success-message p#success-copy
 {
-    border-top: 1px dotted #050565;
+    border-top: 1px dotted #000;
     margin: 0; padding: 20px 0 5px 0;
     font-size: 25px;
     color:darkgray;
@@ -1790,7 +1790,7 @@ html body.services.b_services.four div div#content div#primary div div#root div.
   #my-container  .modalHeight{
     max-height: 115vh;
     overflow-y: auto;
-    scrollbar-color: #050565 #f1f1f1;
+    scrollbar-color: #000 #f1f1f1;
     scrollbar-width: none;
     padding: 0 20px;                      
   }
@@ -1810,10 +1810,10 @@ html body.services.b_services.four div div#content div#primary div div#root div.
 
   html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_header h2
   {
-    border-top: 1px dotted #050565;
+    border-top: 1px dotted #000;
     font-size: 30px;
     padding: 20px 0 20px 0;
-    border-bottom: 1px dotted black #050565;
+    border-bottom: 1px dotted #000;
   }
 
 html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_form
@@ -1833,7 +1833,7 @@ html body.services.b_services.four div div#content div#primary div div#root div.
   text-transform: uppercase;
   font-family: "Roboto", "Arial", sans-serif;
   font-size: 19px;
-  color: #050565;
+  color: #000;
 }
 
 html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_form form div input
@@ -1875,8 +1875,8 @@ html body.services.b_services.four div div#content div#primary div div#root div.
 html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_form form div.checkbox-container input#check:checked
 {
   border-radius: 0;
-  background-color:#050565;
-  border: 1px solid #050565;
+  background-color:#000;
+  border: 1px solid #000;
   background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3e%3cpath fill='none' stroke='%23fff' stroke-linecap='round' stroke-linejoin='round' stroke-width='3' d='m6 10 3 3 6-6'/%3e%3c/svg%3e");
 }
 
@@ -1887,7 +1887,7 @@ html body.services.b_services.four div div#content div#primary div div#root div.
   box-sizing: border-box;
   height: 7em;
   padding: 5px;
-  border: 1px solid #050565;
+  border: 1px solid #000;
   font-size: 50px;
 }
 
@@ -1898,7 +1898,7 @@ html body.services.b_services.four div div#content div#primary div div#root div.
 
 html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_form form div.checkbox-container label a
 {
-  color: #333366;
+  color: #000;
   font-weight: bold;
 }
 
@@ -1925,9 +1925,9 @@ html body.services.b_services.four div div#content div#primary div div#root div.
   
 html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_address
 {
-  border-top: 1px dotted #050565;
+  border-top: 1px dotted #000;
   padding: 20px 0 10px 0;
-  border-bottom: 1px dotted #050565;
+  border-bottom: 1px dotted #000;
 }
 
 html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_address p.block_head
@@ -1958,18 +1958,18 @@ html body.services.b_services.four div div#content div#primary div div#root div.
 html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div.success-message h1#success-h1
 {
   font-family: "Roboto", "Arial", sans-serif;
-  color: #050565;
+  color: #000;
   font-size: 50px;
 }
 
 html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div.success-message p#success-p
 {
   padding: 30px 0;
-  border-top: 1px dotted #050565;
+  border-top: 1px dotted #000;
   font-size: 30px;
-  color: #050565;
+  color: #000;
   text-transform: uppercase;
-  border-bottom: 1px dotted #050565;
+  border-bottom: 1px dotted #000;
 }
 
 html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div.success-message p#success-adress
@@ -1981,7 +1981,7 @@ html body.services.b_services.four div div#content div#primary div div#root div.
 
 html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div.success-message p#success-copy
 {
-    border-top: 1px dotted #050565;
+    border-top: 1px dotted #000;
     margin: 0; padding: 20px 0 5px 0;
     font-size: 25px;
     color:darkgray;
@@ -2003,7 +2003,7 @@ html body.services.b_services.four div div#content div#primary div div#root div.
   #my-container  .modalHeight{
     max-height: 115vh;
     overflow-y: auto;
-    scrollbar-color: #050565 #f1f1f1;
+    scrollbar-color: #000 #f1f1f1;
     scrollbar-width: none;
     padding: 0 20px;                      
   }
@@ -2023,10 +2023,10 @@ html body.services.b_services.four div div#content div#primary div div#root div.
 
   html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_header h2
   {
-    border-top: 1px dotted #050565;
+    border-top: 1px dotted #000;
     font-size: 30px;
     padding: 20px 0 20px 0;
-    border-bottom: 1px dotted black #050565;
+    border-bottom: 1px dotted #000;
   }
 
 html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_form
@@ -2046,7 +2046,7 @@ html body.services.b_services.four div div#content div#primary div div#root div.
   text-transform: uppercase;
   font-family: "Roboto", "Arial", sans-serif;
   font-size: 19px;
-  color: #050565;
+  color: #000;
 }
 
 html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_form form div input
@@ -2088,8 +2088,8 @@ html body.services.b_services.four div div#content div#primary div div#root div.
 html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_form form div.checkbox-container input#check:checked
 {
   border-radius: 0;
-  background-color:#050565;
-  border: 1px solid #050565;
+  background-color:#000;
+  border: 1px solid #000;
   background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3e%3cpath fill='none' stroke='%23fff' stroke-linecap='round' stroke-linejoin='round' stroke-width='3' d='m6 10 3 3 6-6'/%3e%3c/svg%3e");
 }
 
@@ -2100,7 +2100,7 @@ html body.services.b_services.four div div#content div#primary div div#root div.
   box-sizing: border-box;
   height: 7em;
   padding: 5px;
-  border: 1px solid #050565;
+  border: 1px solid #000;
   font-size: 50px;
 }
 
@@ -2111,7 +2111,7 @@ html body.services.b_services.four div div#content div#primary div div#root div.
 
 html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_form form div.checkbox-container label a
 {
-  color: #333366;
+  color: #000;
   font-weight: bold;
 }
 
@@ -2138,9 +2138,9 @@ html body.services.b_services.four div div#content div#primary div div#root div.
   
 html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_address
 {
-  border-top: 1px dotted #050565;
+  border-top: 1px dotted #000;
   padding: 20px 0 10px 0;
-  border-bottom: 1px dotted #050565;
+  border-bottom: 1px dotted #000;
 }
 
 html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_address p.block_head
@@ -2171,18 +2171,18 @@ html body.services.b_services.four div div#content div#primary div div#root div.
 html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div.success-message h1#success-h1
 {
   font-family: "Roboto", "Arial", sans-serif;
-  color: #050565;
+  color: #000;
   font-size: 50px;
 }
 
 html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div.success-message p#success-p
 {
   padding: 30px 0;
-  border-top: 1px dotted #050565;
+  border-top: 1px dotted #000;
   font-size: 30px;
-  color: #050565;
+  color: #000;
   text-transform: uppercase;
-  border-bottom: 1px dotted #050565;
+  border-bottom: 1px dotted #000;
 }
 
 html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div.success-message p#success-adress
@@ -2194,7 +2194,7 @@ html body.services.b_services.four div div#content div#primary div div#root div.
 
 html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div.success-message p#success-copy
 {
-    border-top: 1px dotted #050565;
+    border-top: 1px dotted #000;
     margin: 0; padding: 20px 0 5px 0;
     font-size: 25px;
     color:darkgray;
@@ -2216,7 +2216,7 @@ html body.services.b_services.four div div#content div#primary div div#root div.
   #my-container  .modalHeight{
     max-height: 115vh;
     overflow-y: auto;
-    scrollbar-color: #050565 #f1f1f1;
+    scrollbar-color: #000 #f1f1f1;
     scrollbar-width: none;
     padding: 0 20px;                      
   }
@@ -2236,10 +2236,10 @@ html body.services.b_services.four div div#content div#primary div div#root div.
 
   html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_header h2
   {
-    border-top: 1px dotted #050565;
+    border-top: 1px dotted #000;
     font-size: 30px;
     padding: 20px 0 20px 0;
-    border-bottom: 1px dotted black #050565;
+    border-bottom: 1px dotted #000;
   }
 
 html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_form
@@ -2259,7 +2259,7 @@ html body.services.b_services.four div div#content div#primary div div#root div.
   text-transform: uppercase;
   font-family: "Roboto", "Arial", sans-serif;
   font-size: 19px;
-  color: #050565;
+  color: #000;
 }
 
 html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_form form div input
@@ -2301,8 +2301,8 @@ html body.services.b_services.four div div#content div#primary div div#root div.
 html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_form form div.checkbox-container input#check:checked
 {
   border-radius: 0;
-  background-color:#050565;
-  border: 1px solid #050565;
+  background-color:#000;
+  border: 1px solid #000;
   background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3e%3cpath fill='none' stroke='%23fff' stroke-linecap='round' stroke-linejoin='round' stroke-width='3' d='m6 10 3 3 6-6'/%3e%3c/svg%3e");
 }
 
@@ -2313,7 +2313,7 @@ html body.services.b_services.four div div#content div#primary div div#root div.
   box-sizing: border-box;
   height: 7em;
   padding: 5px;
-  border: 1px solid #050565;
+  border: 1px solid #000;
   font-size: 50px;
 }
 
@@ -2324,7 +2324,7 @@ html body.services.b_services.four div div#content div#primary div div#root div.
 
 html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_form form div.checkbox-container label a
 {
-  color: #333366;
+  color: #000;
   font-weight: bold;
 }
 
@@ -2351,9 +2351,9 @@ html body.services.b_services.four div div#content div#primary div div#root div.
   
 html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_address
 {
-  border-top: 1px dotted #050565;
+  border-top: 1px dotted #000;
   padding: 20px 0 10px 0;
-  border-bottom: 1px dotted #050565;
+  border-bottom: 1px dotted #000;
 }
 
 html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_address p.block_head
@@ -2384,18 +2384,18 @@ html body.services.b_services.four div div#content div#primary div div#root div.
 html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div.success-message h1#success-h1
 {
   font-family: "Roboto", "Arial", sans-serif;
-  color: #050565;
+  color: #000;
   font-size: 50px;
 }
 
 html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div.success-message p#success-p
 {
   padding: 30px 0;
-  border-top: 1px dotted #050565;
+  border-top: 1px dotted #000;
   font-size: 30px;
-  color: #050565;
+  color: #000;
   text-transform: uppercase;
-  border-bottom: 1px dotted #050565;
+  border-bottom: 1px dotted #000;
 }
 
 html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div.success-message p#success-adress
@@ -2407,7 +2407,7 @@ html body.services.b_services.four div div#content div#primary div div#root div.
 
 html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div.success-message p#success-copy
 {
-    border-top: 1px dotted #050565;
+    border-top: 1px dotted #000;
     margin: 0; padding: 20px 0 5px 0;
     font-size: 25px;
     color:darkgray;
@@ -2449,10 +2449,10 @@ html body.services.b_services.four div div#content div#primary div div#root div.
 
   html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_header h2
   {
-    border-top: 1px dotted #050565;
+    border-top: 1px dotted #000;
     font-size: 30px;
     padding: 20px 0 20px 0;
-    border-bottom: 1px dotted black #050565;
+    border-bottom: 1px dotted #000;
   }
 
 html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_form
@@ -2472,7 +2472,7 @@ html body.services.b_services.four div div#content div#primary div div#root div.
   text-transform: uppercase;
   font-family: "Roboto", "Arial", sans-serif;
   font-size: 19px;
-  color: #050565;
+  color: #000;
 }
 
 html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_form form div input
@@ -2514,8 +2514,8 @@ html body.services.b_services.four div div#content div#primary div div#root div.
 html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_form form div.checkbox-container input#check:checked
 {
   border-radius: 0;
-  background-color:#050565;
-  border: 1px solid #050565;
+  background-color:#000;
+  border: 1px solid #000;
   background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3e%3cpath fill='none' stroke='%23fff' stroke-linecap='round' stroke-linejoin='round' stroke-width='3' d='m6 10 3 3 6-6'/%3e%3c/svg%3e");
 }
 
@@ -2526,7 +2526,7 @@ html body.services.b_services.four div div#content div#primary div div#root div.
   box-sizing: border-box;
   height: 7em;
   padding: 5px;
-  border: 1px solid #050565;
+  border: 1px solid #000;
   font-size: 50px;
 }
 
@@ -2537,7 +2537,7 @@ html body.services.b_services.four div div#content div#primary div div#root div.
 
 html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_form form div.checkbox-container label a
 {
-  color: #333366;
+  color: #000;
   font-weight: bold;
 }
 
@@ -2564,9 +2564,9 @@ html body.services.b_services.four div div#content div#primary div div#root div.
   
 html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_address
 {
-  border-top: 1px dotted #050565;
+  border-top: 1px dotted #000;
   padding: 20px 0 10px 0;
-  border-bottom: 1px dotted #050565;
+  border-bottom: 1px dotted #000;
 }
 
 html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_address p.block_head
@@ -2597,18 +2597,18 @@ html body.services.b_services.four div div#content div#primary div div#root div.
 html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div.success-message h1#success-h1
 {
   font-family: "Roboto", "Arial", sans-serif;
-  color: #050565;
+  color: #000;
   font-size: 50px;
 }
 
 html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div.success-message p#success-p
 {
   padding: 30px 0;
-  border-top: 1px dotted #050565;
+  border-top: 1px dotted #000;
   font-size: 30px;
-  color: #050565;
+  color: #000;
   text-transform: uppercase;
-  border-bottom: 1px dotted #050565;
+  border-bottom: 1px dotted #000;
 }
 
 html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div.success-message p#success-adress
@@ -2620,7 +2620,7 @@ html body.services.b_services.four div div#content div#primary div div#root div.
 
 html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div.success-message p#success-copy
 {
-    border-top: 1px dotted #050565;
+    border-top: 1px dotted #000;
     margin: 0; padding: 20px 0 5px 0;
     font-size: 25px;
     color:darkgray;
@@ -2643,7 +2643,7 @@ html body.services.b_services.four div div#content div#primary div div#root div.
   #my-container  .modalHeight{
     max-height: 65vh;
     overflow-y: auto;
-    scrollbar-color: #050565 #f1f1f1;
+    scrollbar-color: #000 #f1f1f1;
     scrollbar-width: none;
     padding: 0 20px;                      
   }
@@ -2663,10 +2663,10 @@ html body.services.b_services.four div div#content div#primary div div#root div.
 
   html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_header h2
   {
-    border-top: 1px dotted #050565;
+    border-top: 1px dotted #000;
     font-size: 15px;
     padding: 20px 0 20px 0;
-    border-bottom: 1px dotted black #050565;
+    border-bottom: 1px dotted #000;
   }
 
   html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_form
@@ -2686,7 +2686,7 @@ html body.services.b_services.four div div#content div#primary div div#root div.
   text-transform: uppercase;
   font-family: "Roboto", "Arial", sans-serif;
   font-size: 10px;
-  color: #050565;
+  color: #000;
 }
 
 html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_form form div input
@@ -2728,8 +2728,8 @@ html body.services.b_services.four div div#content div#primary div div#root div.
 html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_form form div.checkbox-container input#check:checked
 {
   border-radius: 0;
-  background-color:#050565;
-  border: 1px solid #050565;
+  background-color:#000;
+  border: 1px solid #000;
   background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3e%3cpath fill='none' stroke='%23fff' stroke-linecap='round' stroke-linejoin='round' stroke-width='3' d='m6 10 3 3 6-6'/%3e%3c/svg%3e");
 }
 
@@ -2740,7 +2740,7 @@ html body.services.b_services.four div div#content div#primary div div#root div.
   box-sizing: border-box;
   height: 5em;
   padding: 5px;
-  border: 1px solid #050565;
+  border: 1px solid #000;
   font-size: 30px;
 }
 
@@ -2751,7 +2751,7 @@ html body.services.b_services.four div div#content div#primary div div#root div.
 
 html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_form form div.checkbox-container label a
 {
-  color: #333366;
+  color: #000;
   font-weight: bold;
 }
 
@@ -2778,9 +2778,9 @@ html body.services.b_services.four div div#content div#primary div div#root div.
   
 html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_address
 {
-  border-top: 1px dotted #050565;
+  border-top: 1px dotted #000;
   padding: 20px 0 10px 0;
-  border-bottom: 1px dotted #050565;
+  border-bottom: 1px dotted #000;
 }
 
 html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div div.parent div.modal_address p.block_head
@@ -2810,18 +2810,18 @@ html body.services.b_services.four div div#content div#primary div div#root div.
 html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div.success-message h1#success-h1
 {
   font-family: "Roboto", "Arial", sans-serif;
-  color: #050565;
+  color: #000;
   font-size: 30px;
 }
 
 html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div.success-message p#success-p
 {
   padding: 30px 0;
-  border-top: 1px dotted #050565;
+  border-top: 1px dotted #000;
   font-size: 20px;
-  color: #050565;
+  color: #000;
   text-transform: uppercase;
-  border-bottom: 1px dotted #050565;
+  border-bottom: 1px dotted #000;
 }
 
 html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div.success-message p#success-adress
@@ -2833,7 +2833,7 @@ html body.services.b_services.four div div#content div#primary div div#root div.
 
 html body.services.b_services.four div div#content div#primary div div#root div.modal-content div#my-container.my-container div.modalHeight div.success-message p#success-copy
 {
-    border-top: 1px dotted #050565;
+    border-top: 1px dotted #000;
     margin: 0; padding: 20px 0 5px 0;
     font-size: 15px;
     color:darkgray;
@@ -2844,7 +2844,7 @@ html body.services.b_services.four div div#content div#primary div div#root div.
 
 .container-order {
   width: 388px;
-  background: #D7E7F7;
+  background: #e2d5af;
   border-top: 1px solid #ccc;
   border-left: 1px solid #ccc;
   border-right: 1px solid #ccc;
@@ -2890,7 +2890,7 @@ html body.services.b_services.four div div#content div#primary div div#root div.
 }
 
 .mail-box span { 
-  color: #050565;
+  color: #000;
   font-size: 1.5em;
 }
 
@@ -2909,10 +2909,10 @@ html body.services.b_services.four div div#content div#primary div div#root div.
 }
 
 .copy-btn:hover {
-  background-color: #e5e7eb;
-  color: #111827;
+  background-color: #e2d5af;
+  color: #000;
 }
 
 .copy-btn.copied {
-  background: black;
+  background: #000;
 }

@@ -305,7 +305,7 @@ function FormOrder() {
           color:'#fff',
           padding: '10px 20px',
           fontSize: '14px',
-          backgroundColor:'#050565',
+          backgroundColor:'#000',
           cursor: 'pointer'
         }}
       >
@@ -460,7 +460,7 @@ function FormOrder() {
             <div>
             <button className="button" onClick={hiddenFieldsClick}
             style={{
-              backgroundColor:!nameValid || !phoneValid || !emailValid || !messageValid || checkValid?'#CCC':'#050565',
+              backgroundColor:!nameValid || !phoneValid || !emailValid || !messageValid || checkValid?'#CCC':'#000',
               cursor:!nameValid || !phoneValid || !emailValid || !messageValid || checkValid?'none':'pointer',
               color:!nameValid || !phoneValid || !emailValid || !messageValid || checkValid?'grey':'white'
             }}
