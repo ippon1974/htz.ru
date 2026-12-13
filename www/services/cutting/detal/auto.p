@@ -7,7 +7,7 @@
 
 <title>^title[]</title>
 
-<meta name="viewport" content="width=750" />
+<meta name="viewport" content="width=730" />
 <meta http-equiv="Content-Type" content="text/html; charset=windows-1251" />
 <meta name="description" content="^title[] | ^description[]" />
 <meta name="keywords" content="^title[] | ^keywords[]" />
