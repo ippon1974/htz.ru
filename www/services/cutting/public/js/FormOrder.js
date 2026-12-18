@@ -395,7 +395,7 @@ function FormOrder() {
     <div className="modal_address">
       <p className="block_head">Российская Федерация, 121357, г.Москва, Можайский (ЗАО), ул.Верейская,д.29 С 82</p>
       <p className="block_head">Пн-Пт с 9:00 до 19:00. Выходные дни: суббота и воскресенье.</p>
-      <p className="block_head">Электропочта: mail@htz.ru</p>
+      <p className="block_head">Электропочта: box@wcut.ru</p>
     </div>
 
     <div className="modal_form">
